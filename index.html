@@ -942,6 +942,29 @@ footer .copy{margin-top:18px;color:#5f5f74;font-size:12.5px}
   #reviews .rv-card,#reviews a.rv-morecard,#reviews .rv-more-link{transition:none}
   #reviews a.rv-morecard:hover{transform:none}
 }
+
+/* 후기 카드 출처(플랫폼) 표시 · 클릭 가능 카드 (2026-12-16) */
+#reviews a.rv-card,#reviews a.rv-featured{color:inherit;text-decoration:none}
+#reviews a.rv-card:hover,#reviews a.rv-featured:hover{text-decoration:none}
+#reviews .rv-platform{
+  margin-left:auto;display:inline-flex;align-items:center;gap:5px;flex:none;
+  font-size:11.5px;font-weight:800;letter-spacing:.01em;line-height:1.2;
+  color:var(--gold-2,#f2dcac);
+  border:1px solid rgba(216,184,119,.26);border-radius:999px;
+  padding:4px 9px;background:rgba(216,184,119,.07);white-space:nowrap;
+}
+#reviews .rv-platform::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--src,#d8b877)}
+#reviews [data-source="soomgo"] .rv-platform{--src:#5ed7c2}
+#reviews [data-source="google"] .rv-platform{--src:#8ab4f8}
+#reviews [data-source="daangn"] .rv-platform{--src:#ff8a3d}
+/* 새 출처(네이버 플레이스 등)를 추가할 때: 카드의 data-source 값과 --src 색만 지정하면 같은 구조를 그대로 씁니다 */
+#reviews [data-source="naver"] .rv-platform{--src:#03c75a}
+#reviews .rv-card .rv-meta{display:flex;flex-direction:column;align-items:flex-start}
+#reviews .rv-tags.rv-cats li{color:var(--muted,#a9a7c0);border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.03)}
+#reviews .rv-card .rv-src{margin-left:auto}
+#reviews a.rv-card:hover .rv-src{color:var(--gold-2,#f2dcac);border-color:var(--gold-2,#f2dcac)}
+#reviews a.rv-card:focus-visible,#reviews a.rv-featured:focus-visible{outline:2px solid var(--gold,#d8b877);outline-offset:2px}
+#reviews .rv-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
 /* ============================================================
    아이콘 시스템 · 단색 음각·양각 (2026-12-16)
    - 컬러 이모지 제거, 24×24 선 아이콘(stroke 1.6)을 currentColor로
@@ -1591,10 +1614,10 @@ details.summary>p{padding:0 22px 20px}
     <div class="rv-head">
       <div class="rv-head-txt">
         <h2 class="sec-title" id="reviews-title">먼저 다닌 사람들이 남긴 말</h2>
-        <p class="sec-sub">상담 글보다 오래 남는 건, 수업을 듣고 나온 사람의 문장입니다. 네이버 블로그에 이틀에 한 번씩 올라오는 「오늘의 리뷰」에서 그대로 옮겼습니다.</p>
+        <p class="sec-sub">상담 글보다 오래 남는 건, 수업을 듣고 나온 사람의 문장입니다. 숨고·당근·Google에 수강생이 직접 남긴 실제 후기를 원문 그대로 옮겼습니다. 카드를 누르면 해당 플랫폼의 실제 후기 페이지로 새 창에서 이동합니다.</p>
       </div>
-      <a class="rv-more-link" href="https://blog.naver.com/shoutleader" target="_blank" rel="noopener">
-        블로그에서 후기 더 보기 <span class="arw" aria-hidden="true">→</span>
+      <a class="rv-more-link" href="https://soomgo.com/profile/users/2858596#reviews" target="_blank" rel="noopener noreferrer">
+        숨고 실제 후기 더 보기 <span class="arw" aria-hidden="true">→</span>
       </a>
     </div>
 
@@ -1604,123 +1627,137 @@ details.summary>p{padding:0 22px 20px}
         <span class="rv-stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span>
       </div>
       <span class="rv-sep" aria-hidden="true"></span>
-      <p><b>숨고 5.0점 만점</b> · 수강생 누적 리뷰 <b>770여 개</b></p>
+      <p><b>숨고 5.0</b> (518개)</p>
       <span class="rv-sep" aria-hidden="true"></span>
-      <p>네이버 블로그 「오늘의 리뷰」 <b>#1 ~ #49</b> 연재 중</p>
+      <p><b>당근 5.0</b> (43개)</p>
+      <span class="rv-sep" aria-hidden="true"></span>
+      <p><b>Google 5.0</b> (27개)</p>
+      <span class="rv-sep" aria-hidden="true"></span>
+      <p>세 플랫폼 누적 <b>588개+</b> · 블로그 포함 <b>770여 개</b></p>
     </div>
-
-    <!-- 대표 후기 -->
-    <figure class="rv-featured">
-      <blockquote class="rv-quote" cite="https://blog.naver.com/shoutleader/224489402635">
-        <span class="rv-mark" aria-hidden="true">“</span>
-        <p>실제로 첫 수업(무료)을 들었을 때, 무료에서는 나올 수 없는 퀄리티를 보장받았습니다. 노래 한 곡을 들어보시고, 어느 정도 실력인지, 취약점과 강점, 고쳐나가야 할 부분까지 둘러보시면서 체크하셨습니다. 거의 한 수업을 들은 기분이라 정말 뜻깊은 시간이었습니다.</p>
-        <p class="rv-pull">그래서 저는 바로 결제 때렸습니다.</p>
-      </blockquote>
-      <figcaption class="rv-id">
-        <span class="rv-stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span>
-        <p class="rv-name">김**<span>네이버 리뷰 · 5.0 만점</span></p>
-        <a class="rv-src" href="https://blog.naver.com/shoutleader/224489402635" target="_blank" rel="noopener">오늘의 리뷰 #43 · 원문 보기 →</a>
-      </figcaption>
-    </figure>
 
     <p class="rv-swipe" aria-hidden="true">← 옆으로 넘기면 후기가 더 나옵니다 →</p>
 
     <div class="rv-grid">
-      <article class="rv-card">
+
+      <!-- 숨고 실제 후기 ① · 강** (축가·무료 특강·고음·후레쉬 목 안 시범) -->
+      <a class="rv-card" href="https://soomgo.com/profile/users/2858596#reviews" target="_blank" rel="noopener noreferrer" data-source="soomgo">
         <div class="rv-card-top">
           <span class="rv-stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span>
           <span class="rv-rate">5.0</span>
+          <span class="rv-platform">숨고</span>
         </div>
-        <blockquote class="rv-body" cite="https://blog.naver.com/shoutleader/224512936463">
-          가장 궁금하고 가장 간지러웠던 부분을 정확히 캐치 해주시는게 실력이 정말 좋으신분이다 라는 생각이 바로 들었습니다. 관심 있으시다면 상담 받아보시는걸 강추 합니다!
-        </blockquote>
+        <blockquote class="rv-body">오늘 무료 특강 받았습니다. 축가를 하게 되어서 배우려고 갔는데 선생님 인상 너무 좋으시고 계속 분위기도 재밌게 풀어주셔서 시간 가는 줄 몰랐어요. 고음이 잘 안됐는데 고음을 내기 위한 기초 발성을 후레쉬까지 켜서 직접 목 안을 보여주시며 열정적으로 가르쳐 주셔서 완전 쌩 일반인인 제가 쉽게 이해할 수 있었습니다. 앞으로 배울 나날들이 기대가 됩니다.</blockquote>
         <div class="rv-meta">
-          <p class="rv-name">박**<span>취미 · 30대 · 개인 레슨</span></p>
-          <ul class="rv-tags">
+          <p class="rv-name">강**<span>보컬 레슨 · 1달 전</span></p>
+          <ul class="rv-tags rv-cats" aria-label="후기 분류">
+            <li>취미</li>
+            <li>20대</li>
+            <li>개인 레슨</li>
+          </ul>
+          <ul class="rv-tags" aria-label="수강생이 고른 특징">
             <li>경험과 노하우가 많아요</li>
-            <li>포인트를 잘 짚어줘요</li>
-          </ul>
-          <a class="rv-src" href="https://blog.naver.com/shoutleader/224512936463" target="_blank" rel="noopener">오늘의 리뷰 #49 · 원문 보기 →</a>
-        </div>
-      </article>
-
-      <article class="rv-card">
-        <div class="rv-card-top">
-          <span class="rv-stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span>
-          <span class="rv-rate">5.0</span>
-        </div>
-        <blockquote class="rv-body" cite="https://blog.naver.com/shoutleader/224497319708">
-          성대결절로 목 상태가 많이 안 좋아져서 보컬레슨을 받게 되었어요. 제 목 상태에 맞춰서 무리하지 않고 올바르게 소리 내는 방법을 꼼꼼하게 알려주셔서 좋았습니다. … 성대결절이나 목소리 문제로 고민하시는 분들께 추천드립니다!
-        </blockquote>
-        <div class="rv-meta">
-          <p class="rv-name">박**<span>20대 · 개인 레슨 · 학원</span></p>
-          <ul class="rv-tags">
-            <li>기초부터 가르쳐줘요</li>
-            <li>포인트를 잘 짚어줘요</li>
-          </ul>
-          <a class="rv-src" href="https://blog.naver.com/shoutleader/224497319708" target="_blank" rel="noopener">오늘의 리뷰 #46 · 원문 보기 →</a>
-        </div>
-      </article>
-
-      <article class="rv-card">
-        <div class="rv-card-top">
-          <span class="rv-stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span>
-          <span class="rv-rate">5.0</span>
-        </div>
-        <blockquote class="rv-body" cite="https://blog.naver.com/shoutleader/224503310424">
-          무엇보다 말로만 설명하시는 게 아니라 선생님께서 직접 같이 노래를 불러주시고 소리도 함께 내주시면서 알려주셔서 훨씬 이해가 잘 됐습니다. 어떻게 불러야 하는지 바로 귀로 들으면서 따라할 수 있어서 배우기 쉬웠고, 정말 잘 가르쳐주신다는 느낌을 받았습니다.
-        </blockquote>
-        <div class="rv-meta">
-          <p class="rv-name">구**<span>숨고 보컬 레슨 리뷰</span></p>
-          <ul class="rv-tags">
-            <li>응대가 친절해요</li>
-            <li>기초부터 가르쳐줘요</li>
-          </ul>
-          <a class="rv-src" href="https://blog.naver.com/shoutleader/224503310424" target="_blank" rel="noopener">오늘의 리뷰 #47 · 원문 보기 →</a>
-        </div>
-      </article>
-
-      <article class="rv-card">
-        <div class="rv-card-top">
-          <span class="rv-stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span>
-          <span class="rv-rate">5.0</span>
-        </div>
-        <blockquote class="rv-body" cite="https://blog.naver.com/shoutleader/224494966786">
-          고음이 잘 안됐는데 고음을 내기 위한 기초 발성을 후레쉬까지 켜서 직접 목 안을 보여주시며 열정적으로 가르쳐 주셔서 완전 생 일반인인 제가 쉽게 이해할 수 있었습니다. 앞으로 배울 나날들이 기대가 됩니다.
-        </blockquote>
-        <div class="rv-meta">
-          <p class="rv-name">강**<span>취미 · 20대 · 개인 레슨</span></p>
-          <ul class="rv-tags">
+            <li>상담이 자세해요</li>
             <li>실력이 향상됐어요</li>
+            <li>응대가 친절해요</li>
             <li>포인트를 잘 짚어줘요</li>
           </ul>
-          <a class="rv-src" href="https://blog.naver.com/shoutleader/224494966786" target="_blank" rel="noopener">오늘의 리뷰 #45 · 원문 보기 →</a>
+          <span class="rv-src">숨고 실제 후기 확인 <span class="arw" aria-hidden="true">↗</span></span>
         </div>
-      </article>
+      </a>
 
-      <article class="rv-card">
+      <!-- Google 실제 후기 ① · 킴버니 -->
+      <a class="rv-card" href="https://share.google/PFbTiAA7LF1qyAWVW" target="_blank" rel="noopener noreferrer" data-source="google">
         <div class="rv-card-top">
           <span class="rv-stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span>
           <span class="rv-rate">5.0</span>
+          <span class="rv-platform">Google</span>
         </div>
-        <blockquote class="rv-body" cite="https://blog.naver.com/shoutleader/224505471966">
-          평소 노래방만 가면 목부터 아파서 제 발성에 무슨 문제가 있는지 궁금했는데, 첫 수업부터 제가 잘 못된 방식으로 소리를 내고 있다는 걸 알게 됐습니다. … 적어도 목을 혹사시키면서 노래하고 있었다는 건 확실히 알았습니다.
-        </blockquote>
+        <blockquote class="rv-body">여러 보컬학원을 다녀봤지만 마냥 뜬구름잡는 소리같고 실력은 늘지않았는데 여기는 저의 발성과 호흡, 입모양 에서 문제점을 진단해주시고 그자리에서 원하는 소리를 바로 할 수 있게 해주셔서 여긴 찐이다! 하고 바로 등록하였습니다.재미와 열정가득하신데다가 시범도 바로바로 보여주시니 수업 따라가기가 너무 즐거웠습니다</blockquote>
         <div class="rv-meta">
-          <p class="rv-name">숨고 수강생<span>이름 비공개 리뷰</span></p>
-          <a class="rv-src" href="https://blog.naver.com/shoutleader/224505471966" target="_blank" rel="noopener">오늘의 리뷰 #48 · 원문 보기 →</a>
+          <p class="rv-name">킴버니<span>Google 리뷰 · 2025.12.13</span></p>
+          <span class="rv-src">Google 실제 후기 확인 <span class="arw" aria-hidden="true">↗</span></span>
         </div>
-      </article>
-
-      <a class="rv-card rv-morecard" href="https://blog.naver.com/shoutleader" target="_blank" rel="noopener">
-        <span class="rv-more-ico" aria-hidden="true"><svg class="ic"><use href="#i-chat"></use></svg></span>
-        <b>770여 개의 후기,<br>블로그에서 이어서 읽기</b>
-        <span class="rv-more-sub">수강생이 직접 남긴 리뷰 캡처를 「오늘의 리뷰」로 이틀에 한 번 올립니다.</span>
-        <span class="rv-more-go">네이버 블로그로 이동 <span aria-hidden="true">→</span></span>
       </a>
+
+      <!-- 당근 실제 후기 ① · 레드앤의옷장 (성가대) -->
+      <a class="rv-card" href="https://www.daangn.com/kr/local-profile/hdx7btp5stbj/?referrer=share" target="_blank" rel="noopener noreferrer" data-source="daangn">
+        <div class="rv-card-top">
+          <span class="rv-stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span>
+          <span class="rv-rate">5.0</span>
+          <span class="rv-platform">당근</span>
+        </div>
+        <blockquote class="rv-body">전 50대 아줌마구요~성가대생활이 5년째인데 너무너무 발성이 안되서 항상 고민이었어요~우연히 검색하다 집이 가까워서 한번 가보자했고 딱 두번 수업을 들었습니다~노래와 발성을 쌤이 따로 가르쳐 주시는데 그것도 너무 좋았고~오늘 집으로 걸어오며 유레카!!를 외쳤습니다. 콕 찝어 제게맞는 그리고 항상 뭔가 답답했던 노래를 트이게 해주셨습니다.처음으로 성악발성 비슷하게 해본것 같아요~ 저 처럼 답답한분들 꼭 가보시길 추천드립니다~♡</blockquote>
+        <div class="rv-meta">
+          <p class="rv-name">레드앤의옷장<span>당근 후기 · 연희동 · 성가대</span></p>
+          <span class="rv-src">당근 실제 후기 확인 <span class="arw" aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+
+      <!-- 숨고 실제 후기 ② · 박** (성대결절 교정) -->
+      <a class="rv-card" href="https://soomgo.com/profile/users/2858596#reviews" target="_blank" rel="noopener noreferrer" data-source="soomgo">
+        <div class="rv-card-top">
+          <span class="rv-stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span>
+          <span class="rv-rate">5.0</span>
+          <span class="rv-platform">숨고</span>
+        </div>
+        <blockquote class="rv-body">성대결절로 목 상태가 많이 안 좋아져서 보컬레슨을 받게 되었어요. 제 목 상태에 맞춰서 무리하지 않고 올바르게 소리 내는 방법을 꼼꼼하게 알려주셔서 좋았습니다. 혼자서는 몰랐던 잘못된 발성 습관도 알게 되었고, 목에 부담을 줄이는 방법도 배울 수 있었어요. 성대결절이나 목소리 문제로 고민하시는 분들께 추천드립니다!</blockquote>
+        <div class="rv-meta">
+          <p class="rv-name">박**<span>보컬 레슨 · 1달 전</span></p>
+          <ul class="rv-tags rv-cats" aria-label="후기 분류">
+            <li>20대</li>
+            <li>개인 레슨</li>
+            <li>학원</li>
+          </ul>
+          <ul class="rv-tags" aria-label="수강생이 고른 특징">
+            <li>경험과 노하우가 많아요</li>
+            <li>기초부터 가르쳐줘요</li>
+            <li>상담이 자세해요</li>
+            <li>응답이 빨라요</li>
+            <li>포인트를 잘 짚어줘요</li>
+          </ul>
+          <span class="rv-src">숨고 실제 후기 확인 <span class="arw" aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+
+      <!-- Google 실제 후기 ② · 결한 -->
+      <a class="rv-card" href="https://share.google/PFbTiAA7LF1qyAWVW" target="_blank" rel="noopener noreferrer" data-source="google">
+        <div class="rv-card-top">
+          <span class="rv-stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span>
+          <span class="rv-rate">5.0</span>
+          <span class="rv-platform">Google</span>
+        </div>
+        <blockquote class="rv-body">선생님만의 비법과 오랜 내공이 담긴 설명이어서 이해가 잘 되고 신뢰가 가고 ,단순히 따라 하게 하는 수업이 아니라 소리가 나는 이유를 알게 해주는 방식이어서 다른 보컬 학원들과는 다르게 느껴져요. 연습할 때도 바로바로 체크하고 컨펌해 주셔서 혼자 헷갈릴 틈이 없어서 좋네요ㅠㅠ 보컬을 진짜 좋아하고 모든 걸 걸고 연습할 마음만 있다면 실력이 빠르게 오를겁니다.</blockquote>
+        <div class="rv-meta">
+          <p class="rv-name">결한<span>Google 리뷰</span></p>
+          <span class="rv-src">Google 실제 후기 확인 <span class="arw" aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+
+      <!-- 당근 실제 후기 ② · 꾸마꾸마 (원데이클래스) -->
+      <a class="rv-card" href="https://www.daangn.com/kr/local-profile/hdx7btp5stbj/?referrer=share" target="_blank" rel="noopener noreferrer" data-source="daangn">
+        <div class="rv-card-top">
+          <span class="rv-stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span>
+          <span class="rv-rate">5.0</span>
+          <span class="rv-platform">당근</span>
+        </div>
+        <blockquote class="rv-body">원데이클래스 신청해서 받아봤습니다. 제가 낯을 많이 가리는 성격이라 걱정했는데, 선생님이 너무 재미있으셔서 편하게 수업했네요ㅎㅎ! 이런 예체능 계열 클래스가 약간 추상적으로 설명할 거라는 막연한 생각이 있었는데, 실제 성대구조를 보여주시면서 일반인이 들어도 이해가 딱 가도록 구체적으로 설명해주셔서 너무 신기했습니다. 약간 과장보태서 소리를 평정하신 재야의 도사님 같으세요,,🧚🏼✨원데이클래스에 홀려서 정규로 등록하려고합니다🔥🔥 고민하지말고 원데이클래스 편하게 체험해보는 것 추천해요!</blockquote>
+        <div class="rv-meta">
+          <p class="rv-name">꾸마꾸마<span>당근 후기 · 연남동</span></p>
+          <span class="rv-src">당근 실제 후기 확인 <span class="arw" aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+
     </div>
 
-    <p class="rv-note">※ 후기는 수강생이 남긴 원문을 일부만(…) 그대로 옮겼습니다. 이름은 리뷰에 표시된 공개 표기(박**·김** 등)를 그대로 두었습니다.</p>
+    <div class="rv-links">
+      <a class="rv-more-link" href="https://soomgo.com/profile/users/2858596#reviews" target="_blank" rel="noopener noreferrer">숨고 실제 후기 518개 보기 <span class="arw" aria-hidden="true">↗</span></a>
+      <a class="rv-more-link" href="https://www.daangn.com/kr/local-profile/hdx7btp5stbj/?referrer=share" target="_blank" rel="noopener noreferrer">당근 실제 후기 43개 보기 <span class="arw" aria-hidden="true">↗</span></a>
+      <a class="rv-more-link" href="https://share.google/PFbTiAA7LF1qyAWVW" target="_blank" rel="noopener noreferrer">Google 실제 후기 27개 보기 <span class="arw" aria-hidden="true">↗</span></a>
+      <a class="rv-more-link" href="https://blog.naver.com/PostList.naver?blogId=shoutleader&amp;categoryNo=11" target="_blank" rel="noopener noreferrer">네이버 블로그 후기 더 보기 <span class="arw" aria-hidden="true">→</span></a>
+    </div>
+
+    <p class="rv-note">※ 후기는 숨고·당근·Google에 수강생이 직접 남긴 원문을 가공 없이 그대로 옮겼습니다. 이름은 각 플랫폼에 표시된 공개 표기(숨고 강**·박**, Google·당근 프로필 이름)를 그대로 두었습니다. 카드를 누르면 각 플랫폼의 실제 후기 페이지로 새 창에서 이동합니다.</p>
   </div>
 </section>
 <!-- /REVIEWS -->
