@@ -596,6 +596,68 @@ section.block{padding:clamp(56px,7vw,96px) 0;scroll-margin-top:88px}
   .studio-banner .studio-chips span{font-size:10.8px;padding:4px 9px}
 }
 
+/* ---------- 레슨 스타일 & 수업 커리큘럼 (수강 안내) ---------- */
+.curriculum{margin-top:clamp(44px,5vw,72px);padding-top:clamp(30px,3.6vw,48px);border-top:1px solid rgba(216,184,119,.16)}
+.curriculum .cur-title{font-size:clamp(1.45rem,2.9vw,2.05rem);font-weight:800;margin-top:14px;letter-spacing:-.03em}
+.curriculum .cur-sub{margin-top:12px;color:var(--muted);max-width:46em;font-size:1.01rem}
+.curriculum .cur-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:18px;margin-top:30px;align-items:stretch}
+.curriculum .cur-card{position:relative;border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 24px;background:linear-gradient(165deg,rgba(24,30,53,.92),rgba(16,21,40,.92));overflow:hidden}
+.curriculum .cur-card.cur-50{border-color:var(--line-2);background:radial-gradient(560px 240px at 100% 0%,rgba(216,184,119,.14),transparent 66%),linear-gradient(170deg,#181f3a,#111729)}
+.curriculum .cur-review{border-color:rgba(185,167,240,.26);background:radial-gradient(560px 240px at 100% 0%,rgba(150,120,230,.15),transparent 66%),linear-gradient(170deg,#191c36,#111428)}
+.curriculum .cur-kicker{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
+.curriculum .cur-review .cur-kicker{color:var(--lilac)}
+.curriculum h4{margin:10px 0 0;font-size:clamp(1.08rem,1.9vw,1.36rem);font-weight:800;line-height:1.38;letter-spacing:-.02em}
+.curriculum .cur-card > p{margin-top:10px;font-size:14.6px;color:var(--muted);line-height:1.72}
+.curriculum .cur-split{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.curriculum .cur-half{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:14px;padding:15px 16px 14px;background:rgba(11,13,26,.5)}
+.curriculum .cur-half::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--gold-2),var(--gold))}
+.curriculum .cur-half.vocal::before{background:linear-gradient(90deg,var(--lilac),#8a78e0)}
+.curriculum .cur-half b{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:15.5px;font-weight:800;color:#f4f2ec;letter-spacing:-.01em}
+.curriculum .cur-half b span{font-size:11.5px;font-weight:800;color:#191408;background:linear-gradient(135deg,var(--gold-2),var(--gold));border-radius:999px;padding:2px 9px;letter-spacing:0}
+.curriculum .cur-half.vocal b span{background:linear-gradient(135deg,#d9d0ff,var(--lilac));color:#1c1538}
+.curriculum .cur-half p{margin-top:7px;font-size:13.9px;color:var(--muted);line-height:1.66}
+.curriculum .cur-review-list{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.curriculum .cur-review-list li{display:inline-flex;align-items:center;gap:6px;font-size:12.6px;font-weight:700;color:#e3ddfb;border:1px solid rgba(185,167,240,.3);background:rgba(150,120,230,.12);border-radius:999px;padding:5px 12px}
+.curriculum .cur-review-list .ic{width:1.05em;height:1.05em;color:#cfc3ff}
+.curriculum .cur-roadmap-title{display:flex;align-items:center;gap:12px;margin-top:clamp(26px,3vw,38px);font-size:clamp(1.05rem,1.8vw,1.3rem);font-weight:800;letter-spacing:-.02em}
+.curriculum .cur-roadmap-title::after{content:"";height:1px;flex:1;max-width:180px;background:linear-gradient(90deg,var(--line-2),transparent)}
+.curriculum .cur-roadmap-title span{font-size:11.5px;font-weight:800;letter-spacing:.16em;color:var(--gold);border:1px solid var(--line-2);border-radius:999px;padding:3px 10px;background:rgba(216,184,119,.07)}
+.curriculum .cur-steps{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.curriculum .cur-step{position:relative;border:1px solid var(--line);border-radius:18px;padding:20px 18px 18px;background:linear-gradient(165deg,rgba(24,30,53,.92),rgba(16,21,40,.92));overflow:hidden}
+.curriculum .cur-step::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(300px 140px at 90% -10%,rgba(216,184,119,.12),transparent 70%)}
+.curriculum .step-no{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--gold-2);border:1px solid var(--line-2);border-radius:999px;padding:3px 10px;background:rgba(216,184,119,.08)}
+.curriculum .cur-step h4{position:relative;z-index:1;margin-top:12px;font-size:1.02rem;line-height:1.42}
+.curriculum .cur-step p{position:relative;z-index:1;margin-top:8px;font-size:13.6px;color:var(--muted);line-height:1.68}
+.curriculum .cur-step:last-child{border-color:var(--line-2);background:radial-gradient(360px 160px at 90% -10%,rgba(216,184,119,.17),transparent 70%),linear-gradient(165deg,#1b2239,#111729)}
+@media (max-width:900px){
+  .curriculum .cur-grid{grid-template-columns:1fr}
+  .curriculum .cur-steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .curriculum{margin-top:26px;padding-top:22px}
+  .curriculum .cur-title{font-size:1.22rem;margin-top:8px}
+  .curriculum .cur-sub{font-size:13.1px;margin-top:7px;line-height:1.58}
+  .curriculum .cur-grid{gap:9px;margin-top:13px}
+  .curriculum .cur-card{padding:16px 15px;border-radius:16px}
+  .curriculum .cur-kicker{font-size:10.2px}
+  .curriculum h4{margin-top:7px;font-size:1.04rem}
+  .curriculum .cur-card > p{margin-top:7px;font-size:12.6px;line-height:1.58}
+  .curriculum .cur-split{gap:6px;margin-top:11px}
+  .curriculum .cur-half{padding:10px 10px 9px;border-radius:11px}
+  .curriculum .cur-half b{font-size:12.4px;gap:5px}
+  .curriculum .cur-half b span{font-size:9.6px;padding:2px 7px}
+  .curriculum .cur-half p{margin-top:5px;font-size:11.3px;line-height:1.52}
+  .curriculum .cur-review-list{margin-top:10px;gap:5px}
+  .curriculum .cur-review-list li{font-size:10.6px;padding:4px 8px;gap:4px}
+  .curriculum .cur-roadmap-title{margin-top:20px;font-size:1.02rem;gap:8px}
+  .curriculum .cur-roadmap-title span{font-size:9.4px;padding:2px 7px}
+  .curriculum .cur-steps{gap:8px;margin-top:10px}
+  .curriculum .cur-step{padding:12px 11px 12px;border-radius:14px}
+  .curriculum .step-no{font-size:9.2px;padding:2px 7px;letter-spacing:.12em}
+  .curriculum .cur-step h4{margin-top:7px;font-size:12.7px}
+  .curriculum .cur-step p{margin-top:5px;font-size:11.2px;line-height:1.52}
+}
+
 /* ---------- app ---------- */
 .app-panel{
   margin-top:38px;border:1px solid var(--line);border-radius:26px;
@@ -1430,6 +1492,64 @@ details.summary>p{padding:0 22px 20px}
             <p><b>케이스에 따라 다르나, 무료 특강 한 번만으로도 효과를 볼 수 있습니다.</b></p>
           </div>
         </div>
+      </div>
+
+      <!-- 레슨 스타일 & 수업 커리큘럼 -->
+      <div class="curriculum" id="curriculum">
+        <p class="sec-label">Lesson Style · 레슨 스타일</p>
+        <h3 class="cur-title">레슨 스타일 &amp; 수업 커리큘럼</h3>
+        <p class="cur-sub">매 수업은 노래와 발성, 절반씩 진행합니다. 지금 필요한 소리를 바로 잡고, 단계별 로드맵을 따라 다음 목표까지 함께 갑니다.</p>
+
+        <div class="cur-grid">
+          <article class="cur-card cur-50">
+            <p class="cur-kicker">50분 수업 구성</p>
+            <h4>25분 실전 노래 + 25분 맞춤 발성</h4>
+            <div class="cur-split">
+              <div class="cur-half song">
+                <b>실전 노래 <span>25분</span></b>
+                <p>음정·박자·강약부터 원곡 가수의 창법과 기교까지 집중 레슨</p>
+              </div>
+              <div class="cur-half vocal">
+                <b>맞춤 발성 <span>25분</span></b>
+                <p>그 노래를 편안하고 힘 있게 부르기 위해 필요한 공명강을 하나하나 익히고 믹스드 보이스로 연결</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="cur-card cur-review">
+            <p class="cur-kicker">수업 후 복습 지원</p>
+            <h4>레슨별 소리 피드백 &amp; 다음 단계 연습 가이드 직접 녹음 제공</h4>
+            <p>수업마다 오늘 잡은 소리 피드백과 앞으로 연습할 가이드 소리를 직접 녹음해 파일로 보내 드려, 학원에 오지 않는 날에도 흔들리지 않고 복습할 수 있습니다.</p>
+            <ul class="cur-review-list">
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg>레슨별 소리 피드백 녹음</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg>다음 단계 연습 가이드 녹음</li>
+            </ul>
+          </article>
+        </div>
+
+        <h4 class="cur-roadmap-title">단계별 성장 로드맵 <span>4 STEP</span></h4>
+        <ol class="cur-steps">
+          <li class="cur-step">
+            <span class="step-no">STEP 1</span>
+            <h4>공명 &amp; 믹스드 보이스</h4>
+            <p>원하는 음역대까지 선명하고 풍성한 소리를 스스로 컨트롤</p>
+          </li>
+          <li class="cur-step">
+            <span class="step-no">STEP 2</span>
+            <h4>다이내믹 &amp; 리듬</h4>
+            <p>여린 소리·중간 소리·강한 소리를 자유자재로 섞어 세련된 리듬감 구현</p>
+          </li>
+          <li class="cur-step">
+            <span class="step-no">STEP 3</span>
+            <h4>창법 &amp; 보컬 기교</h4>
+            <p>다듬어진 발성을 바탕으로 다양한 기교와 표현력 완성</p>
+          </li>
+          <li class="cur-step">
+            <span class="step-no">STEP 4</span>
+            <h4>실전 무대 &amp; 앨범 디렉팅</h4>
+            <p>음원 발매·버스킹·축가 등 목표에 맞춘 디테일한 연출과 실전 대비</p>
+          </li>
+        </ol>
       </div>
     </div>
   </section>
