@@ -304,8 +304,8 @@ h1,h2,h3{line-height:1.28;letter-spacing:-0.03em;margin:0}
 p{margin:0}
 ul{margin:0;padding:0;list-style:none}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.skip{position:absolute;left:16px;top:-48px;z-index:99;background:var(--gold);color:#161208;padding:10px 16px;border-radius:10px;font-weight:700;transition:top .2s}
-.skip:focus{top:12px}
+.skip{position:absolute;left:16px;top:12px;z-index:99;background:var(--gold);color:#161208;padding:10px 16px;border-radius:10px;font-weight:700;transform:translateY(-260%);transition:transform .2s}
+.skip:focus{transform:translateY(0)}
 .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px;position:relative;z-index:1}
 
 /* ---------- header ---------- */
@@ -357,6 +357,37 @@ ul{margin:0;padding:0;list-style:none}
 
 /* ---------- hero ---------- */
 .hero{padding:clamp(52px,7vw,96px) 0 clamp(40px,5vw,64px)}
+/* hero 2단: 왼쪽 텍스트 · 오른쪽 발성 공명 아트 */
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(22px,3.6vw,52px);align-items:center}
+.hero-copy{min-width:0}
+.hero-art{position:relative;min-width:0;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.hero-art::before{
+  content:"";position:absolute;left:2%;right:2%;top:14%;bottom:18%;border-radius:50%;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(216,184,119,.22),rgba(120,96,200,.08) 58%,transparent 78%);
+  filter:blur(26px);
+}
+.hero-art img{
+  position:relative;display:block;width:100%;max-width:620px;height:auto;border-radius:24px;
+  mix-blend-mode:lighten;
+  -webkit-mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 45%,transparent 100%);
+  mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 45%,transparent 100%);
+  filter:saturate(1.06) contrast(1.02);
+}
+.hero-art-cap{
+  position:relative;margin-top:10px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px 8px;
+  font-size:12px;color:var(--dim);line-height:1.55;text-align:center;
+}
+.hero-art-cap .ha-badge{
+  display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.08em;color:var(--gold-2);
+  padding:3px 9px;border-radius:999px;border:1px solid rgba(216,184,119,.34);background:rgba(216,184,119,.08);
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:0}
+  .hero-art{margin:22px auto 0;max-width:460px;width:100%}
+  .hero-art img{max-width:100%}
+  .hero-art-cap{font-size:11px;margin-top:8px}
+  .hero-art-cap .ha-badge{font-size:9.8px;padding:2px 8px}
+}
 .eyebrow{
   display:inline-flex;align-items:center;gap:9px;
   font-size:13px;font-weight:600;color:var(--gold);
@@ -425,49 +456,6 @@ ul{margin:0;padding:0;list-style:none}
 @media (max-width:720px){
   .stat-grid{grid-template-columns:1fr 1fr}
 }
-
-/* ---------- 발성 공명·과학 원리 컨셉 비주얼 ---------- */
-.resonance-visual{
-  position:relative;margin:clamp(18px,2.4vw,28px) 0 0;
-  border:1px solid rgba(216,184,119,.22);border-radius:var(--radius);
-  background:linear-gradient(165deg,rgba(22,28,50,.94),rgba(12,16,31,.96));
-  overflow:hidden;
-  box-shadow:0 26px 60px -38px rgba(0,0,0,.95), inset 0 1px 0 rgba(255,240,205,.05);
-}
-.resonance-visual .res-frame{position:relative;aspect-ratio:16/9;background:#0b1322;overflow:hidden}
-.resonance-visual .res-frame::after{
-  content:"";position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(180deg,rgba(11,13,26,0) 62%,rgba(11,13,26,.42) 100%);
-}
-.resonance-visual img{width:100%;height:100%;object-fit:cover;object-position:center}
-.resonance-visual .res-badge{
-  position:absolute;top:14px;right:14px;z-index:1;
-  display:inline-flex;align-items:center;gap:6px;
-  font-size:11.5px;font-weight:800;letter-spacing:.08em;color:var(--gold-2);
-  padding:6px 12px;border-radius:999px;
-  background:rgba(11,13,26,.72);border:1px solid rgba(216,184,119,.34);
-  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
-}
-.resonance-visual .res-cap{
-  display:flex;align-items:center;gap:12px;
-  padding:15px 20px 16px;
-  border-top:1px solid rgba(216,184,119,.16);
-  background:linear-gradient(180deg,rgba(216,184,119,.05),rgba(216,184,119,0));
-}
-.resonance-visual .res-ico{
-  flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
-  font-size:18px;color:#d5bc88;
-  background:linear-gradient(180deg,#090c18 0%,#151c33 100%);
-  border:1px solid rgba(216,184,119,.20);
-  box-shadow:inset 0 1px 2px rgba(0,0,0,.78),inset 0 -1px 0 rgba(255,240,205,.055),0 1px 0 rgba(255,240,205,.05);
-}
-.resonance-visual .res-ico .ic{
-  width:19px;height:19px;
-  filter:drop-shadow(0 1px 0 rgba(255,246,224,.26)) drop-shadow(0 -1px 0 rgba(0,0,0,.5));
-}
-.resonance-visual .res-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
-.resonance-visual .res-txt b{font-size:15.5px;font-weight:800;color:var(--gold-2);letter-spacing:-.01em}
-.resonance-visual .res-txt span{font-size:13px;color:var(--muted);line-height:1.5}
 
 /* ---------- summary box ---------- */
 .summary{
@@ -578,6 +566,36 @@ section.block{padding:clamp(56px,7vw,96px) 0;scroll-margin-top:88px}
   .lesson-grid{grid-template-columns:1fr}
 }
 
+/* ---------- 스튜디오 사진 배너 (수강 안내) ---------- */
+.studio-banner{
+  display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+  margin-top:clamp(26px,3vw,38px);border:1px solid var(--line-2);border-radius:var(--radius);
+  overflow:hidden;background:linear-gradient(165deg,#171e38,#0f1428);
+  box-shadow:0 30px 60px -42px rgba(0,0,0,.95);
+}
+.studio-banner .studio-photo{position:relative;min-height:320px;background:#070b16}
+.studio-banner .studio-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 34%}
+.studio-banner .studio-photo::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,rgba(15,20,40,0) 62%,rgba(15,20,40,.72) 100%),linear-gradient(0deg,rgba(11,13,26,.35),transparent 42%)}
+.studio-banner .studio-copy{padding:clamp(24px,3.2vw,40px);display:flex;flex-direction:column;justify-content:center}
+.studio-banner .studio-label{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.studio-banner h3{margin-top:12px;font-size:clamp(1.3rem,2.4vw,1.8rem);font-weight:800;letter-spacing:-.025em}
+.studio-banner .studio-desc{margin-top:12px;font-size:15.4px;color:var(--muted);line-height:1.78;max-width:36em}
+.studio-banner .studio-desc b{color:#ece9df;font-weight:700}
+.studio-banner .studio-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.studio-banner .studio-chips span{font-size:12.4px;font-weight:700;color:var(--gold-2);border:1px solid var(--line-2);border-radius:999px;padding:5px 12px;background:rgba(216,184,119,.07)}
+@media (max-width:860px){
+  .studio-banner{grid-template-columns:1fr;border-radius:18px;margin-top:18px}
+  .studio-banner .studio-photo{min-height:0;aspect-ratio:16/10}
+  .studio-banner .studio-photo::after{background:linear-gradient(0deg,rgba(15,20,40,.78),rgba(15,20,40,0) 55%)}
+  .studio-banner .studio-copy{padding:17px 16px 19px}
+  .studio-banner .studio-label{font-size:10.4px}
+  .studio-banner h3{margin-top:7px;font-size:1.12rem}
+  .studio-banner .studio-desc{margin-top:7px;font-size:13px;line-height:1.62}
+  .studio-banner .studio-chips{margin-top:11px;gap:5px}
+  .studio-banner .studio-chips span{font-size:10.8px;padding:4px 9px}
+}
+
 /* ---------- app ---------- */
 .app-panel{
   margin-top:38px;border:1px solid var(--line);border-radius:26px;
@@ -684,6 +702,9 @@ section.block{padding:clamp(56px,7vw,96px) 0;scroll-margin-top:88px}
 }
 .secondary-contact{margin-top:18px;font-size:14.5px;color:var(--muted);line-height:1.9}
 .secondary-contact.center{text-align:center}
+.secondary-contact .sc-sep{margin:0 9px;color:rgba(216,184,119,.45)}
+.secondary-contact .sc-handle,.sc-note .sc-handle{color:var(--gold-2);font-weight:800;letter-spacing:.01em}
+.secondary-contact.sc-note{margin-top:4px;font-size:13.4px;color:var(--dim);line-height:1.7}
 .secondary-contact a{color:var(--gold-2);text-decoration:underline;text-decoration-color:rgba(216,184,119,.55);text-underline-offset:3px}
 .secondary-contact a:hover{color:var(--gold-2)}
 @media (max-width:880px){
@@ -908,6 +929,42 @@ footer .copy{margin-top:18px;color:#5f5f74;font-size:12.5px}
   filter:drop-shadow(0 1px 0 rgba(255,255,255,.6)) drop-shadow(0 -1px 0 rgba(86,62,14,.35));
 }
 
+/* 상담 채널 2안 · 은은한 다크 틴트 (네이버 플레이스 / 카카오톡) */
+.channel.naver{
+  border-color:rgba(45,180,0,.30);
+  background:
+    radial-gradient(420px 200px at 90% -10%,rgba(45,180,0,.14),transparent 70%),
+    linear-gradient(165deg,rgba(18,40,32,.92),rgba(13,24,26,.92));
+}
+.channel.naver .c-ico{
+  background:linear-gradient(180deg,#16402e,#123325);
+  border-color:#2db400;color:#4ade80;
+  box-shadow:inset 0 1px 2px rgba(0,0,0,.6),inset 0 -1px 0 rgba(74,222,128,.14),0 0 18px -8px rgba(45,180,0,.6);
+}
+.channel.naver .c-ico .ic{filter:drop-shadow(0 1px 0 rgba(74,222,128,.35)) drop-shadow(0 -1px 0 rgba(0,0,0,.5))}
+.channel.naver .btn{
+  background:#0e3322;border-color:#1e6e46;color:#6ee7b7;
+  box-shadow:0 14px 28px -22px rgba(45,180,0,.7);
+}
+.channel.naver .btn:hover{background:#12412b;border-color:#2db400;color:#a7f3d0}
+.channel.kakao{
+  border-color:rgba(202,171,28,.30);
+  background:
+    radial-gradient(420px 200px at 90% -10%,rgba(202,171,28,.14),transparent 70%),
+    linear-gradient(165deg,rgba(42,36,16,.92),rgba(24,22,16,.92));
+}
+.channel.kakao .c-ico{
+  background:linear-gradient(180deg,#3b3313,#332c10);
+  border-color:#caab1c;color:#fee500;
+  box-shadow:inset 0 1px 2px rgba(0,0,0,.6),inset 0 -1px 0 rgba(254,229,0,.14),0 0 18px -8px rgba(202,171,28,.6);
+}
+.channel.kakao .c-ico .ic{filter:drop-shadow(0 1px 0 rgba(254,229,0,.35)) drop-shadow(0 -1px 0 rgba(0,0,0,.5))}
+.channel.kakao .btn{
+  background:#30290e;border-color:#7c6918;color:#fde047;
+  box-shadow:0 14px 28px -22px rgba(202,171,28,.7);
+}
+.channel.kakao .btn:hover{background:#3c3311;border-color:#caab1c;color:#fef08a}
+
 /* 히어로 특허 뱃지(금) 안 아이콘: 판에 눌린 음각 */
 .patent-badge .pb-ico{display:inline-flex;align-items:center;flex:none}
 .patent-badge .ic{width:1.1em;height:1.1em;color:#3a2d09}
@@ -1061,13 +1118,6 @@ details.summary>p{padding:0 22px 20px}
   details.summary>summary{padding:12px 15px;font-size:12.2px;gap:8px}
   details.summary>p{padding:0 15px 14px;font-size:13.4px;line-height:1.7}
   .sum-chev{width:21px;height:21px;font-size:11px}
-  .resonance-visual{margin:12px 0 0;border-radius:15px}
-  .resonance-visual .res-badge{top:9px;right:9px;font-size:9.8px;padding:4px 8px;letter-spacing:.06em}
-  .resonance-visual .res-cap{padding:10px 12px 11px;gap:9px}
-  .resonance-visual .res-ico{width:27px;height:27px;border-radius:8px;font-size:14px}
-  .resonance-visual .res-ico .ic{width:15px;height:15px}
-  .resonance-visual .res-txt b{font-size:12.8px}
-  .resonance-visual .res-txt span{font-size:11.2px;line-height:1.45}
 
   /* 공통 섹션 머리 */
   .sec-label{font-size:10.6px}
@@ -1161,6 +1211,8 @@ details.summary>p{padding:0 22px 20px}
   .channel .btn{margin-top:8px;padding:9px 7px;font-size:12px}
   .channel .c-badge{top:10px;right:10px;font-size:9.6px;padding:3px 8px}
   .secondary-contact{margin-top:10px;font-size:12.2px;line-height:1.7}
+  .secondary-contact .sc-sep{margin:0 5px}
+  .secondary-contact.sc-note{margin-top:3px;font-size:11.4px;line-height:1.6}
   .info-grid{grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
   .info{padding:10px 9px;border-radius:13px}
   .info h3{font-size:9.2px;letter-spacing:.1em}
@@ -1225,18 +1277,26 @@ details.summary>p{padding:0 22px 20px}
   <!-- HERO · 홈 -->
   <section class="panel hero" id="home" role="tabpanel" aria-labelledby="tab-home" tabindex="-1">
     <div class="wrap">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>서울 마포구 연남동 · 홍대입구역 인근 보컬 레슨</p>
-      <h1 id="hero-title">노래는 예술이며,<br><span class="gold">소리는 과학</span>입니다.</h1>
-      <p class="hero-why">두루뭉술한 설명 대신, <strong>얼굴 근육 컨트롤을 직접 시범 보이고</strong> 하나하나 체계적으로 잡아 드립니다.</p>
-      <p><span class="patent-badge"><span class="pb-ico" aria-hidden="true"><svg class="ic"><use href="#i-award"></use></svg></span>발성 훈련 보조 기구 등록특허 제10-2519216호</span></p>
-      <p class="lead">
-        보컬 트레이너 <b>정현호</b>는 17년 넘게 소리와 발성을 연구해 왔고, 17년간 보컬 레슨을 진행해 왔습니다.
-        특허 받은 발성으로 <b>고음·저음, 음치·박치, 성대결절·성대 폴립</b>까지 교정합니다.
-        발성 훈련 보조 기구 <b>등록특허(제10-2519216호)</b>와 수강생 전용 연습 앱(개발 중)까지 —
-        감이 아니라 원리로, 학원에 가지 않는 날에도 매일 늘어나는 레슨입니다.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#contact">상담·예약 안내 보기</a>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>서울 마포구 연남동 · 홍대입구역 인근 보컬 레슨</p>
+          <h1 id="hero-title">노래는 예술이며,<br><span class="gold">소리는 과학</span>입니다.</h1>
+          <p class="hero-why">두루뭉술한 설명 대신, <strong>얼굴 근육 컨트롤을 직접 시범 보이고</strong> 하나하나 체계적으로 잡아 드립니다.</p>
+          <p><span class="patent-badge"><span class="pb-ico" aria-hidden="true"><svg class="ic"><use href="#i-award"></use></svg></span>발성 훈련 보조 기구 등록특허 제10-2519216호</span></p>
+          <p class="lead">
+            보컬 트레이너 <b>정현호</b>는 17년 넘게 소리와 발성을 연구해 왔고, 17년간 보컬 레슨을 진행해 왔습니다.
+            특허 받은 발성으로 <b>고음·저음, 음치·박치, 성대결절·성대 폴립</b>까지 교정합니다.
+            발성 훈련 보조 기구 <b>등록특허(제10-2519216호)</b>와 수강생 전용 연습 앱(개발 중)까지 —
+            감이 아니라 원리로, 학원에 가지 않는 날에도 매일 늘어나는 레슨입니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">상담·예약 안내 보기</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/hero-resonance.webp" width="1344" height="756" alt="연호 스튜디오 발성 공명·과학 원리 컨셉 비주얼 — 어두운 남색 배경 위에 금빛 고리와 파동이 겹치며 호흡·공명·발성의 원리를 시각화한 3D 아트 이미지" fetchpriority="high" decoding="async">
+          <figcaption class="hero-art-cap"><span class="ha-badge">콘셉트 비주얼</span>발성 공명·과학 원리 비주얼 · 호흡·공명·발성의 원리를 시각화한 콘셉트 이미지 (실제 기구 사진이 아닙니다)</figcaption>
+        </figure>
       </div>
 
       <div class="stat-grid" role="list">
@@ -1245,20 +1305,6 @@ details.summary>p{padding:0 22px 20px}
         <div class="stat" role="listitem"><b>770+</b><span>수강생 누적 리뷰<br>숨고 5.0점 만점</span></div>
         <div class="stat" role="listitem"><b>개발 중</b><span>수강생 전용 연습 앱<br>365일 연습실</span></div>
       </div>
-
-      <figure class="resonance-visual" aria-labelledby="resonance-visual-cap">
-        <div class="res-frame">
-          <img src="yh-resonance-visual.png" width="1344" height="756" alt="연호 스튜디오 발성 공명·과학 원리 컨셉 비주얼 — 어두운 남색 배경 위에 금빛 고리와 파동이 겹치며 호흡·공명·발성의 원리를 시각화한 3D 아트 이미지" loading="lazy" decoding="async">
-          <span class="res-badge">콘셉트 비주얼</span>
-        </div>
-        <figcaption class="res-cap" id="resonance-visual-cap">
-          <span class="res-ico" aria-hidden="true"><svg class="ic"><use href="#i-voice"></use></svg></span>
-          <span class="res-txt">
-            <b>발성 공명·과학 원리 비주얼</b>
-            <span>호흡·공명·발성의 원리를 시각화한 콘셉트 이미지 · 실제 기구 사진이 아닙니다.</span>
-          </span>
-        </figcaption>
-      </figure>
 
       <details class="summary" id="at-a-glance" open>
         <summary><span class="sum-h">한눈에 보기</span><span class="sum-chev" aria-hidden="true">＋</span></summary>
@@ -1329,6 +1375,20 @@ details.summary>p{padding:0 22px 20px}
       <p class="sec-label">Lesson · 수강 안내</p>
       <h2 class="sec-title" id="lessons-title">수강료와 레슨 방식은 투명하게</h2>
       <p class="sec-sub">등록을 재촉하지 않습니다. 먼저 목소리를 진단받고, 방향이 맞을 때 시작하세요.</p>
+
+      <figure class="studio-banner">
+        <div class="studio-photo">
+          <img src="assets/studio-mic.jpg" width="1122" height="1402" alt="연호 스튜디오의 콘덴서 마이크와 팝 필터" loading="lazy" decoding="async">
+        </div>
+        <figcaption class="studio-copy">
+          <p class="studio-label">YH Studio · 연남동 스튜디오</p>
+          <h3>노래는 예술이며, 소리는 과학입니다</h3>
+          <p class="studio-desc">서울 마포구 연남동 239-20 3층, 홍대입구역 인근의 <b>연호 스튜디오</b>에서 1:1 집중 맞춤 레슨이 진행됩니다. 두루뭉술한 설명 대신 얼굴 근육 컨트롤을 직접 시범 보이고, 고음·저음·성대결절·성대 폴립·음치·박치까지 하나하나 체계적으로 잡아 드립니다.</p>
+          <div class="studio-chips">
+            <span>1:1 집중 맞춤 레슨</span><span>등록 전 무료 특강</span><span>365일 연습실 무료</span>
+          </div>
+        </figcaption>
+      </figure>
 
       <div class="lesson-grid">
         <div class="price-card">
@@ -1561,20 +1621,21 @@ details.summary>p{padding:0 22px 20px}
           <a class="c-phone" href="tel:02-337-1960">02-337-1960</a>
           <a class="btn btn-primary" href="tel:02-337-1960">전화 걸기</a>
         </article>
-        <article class="channel">
+        <article class="channel naver">
           <div class="c-ico" aria-hidden="true"><svg class="ic"><use href="#i-pin"></use></svg></div>
           <h3>네이버 플레이스로 상담하기</h3>
           <p class="c-desc">네이버 플레이스에서 상담과 함께 위치·리뷰·길찾기를 한 번에 확인하실 수 있습니다.</p>
           <a class="btn btn-ghost" href="https://naver.me/FzSE5UYm" target="_blank" rel="noopener">네이버 플레이스로 상담하기</a>
         </article>
-        <article class="channel">
+        <article class="channel kakao">
           <div class="c-ico" aria-hidden="true"><svg class="ic"><use href="#i-chat"></use></svg></div>
           <h3>카톡 상담하기</h3>
           <p class="c-desc">카카오톡 오픈채팅으로 1:1 상담을 받습니다. 궁금한 점을 편하게 남겨 주세요.</p>
           <a class="btn btn-ghost" href="https://open.kakao.com/me/YHstudio" target="_blank" rel="noopener">카톡 상담하기</a>
         </article>
       </div>
-      <p class="secondary-contact">보조 채널 · <a href="https://talk.naver.com/ct/w5zpvo?frm=mnmb&frm=nmb_detail#nafullscreen" target="_blank" rel="noopener">네이버 톡톡 1:1 문의</a></p>
+      <p class="secondary-contact">보조 채널 · <a href="https://talk.naver.com/ct/w5zpvo?frm=mnmb&frm=nmb_detail#nafullscreen" target="_blank" rel="noopener">네이버 톡톡 1:1 문의</a><span class="sc-sep" aria-hidden="true">|</span>피클(Pickle) AI 비서 문의 · <b class="sc-handle">@junghyeonho25</b></p>
+      <p class="secondary-contact sc-note">피클(Pickle) 앱 이용자는 <b class="sc-handle">@junghyeonho25</b>로 AI 비서에게 바로 문의하실 수 있습니다.</p>
 
       <div class="info-grid">
         <div class="info">
