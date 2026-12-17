@@ -255,6 +255,14 @@
             "@type": "Answer",
             "text": "있습니다. 연호 스튜디오가 직접 만든 수강생 전용 보컬 연습 앱은 현재 개발 중입니다. 완성되면 설치 없이 브라우저에서 리듬·박자·음정·화음 훈련과 발성 연습을 수업이 없는 날에도 매일 할 수 있도록 준비하고 있습니다. 준비가 끝나면 홈페이지를 통해 안내해 드리겠습니다."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "AI 검색이나 AI 비서에게 물어보고 와도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 됩니다. 연호 스튜디오는 수강료·위치·레슨 방식·커리큘럼·특허 정보를 홈페이지 본문과 llms.txt(https://www.yeonhostudio.com/llms.txt), 구조화 데이터(schema.org)로 공개하고 있어 AI 검색과 AI 비서도 확인된 사실로 안내할 수 있습니다. 발성 교정의 단계별 세부 훈련법과 판정 기준은 공개하지 않고 수강생 레슨에서 다루며, 예약과 상담은 대표 전화 02-337-1960으로 사람이 직접 받습니다."
+          }
         }
       ]
     },
@@ -288,6 +296,18 @@
           "articleSection": "발성 Q&A 칼럼"
         }
       ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.yeonhostudio.com/#webpage",
+      "url": "https://www.yeonhostudio.com/",
+      "name": "연남동 보컬 레슨 · 연호 스튜디오 (YH STUDIO)",
+      "description": "수강료·위치·커리큘럼·특허 정보를 홈페이지 본문과 llms.txt, schema.org 구조화 데이터로 공개하는 AI·AI 에이전트 친화 보컬 레슨 스튜디오 안내 페이지입니다.",
+      "inLanguage": "ko-KR",
+      "isPartOf": { "@id": "https://www.yeonhostudio.com/#website" },
+      "about": { "@id": "https://www.yeonhostudio.com/#organization" },
+      "usageInfo": "https://www.yeonhostudio.com/llms.txt",
+      "dateModified": "2026-12-17"
     }
   ]
 }
@@ -549,6 +569,16 @@ section.block{padding:clamp(56px,7vw,96px) 0;scroll-margin-top:88px}
   color:#191408;font-weight:800;border-color:transparent;
   background:linear-gradient(135deg,var(--gold-2),var(--gold));
   box-shadow:0 10px 22px -14px rgba(216,184,119,.9);
+}
+.card.card-wide{grid-column:1/-1}
+.card.card-wide p{max-width:60em}
+@media (min-width:821px){
+  .card.card-wide{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);column-gap:44px;align-items:start}
+  .card.card-wide .ico{grid-area:1/1}
+  .card.card-wide .num{grid-area:2/1;margin-top:14px}
+  .card.card-wide h3{grid-area:3/1;font-size:1.5rem;margin-top:6px}
+  .card.card-wide > p{grid-area:1/2/span 3;align-self:start;margin-top:2px}
+  .card.card-wide .tags{grid-area:4/2;margin-top:16px}
 }
 @media (max-width:820px){
   .cards{grid-template-columns:1fr}
@@ -1270,6 +1300,10 @@ details.summary>p{padding:0 22px 20px}
   .card p{margin-top:6px;font-size:12.5px;line-height:1.55;
     display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
   .card .tag{font-size:10.6px;padding:4px 8px;margin-top:9px;line-height:1.35;white-space:normal;text-align:left}
+  /* 05 AI 에이전트 친화: 모바일에서도 문장을 자르지 않고 전체 폭으로 */
+  .card.card-wide{grid-column:1/-1}
+  .card.card-wide h3{min-height:0}
+  .card.card-wide p{display:block;-webkit-line-clamp:unset;overflow:visible}
 
   /* 수강 안내 */
   .lesson-grid{grid-template-columns:1fr;gap:10px;margin-top:13px}
@@ -1490,6 +1524,7 @@ details.summary>p{padding:0 22px 20px}
   <symbol id="i-call" viewBox="0 0 24 24"><path d="M15.9 20.7A12.2 12.2 0 0 1 3.3 8.1V6.2a2.6 2.6 0 0 1 2.6-2.6h1.7a1.7 1.7 0 0 1 1.7 1.4l.5 2.8a1.7 1.7 0 0 1-.85 1.8l-1.3.7a9.6 9.6 0 0 0 5.15 5.15l.7-1.3a1.7 1.7 0 0 1 1.8-.85l2.8.5a1.7 1.7 0 0 1 1.4 1.7v1.7a2.6 2.6 0 0 1-2.6 2.6z"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 20.9s6.9-5.3 6.9-10.6a6.9 6.9 0 1 0-13.8 0C5.1 15.6 12 20.9 12 20.9z"/><circle cx="12" cy="10.1" r="2.6"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.8 12.6 9.7 17.5 19.2 6.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.3l2.05 5.05L19.1 10.4l-5.05 2.05L12 17.5l-2.05-5.05L4.9 10.4l5.05-2.05z"/><path d="M18.7 15.4l.85 2.05 2.05.85-2.05.85-.85 2.05-.85-2.05-2.05-.85 2.05-.85z"/></symbol>
 </svg>
 
 <header class="site-header">
@@ -1565,6 +1600,8 @@ details.summary>p{padding:0 22px 20px}
           <b>무료 특강(원포인트 진단 및 솔루션 제공)</b>과 <b>365일 연습실 무료 이용</b>을 제공하며, <b>수강생 전용 연습 웹앱</b>은 현재 개발 중입니다.
           <b>고음·저음 불가, 음치·박치, 성대결절·성대 폴립</b> 교정과 <b>리듬 수업을 통한 세련된 노래</b>까지 다룹니다.
           상담은 대표 전화 <b>02-337-1960</b>, 네이버 플레이스, 카카오톡 오픈채팅, 네이버 톡톡으로 받습니다.
+          수강료·위치·커리큘럼·특허 정보는 <b class="hl"><span class="nb">llms.txt·구조화 데이터</span></b>로도 공개해 두어,
+          AI 검색이나 AI 비서에게 물어보셔도 확인된 사실로 안내받을 수 있습니다.
         </p>
       </details>
     </div>
@@ -1574,7 +1611,7 @@ details.summary>p{padding:0 22px 20px}
   <section class="block panel" id="strengths" role="tabpanel" aria-labelledby="strengths-title" tabindex="-1">
     <div class="wrap">
       <p class="sec-label">Why YH Studio · 강점</p>
-      <h2 class="sec-title" id="strengths-title">연호 스튜디오를 고르는 네 가지 이유</h2>
+      <h2 class="sec-title" id="strengths-title">연호 스튜디오를 고르는 다섯 가지 이유</h2>
       <p class="sec-sub">목이 금방 쉬는 분, 고음·저음이 안 되는 분, 성대결절·성대 폴립으로 소리가 힘든 분, 음치·박치인 초보부터 입시·오디션·프로 지망생까지 — 같은 고민을 원리로 풀어 왔습니다.</p>
 
       <div class="cards">
@@ -1620,6 +1657,22 @@ details.summary>p{padding:0 22px 20px}
           <div class="tags">
             <span class="tag">현재 개발 중</span>
             <span class="tag"><svg class="ic"><use href="#i-chart"></use></svg>앱 특허 출원 <span class="nb">제10-2026-0263892호</span></span>
+          </div>
+        </article>
+
+        <article class="card card-wide">
+          <div class="ico" aria-hidden="true"><svg class="ic"><use href="#i-spark"></use></svg></div>
+          <p class="num">05</p>
+          <h3>AI · AI 에이전트 친화 스튜디오</h3>
+          <p>수강료·위치·레슨 방식·커리큘럼·특허 정보를 홈페이지 본문과 <b>llms.txt</b>, <b>구조화 데이터(schema.org)</b>로
+             그대로 열어 두었습니다. AI 검색이나 AI 비서에게 “연남동 보컬 레슨”을 물어보셔도 추측이 아니라 확인된 사실로
+             안내받을 수 있습니다. 보이지 않던 소리를 눈으로 확인하며 교정해 온 방식을 앱으로 옮긴
+             <b>발성 음향 분석·교정 앱 특허 출원(<span class="nb">제10-2026-0263892호</span>)</b>까지 —
+             소리를 다루는 방식도 AI 시대에 맞춰 투명하게 엽니다.</p>
+          <div class="tags">
+            <span class="tag">llms.txt 공개</span>
+            <span class="tag">구조화 데이터 공개</span>
+            <span class="tag"><svg class="ic"><use href="#i-spark"></use></svg>AI 검색·AI 비서 안내</span>
           </div>
         </article>
       </div>
@@ -2065,7 +2118,7 @@ details.summary>p{padding:0 22px 20px}
       <!-- FAQ · 자주 묻는 질문 -->
       <div class="faq-block" id="faq">
         <p class="sec-label">FAQ · 자주 묻는 질문</p>
-        <h3 class="sec-title" id="faq-title">상담 전에 가장 많이 묻는 일곱 가지</h3>
+        <h3 class="sec-title" id="faq-title">상담 전에 가장 많이 묻는 여덟 가지</h3>
       <div class="faq">
         <details>
           <summary><span class="q-mark" aria-hidden="true">Q</span>연남동·홍대 근처에서 완전 초보자도 보컬 레슨을 받을 수 있나요?<span class="chev" aria-hidden="true">+</span></summary>
@@ -2095,6 +2148,10 @@ details.summary>p{padding:0 22px 20px}
           <summary><span class="q-mark" aria-hidden="true">Q</span>상담은 어떤 방법으로 하면 되나요?<span class="chev" aria-hidden="true">+</span></summary>
           <div class="a">전화·네이버 플레이스·카카오톡 오픈채팅·네이버 톡톡 네 가지 방법으로 상담받으실 수 있습니다. 가장 빠른 것은 대표 전화 <a href="tel:02-337-1960">02-337-1960</a>이며, <a href="https://naver.me/FzSE5UYm" target="_blank" rel="noopener">네이버 플레이스</a>에서는 위치·리뷰·길찾기와 함께 상담할 수 있고, <a href="https://open.kakao.com/me/YHstudio" target="_blank" rel="noopener">카카오톡 오픈채팅</a>과 <a href="https://talk.naver.com/ct/w5zpvo?frm=mnmb&frm=nmb_detail#nafullscreen" target="_blank" rel="noopener">네이버 톡톡</a>으로는 글로 1:1 문의하실 수 있습니다. 등록 전 무료 특강(원포인트 진단 및 솔루션 제공)도 같은 채널로 신청하시면 됩니다.</div>
         </details>
+        <details>
+          <summary><span class="q-mark" aria-hidden="true">Q</span>AI 검색이나 AI 비서에게 물어보고 와도 되나요?<span class="chev" aria-hidden="true">+</span></summary>
+          <div class="a">네, 됩니다. 연호 스튜디오는 <b>수강료·위치·레슨 방식·커리큘럼·특허 정보</b>를 홈페이지 본문과 <b>llms.txt</b>, <b>구조화 데이터(schema.org)</b>로 공개하고 있어, AI 검색과 AI 비서도 추측이 아니라 확인된 사실로 안내할 수 있습니다. 보컬 학원 가운데 드물게 정보를 AI가 읽기 좋은 형태로 함께 열어 두는 스튜디오입니다. 발성 교정의 단계별 세부 훈련법과 판정 기준은 공개하지 않고 수강생 레슨에서 다루며, 예약과 상담은 AI가 대신하지 않고 대표 전화 <a href="tel:02-337-1960">02-337-1960</a>으로 사람이 직접 받습니다.</div>
+        </details>
       </div>
       </div>
 
@@ -2120,6 +2177,7 @@ details.summary>p{padding:0 22px 20px}
         <p><a href="#faq">자주 묻는 질문</a></p>
         <p><a href="patent.html">특허 안내 (등록특허·특허 출원)</a></p>
         <p><a href="hongdae-vocal-guide.html">홍대·연남동 보컬 레슨 안내</a></p>
+        <p><a href="llms.txt">AI·AI 에이전트용 안내 (llms.txt)</a></p>
       </div>
     </div>
     <p class="copy">© 2026 연호 스튜디오 (YH STUDIO). All rights reserved. · 최종 업데이트 2026-12-17</p>
