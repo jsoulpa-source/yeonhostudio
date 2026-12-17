@@ -221,6 +221,20 @@ ul,ol{margin:0;padding:0;list-style:none}
   .header-in{min-height:64px}
 }
 
+@media (max-width:520px){
+  .header-in{min-height:62px;padding:9px 0;gap:8px}
+  .brand{gap:8px}
+  .brand-mark{width:34px;height:34px;border-radius:9px;font-size:14.5px}
+  .brand-txt b{font-size:13.6px;white-space:nowrap}
+  .header-right{gap:7px}
+  .header-tel{font-size:12.2px;padding:7px 10px;gap:5px;white-space:nowrap}
+  .header-tel .ic{font-size:12.5px}
+  .nav-contact{font-size:12.4px;padding:8px 12px;white-space:nowrap}
+}
+@media (max-width:400px){
+  .header-tel .ic{display:none}
+}
+
 main{padding:clamp(22px,3vw,40px) 0 clamp(46px,6vw,80px)}
 .crumbs{display:flex;align-items:center;gap:9px;font-size:12.8px;color:var(--dim);margin-top:6px;flex-wrap:wrap}
 .crumbs a{color:var(--muted)}
@@ -281,6 +295,7 @@ section.qa{margin-top:clamp(38px,5vw,58px);scroll-margin-top:86px}
   background:var(--gold);transform:rotate(45deg);opacity:.85;
 }
 .body-copy ul li b{color:var(--ink)}
+.body-copy ul + p{margin-top:14px}
 .inline-link{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:14.4px;color:var(--gold-2);margin-top:14px}
 .inline-link .ic{font-size:14px}
 .price-table{width:100%;margin-top:14px;border-collapse:collapse;font-size:14.6px}
