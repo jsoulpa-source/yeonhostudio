@@ -482,6 +482,10 @@ section.panel{scroll-margin-top:calc(var(--hdr) + var(--tabh) + 12px)}
 section#home.panel{padding:clamp(26px,3.2vw,48px) 0 clamp(14px,2vw,26px)}
 section.block.panel{padding:clamp(40px,5vw,72px) 0 clamp(44px,5vw,80px);scroll-margin-top:calc(var(--hdr) + var(--tabh) + 12px)}
 section.block.panel + section.block.panel{border-top:1px solid var(--line)}
+/* 강점 탭: 맨 위 #why → #demo → 강점 카드 */
+section.block.panel.panel--strengths{padding-top:0}
+.panel--strengths > .why{margin-top:0;border-top:0;padding-top:clamp(30px,3.6vw,58px)}
+.panel--strengths .strengths-body{margin-top:clamp(34px,4.4vw,64px);padding-top:clamp(32px,4vw,56px);border-top:1px solid var(--line)}
 
 /* ---------- small labels ---------- */
 .eyebrow{
@@ -690,23 +694,8 @@ details.summary>p a{color:var(--orange-2);text-decoration:underline;text-underli
   font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
   padding:10px 14px;border:1px solid currentColor;border-radius:2px;
 }
-.demo-copy--orange .demo-link{color:#0f0903}
 .demo-copy--gold .demo-link{color:var(--orange-2);border-color:var(--line-2)}
 .demo-copy--gold .demo-link:hover{border-color:var(--orange);color:var(--orange)}
-.demo-copy--orange .demo-link:hover{background:#0f0903;color:var(--orange)}
-
-.demo-stills{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:1px;
-  border:1px solid var(--line-2);background:var(--line);
-}
-.demo-stills figure{margin:0;background:var(--bg-2);position:relative;overflow:hidden}
-.demo-stills img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;display:block;filter:saturate(.92) contrast(1.04) brightness(.93);transition:filter .2s ease}
-.demo-stills figure:hover img{filter:saturate(1) contrast(1.04) brightness(1)}
-.demo-stills figcaption{
-  display:flex;align-items:center;gap:10px;padding:10px 14px;border-top:1px solid var(--line);
-  font-size:12px;color:var(--muted);letter-spacing:-.01em;
-}
-.demo-stills figcaption span{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--orange);border:1px solid rgba(255,90,31,.45);padding:1px 5px}
 .demo-note{margin-top:14px;font-size:12px;color:var(--dim);line-height:1.7}
 @media (max-width:760px){
   .demo-split{grid-template-columns:1fr}
@@ -714,8 +703,6 @@ details.summary>p a{color:var(--orange-2);text-decoration:underline;text-underli
   .demo-copy{min-height:0;padding:22px 18px 24px}
   .demo-copy--gold{border-left:0;border-top:1px solid var(--line-2)}
   .demo-split--rev .demo-copy--gold{border-right:0;border-top:1px solid var(--line-2)}
-  .demo-stills{grid-template-columns:1fr 1fr 1fr}
-  .demo-stills figcaption{flex-direction:column;align-items:flex-start;gap:4px;font-size:11px;padding:8px 10px}
 }
 
 /* ---------- strengths (cards) ---------- */
@@ -798,7 +785,7 @@ details.summary>p a{color:var(--orange-2);text-decoration:underline;text-underli
 .studio-desc b{color:var(--ink);font-weight:700}
 .studio-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
 .studio-chips span{font-family:var(--mono);font-size:11px;font-weight:600;color:var(--gold-2);border:1px solid var(--line-2);border-radius:2px;padding:5px 10px;background:transparent;letter-spacing:.02em}
-.studio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;margin-top:22px;border:1px solid var(--line-2);background:var(--line)}
+.studio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:22px;border:1px solid var(--line-2);background:var(--line)}
 .studio-grid figure{margin:0;position:relative;background:var(--bg-2);overflow:hidden}
 .studio-grid img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;filter:saturate(.94) contrast(1.04) brightness(.92);transition:filter .25s ease,transform .35s ease}
 .studio-grid figure:hover img{filter:saturate(1.02) contrast(1.04) brightness(1)}
@@ -810,6 +797,7 @@ details.summary>p a{color:var(--orange-2);text-decoration:underline;text-underli
 @media (max-width:860px){
   .studio-head{grid-template-columns:1fr}
   .studio-grid{grid-template-columns:1fr 1fr}
+  .studio-grid figure:last-child{grid-column:1/-1}
 }
 
 /* ---------- curriculum ---------- */
@@ -923,6 +911,26 @@ details.summary>p a{color:var(--orange-2);text-decoration:underline;text-underli
 .faq .a b{color:var(--ink);font-weight:700}
 .faq .a a{color:var(--orange-2);text-decoration:underline;text-underline-offset:3px}
 .cta-note{margin-top:22px;font-family:var(--mono);font-size:11.5px;color:var(--dim);text-align:center;letter-spacing:.02em}
+/* 등록 전 1:1 무료 특강 — 강조 배너 */
+.free-intro{
+  position:relative;margin-top:clamp(20px,2.6vw,30px);
+  border:1px solid var(--orange);border-radius:2px;
+  background:linear-gradient(180deg,rgba(255,90,31,.18),rgba(255,90,31,.05));
+  padding:clamp(20px,2.8vw,32px) clamp(18px,2.8vw,32px) clamp(20px,2.8vw,30px) clamp(22px,3vw,38px);
+}
+.free-intro::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--orange)}
+.fi-kicker{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--orange-2)}
+.fi-title{margin-top:10px;font-size:clamp(1.45rem,3.3vw,2.3rem);font-weight:800;letter-spacing:-.035em;line-height:1.24;color:#fff}
+.fi-title b{color:var(--orange);font-weight:800}
+.fi-dash{color:var(--dim);font-weight:400}
+.fi-desc{margin-top:12px;font-size:clamp(.98rem,1.4vw,1.08rem);color:#d9d6cf;line-height:1.7;max-width:60em}
+.fi-desc b{color:#fff;font-weight:700}
+@media (max-width:760px){
+  .free-intro{padding:16px 14px 16px 18px}
+  .fi-kicker{font-size:9.5px}
+  .fi-title{font-size:clamp(1.22rem,5.8vw,1.6rem)}
+  .fi-desc{font-size:13px;margin-top:8px}
+}
 .faq-more{margin-top:16px}
 
 /* ---------- contact / info ---------- */
@@ -932,16 +940,16 @@ details.summary>p a{color:var(--orange-2);text-decoration:underline;text-underli
 .channel .c-ico{width:38px;height:38px;border-radius:2px;display:grid;place-items:center;background:var(--panel);border:1px solid var(--line-2);color:var(--orange)}
 .channel .c-ico .ic{width:54%;height:auto;aspect-ratio:1/1}
 .channel.primary .c-ico{background:var(--orange);border-color:var(--orange);color:#0a0a0a}
-.channel.naver .c-ico{color:#4ade80;border-color:rgba(74,222,128,.4)}
 .channel.kakao .c-ico{color:#fee500;border-color:rgba(254,229,0,.4)}
+.channel.primary.talk{background:linear-gradient(180deg,rgba(255,90,31,.16),var(--bg-2) 62%)}
+.channel.primary.talk h3{font-size:1.2rem;font-weight:700}
+.channel.primary.talk .btn{font-size:15.5px;padding:14px 16px;font-weight:800}
 .channel h3{font-size:1.04rem;font-weight:600;margin-top:14px}
 .channel .c-desc{margin-top:8px;font-size:13.8px;color:var(--muted);line-height:1.7;flex:1}
 .channel .c-phone{display:block;margin-top:12px;font-family:var(--mono);font-size:1.28rem;font-weight:600;color:var(--orange-2);letter-spacing:.01em;line-height:1.2}
 .channel .btn{width:100%;margin-top:14px;padding:11px 14px;font-size:14px}
 .channel .c-badge{position:absolute;top:16px;right:16px;font-family:var(--mono);font-size:10px;font-weight:700;color:#0a0a0a;letter-spacing:.06em;background:var(--orange);border-radius:2px;padding:3px 7px}
 .channel.primary .btn-ghost,.channel .btn-ghost{border-color:var(--line-2)}
-.channel.naver .btn-ghost{color:#86efac;border-color:rgba(74,222,128,.4)}
-.channel.naver .btn-ghost:hover{background:rgba(74,222,128,.12);color:#bbf7d0}
 .channel.kakao .btn-ghost{color:#fde047;border-color:rgba(254,229,0,.4)}
 .channel.kakao .btn-ghost:hover{background:rgba(254,229,0,.1);color:#fef08a}
 .secondary-contact{margin-top:16px;font-size:13.5px;color:var(--muted);line-height:1.9}
@@ -1100,6 +1108,8 @@ footer .tel{font-family:var(--mono)}
   .tab .tab-prefix{display:none}
   section#home.panel{padding:16px 0 12px}
   section.block.panel{padding:28px 0 34px}
+  .panel--strengths > .why{padding-top:20px}
+  .panel--strengths .strengths-body{margin-top:22px;padding-top:20px}
   .eyebrow{font-size:10px;padding:5px 9px;gap:7px;letter-spacing:.08em}
   .hero h1{font-size:clamp(1.75rem,8vw,2.15rem);margin-top:14px;line-height:1.16}
   .hero-why{margin-top:12px;font-size:14px;line-height:1.62}
@@ -1143,7 +1153,8 @@ footer .tel{font-family:var(--mono)}
   .studio h3{font-size:1.2rem}
   .studio-desc{font-size:13px}
   .studio-chips span{font-size:10px;padding:4px 8px}
-  .studio-grid{margin-top:14px}
+  .studio-grid{margin-top:14px;grid-template-columns:1fr}
+  .studio-grid figure:last-child{grid-column:auto}
   .studio-grid figcaption{font-size:10.5px;padding:7px 8px;gap:5px;min-height:40px;display:block}
   .studio-grid figcaption span{display:block;margin-bottom:2px}
   .curriculum{margin-top:26px;padding-top:22px}
@@ -1238,7 +1249,7 @@ footer .tel{font-family:var(--mono)}
   html{scroll-behavior:auto}
   .btn:hover{transform:none}
   .panel{animation:none}
-  .studio-grid img,.demo-stills img{transition:none}
+  .studio-grid img{transition:none}
 }
 @media (forced-colors:active){
   .ic{color:CanvasText}
@@ -1351,6 +1362,10 @@ footer .tel{font-family:var(--mono)}
       </details>
     </div>
 
+  </section>
+
+  <!-- STRENGTHS · 강점 -->
+  <section class="block panel panel--strengths" id="strengths" role="tabpanel" aria-labelledby="strengths-title" tabindex="-1">
     <!-- WHY · 일반 보컬 트레이닝 vs 연호 스튜디오 -->
     <section class="why" id="why" aria-labelledby="why-title">
       <div class="wrap">
@@ -1406,8 +1421,7 @@ footer .tel{font-family:var(--mono)}
           <div class="demo-copy demo-copy--orange">
             <p class="demo-kicker">DEMO 01 — 얼굴 근육</p>
             <h3>얼굴 근육을,<br>직접 움직여 보여 드립니다.</h3>
-            <p class="demo-line">막힌 곳을 손가락으로 짚어 드리듯, 같은 자리에서 같이 해 봅니다.</p>
-            <a class="demo-link" href="#contact">1:1 무료 특강 신청 →</a>
+            <p class="demo-line">소리를 크게 내도 목이 아프지 않은 턱 모양 — 막힌 곳을 손가락으로 짚어 드리듯, 같은 자리에서 같이 해 봅니다.</p>
           </div>
         </div>
 
@@ -1419,34 +1433,16 @@ footer .tel{font-family:var(--mono)}
             <p class="demo-kicker">DEMO 02 — 혀의 위치</p>
             <h3>목 조임 방지 연습</h3>
             <p class="demo-line">바깥 근육뿐 아니라 입안 혀의 위치와 목 안쪽 공간을 컨트롤해 고음에서도 목이 조이지 않도록 잡는 시범입니다.</p>
-            <a class="demo-link" href="#contact">상담·예약 안내 →</a>
+            <a class="demo-link" href="#contact">1:1 무료 특강 →</a>
           </div>
-        </div>
-
-        <div class="demo-stills">
-          <figure>
-            <img src="assets/demo-still-01.webp" width="696" height="920" alt="얼굴 근육 시범 스틸컷" loading="lazy" decoding="async">
-            <figcaption><span>STILL 01</span>얼굴 근육 시범</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/demo-still-02.webp" width="696" height="920" alt="호흡 시범 스틸컷" loading="lazy" decoding="async">
-            <figcaption><span>STILL 02</span>호흡 시범</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/demo-still-03.webp" width="696" height="920" alt="소리 내는 모습의 발성 시범 스틸컷" loading="lazy" decoding="async">
-            <figcaption><span>STILL 03</span>발성 시범</figcaption>
-          </figure>
         </div>
 
         <p class="demo-note">※ 위 시범 컷은 발성 원리를 설명하기 위한 시범 모델의 재현 영상이며, 수강생의 실제 수업 영상이 아닙니다. 세부 훈련법과 수치는 1:1 레슨에서 안내합니다.</p>
       </div>
     </section>
-  </section>
 
-  <!-- STRENGTHS · 강점 -->
-  <section class="block panel" id="strengths" role="tabpanel" aria-labelledby="strengths-title" tabindex="-1">
-    <div class="wrap">
-      <p class="sec-label">Why YEONHO STUDIO · 강점</p>
+    <div class="wrap strengths-body">
+      <p class="sec-label">03 / STRENGTHS — 강점</p>
       <h2 class="sec-title" id="strengths-title">연호 스튜디오를 고르는 다섯 가지 이유</h2>
       <p class="sec-sub">목이 금방 쉬는 분, 고음·저음이 안 되는 분, 성대결절·성대 폴립으로 소리가 힘든 분, 음치·박치인 초보부터 입시·오디션·프로 지망생까지 — 같은 고민을 원리로 풀어 왔습니다.</p>
 
@@ -1537,12 +1533,16 @@ footer .tel{font-family:var(--mono)}
         </div>
         <div class="studio-grid">
           <figure>
-            <img src="assets/studio-desk-mic.jpg" width="1600" height="1200" alt="연호 스튜디오 레슨 데스크 — 콘덴서 마이크와 키보드, 모니터 스피커" loading="lazy" decoding="async">
-            <figcaption><span>01</span>레슨 데스크 — 콘덴서 마이크</figcaption>
+            <img src="assets/studio-desk-mic.jpg" width="1600" height="1067" alt="연호 스튜디오 레슨 데스크 클로즈업 — 노이만(Neumann) 콘덴서 마이크와 태블릿 DAW 파형, 키보드, 마우스" loading="lazy" decoding="async">
+            <figcaption><span>01</span>레슨 데스크 — 노이만(Neumann) 마이크</figcaption>
           </figure>
           <figure>
-            <img src="assets/studio-desk-tannoy.jpg" width="1600" height="1098" alt="연호 스튜디오의 TANNOY 모니터 스피커와 데스크" loading="lazy" decoding="async">
+            <img src="assets/studio-desk-tannoy.jpg" width="1600" height="1067" alt="연호 스튜디오의 TANNOY 모니터 스피커와 구강·비강 발성 해부 일러스트가 띄워진 모니터, 태블릿 DAW 화면" loading="lazy" decoding="async">
             <figcaption><span>02</span>TANNOY 모니터 스피커</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/studio-desk-main.jpg" width="1600" height="1067" alt="연호 스튜디오 메인 데스크 — 큰 모니터에 연호스튜디오 홈페이지, 노이만 마이크, 태블릿 DAW, TANNOY 모니터 스피커" loading="lazy" decoding="async">
+            <figcaption><span>03</span>메인 데스크 — 연호스튜디오 홈페이지와 장비</figcaption>
           </figure>
         </div>
       </div>
@@ -1999,22 +1999,28 @@ footer .tel{font-family:var(--mono)}
     <div class="wrap">
       <p class="sec-label">Contact · 오시는 길 · 상담·예약</p>
       <h2 class="sec-title" id="contact-title">전화 한 통, 채팅 한 줄이면 충분합니다</h2>
-      <p class="sec-sub">전화 · 네이버 플레이스 · 카카오톡 중 편한 방법으로 문의해 주세요. 등록 전 무료 특강(원포인트 진단 및 솔루션 제공)도 같은 채널로 신청하실 수 있습니다.</p>
+      <p class="sec-sub">네이버 톡톡 1:1 문의 · 전화 · 카카오톡 중 편한 방법으로 문의해 주세요. 등록 전 1:1 무료 특강(원포인트 진단 및 솔루션)도 같은 채널로 신청하실 수 있습니다.</p>
+
+      <div class="free-intro" role="note" aria-label="등록 전 1:1 무료 특강">
+        <p class="fi-kicker">BEFORE YOU REGISTER · 등록 전</p>
+        <p class="fi-title"><b>1:1 무료 특강</b> <span class="fi-dash">—</span> 원포인트 진단 및 솔루션</p>
+        <p class="fi-desc">수강료를 내기 전에, 지금 목소리가 어디서 막히는지 <b>직접 진단</b>하고 <b>해결 방법(솔루션)</b>까지 받아 가세요. 등록을 재촉하지 않습니다.</p>
+      </div>
 
       <div class="channel-grid">
-        <article class="channel primary">
-          <span class="c-badge">가장 빠른 상담</span>
+        <article class="channel primary talk">
+          <span class="c-badge">가장 간편한 상담</span>
+          <div class="c-ico" aria-hidden="true"><svg class="ic"><use href="#i-chat"></use></svg></div>
+          <h3>네이버 톡톡 1:1 문의</h3>
+          <p class="c-desc">네이버 톡톡으로 1:1 상담을 받습니다. 레슨 문의·무료 특강 예약·궁금한 점을 편하게 남겨 주세요.</p>
+          <a class="btn btn-primary" href="https://talk.naver.com/ct/w5zpvo?frm=mnmb&amp;frm=nmb_detail#nafullscreen" target="_blank" rel="noopener">네이버 톡톡 1:1 문의</a>
+        </article>
+        <article class="channel tel">
           <div class="c-ico" aria-hidden="true"><svg class="ic"><use href="#i-call"></use></svg></div>
           <h3>전화 걸기</h3>
           <p class="c-desc">레슨 문의와 무료 특강 예약을 스튜디오 대표번호로 바로 받습니다.</p>
           <a class="c-phone" href="tel:02-337-1960">02-337-1960</a>
-          <a class="btn btn-primary" href="tel:02-337-1960">전화 걸기</a>
-        </article>
-        <article class="channel naver">
-          <div class="c-ico" aria-hidden="true"><svg class="ic"><use href="#i-pin"></use></svg></div>
-          <h3>네이버 플레이스로 상담하기</h3>
-          <p class="c-desc">네이버 플레이스에서 상담과 함께 위치·리뷰·길찾기를 한 번에 확인하실 수 있습니다.</p>
-          <a class="btn btn-ghost" href="https://naver.me/FzSE5UYm" target="_blank" rel="noopener">네이버 플레이스로 상담하기</a>
+          <a class="btn btn-ghost" href="tel:02-337-1960">전화 걸기</a>
         </article>
         <article class="channel kakao">
           <div class="c-ico" aria-hidden="true"><svg class="ic"><use href="#i-chat"></use></svg></div>
@@ -2023,7 +2029,7 @@ footer .tel{font-family:var(--mono)}
           <a class="btn btn-ghost" href="https://open.kakao.com/me/YHstudio" target="_blank" rel="noopener">카톡 상담하기</a>
         </article>
       </div>
-      <p class="secondary-contact">보조 채널 · <a href="https://talk.naver.com/ct/w5zpvo?frm=mnmb&frm=nmb_detail#nafullscreen" target="_blank" rel="noopener">네이버 톡톡 1:1 문의</a><span class="sc-sep" aria-hidden="true">|</span>피클(Pickle) AI 비서 문의 · <b class="sc-handle">@junghyeonho25</b></p>
+      <p class="secondary-contact">보조 채널 · <a href="https://naver.me/FzSE5UYm" target="_blank" rel="noopener">네이버 플레이스</a> (위치·리뷰·길찾기)<span class="sc-sep" aria-hidden="true">|</span>피클(Pickle) AI 비서 문의 · <b class="sc-handle">@junghyeonho25</b></p>
       <p class="secondary-contact sc-note">피클(Pickle) 앱 이용자는 <b class="sc-handle">@junghyeonho25</b>로 AI 비서에게 바로 문의하실 수 있습니다.</p>
 
       <div class="info-grid">
