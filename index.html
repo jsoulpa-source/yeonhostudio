@@ -175,7 +175,9 @@
         "고음 훈련",
         "호흡과 공명",
         "음정과 박자 교정",
-        "입시·오디션 보컬"
+        "입시·오디션 보컬",
+        "결혼식 축가 단기 속성 레슨",
+        "축가 키 맞춤 반주(MR) 편집"
       ],
       "mainEntityOfPage": "https://www.yeonhostudio.com/"
     },
@@ -254,6 +256,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "있습니다. 연호 스튜디오가 직접 만든 수강생 전용 보컬 연습 앱은 현재 개발 중입니다. 완성되면 설치 없이 브라우저에서 리듬·박자·음정·화음 훈련과 발성 연습을 수업이 없는 날에도 매일 할 수 있도록 준비하고 있습니다. 준비가 끝나면 홈페이지를 통해 안내해 드리겠습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "결혼식 축가 레슨도 받을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 결혼식 축가 단기 속성 레슨을 따로 하고 있습니다. 짧은 기간에 무대에 올라가야 하는 분을 위해 키(Key) 맞춤 반주(MR) 편집, 당일 준비물·입장 동선·무대 매너·멘트 설계, 당일 리허설 꿀팁(현장 음향·마이크·동선 체크), 긴장을 다스리는 멘탈 케어와 현실적인 상담까지 노래와 함께 잡습니다. 예비 신랑·신부 두 분이 같이 받는 2:1 커리큘럼 레슨도 가능하며, 결혼식이 몰리는 봄·가을 축가 시즌에는 일정을 미리 확인하시는 편이 좋습니다. 상담은 대표 전화 02-337-1960이나 네이버 톡톡·카카오톡 오픈채팅으로 받습니다."
           }
         },
         {
@@ -737,6 +747,45 @@ section.block{padding:clamp(56px,7vw,96px) 0;scroll-margin-top:88px}
   .curriculum .cur-step p{margin-top:5px;font-size:11.2px;line-height:1.52}
 }
 
+/* ---------- 결혼식 축가 단기 속성 전문 (2026-12-18) ---------- */
+.cur-wedding{
+  position:relative;margin-top:clamp(26px,3vw,38px);padding:clamp(22px,3vw,34px);
+  border:1px solid rgba(232,168,190,.28);border-radius:var(--radius);overflow:hidden;
+  background:
+    radial-gradient(620px 280px at 100% -10%,rgba(232,168,190,.13),transparent 66%),
+    radial-gradient(520px 240px at 0% 110%,rgba(216,184,119,.10),transparent 68%),
+    linear-gradient(170deg,#1c1a33,#111428);
+}
+.cur-wedding::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(420px 200px at 88% 108%,rgba(150,120,230,.10),transparent 70%);
+}
+.cur-wedding > *{position:relative;z-index:1}
+.cur-wedding .cw-kicker{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:#f0b9c9;text-transform:uppercase}
+.cur-wedding h4{margin:10px 0 0;font-size:clamp(1.12rem,2vw,1.42rem);font-weight:800;line-height:1.4;letter-spacing:-.02em}
+.cur-wedding .cw-lead{margin-top:10px;font-size:14.6px;color:var(--muted);line-height:1.72;max-width:52em}
+.cur-wedding .cw-list{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cur-wedding .cw-list li{
+  position:relative;border:1px solid var(--line);border-radius:14px;padding:15px 16px 14px;
+  background:rgba(11,13,26,.46);
+}
+.cur-wedding .cw-list b{display:flex;align-items:flex-start;gap:7px;font-size:14.8px;font-weight:800;color:#f4f2ec;letter-spacing:-.01em;line-height:1.42}
+.cur-wedding .cw-list b .ic{width:1.05em;height:1.05em;margin-top:.18em;color:#f0b9c9}
+.cur-wedding .cw-list span{display:block;margin-top:7px;font-size:13.4px;color:var(--muted);line-height:1.66}
+.cur-wedding .cw-note{margin-top:16px;font-size:13px;color:var(--dim);line-height:1.7}
+.cur-wedding .cw-note b{color:#e9d9a8;font-weight:700}
+@media (max-width:760px){
+  .cur-wedding{margin-top:20px;padding:16px 15px;border-radius:16px}
+  .cur-wedding .cw-kicker{font-size:10px}
+  .cur-wedding h4{margin-top:7px;font-size:1.05rem}
+  .cur-wedding .cw-lead{margin-top:7px;font-size:12.6px;line-height:1.6}
+  .cur-wedding .cw-list{grid-template-columns:1fr;gap:8px;margin-top:13px}
+  .cur-wedding .cw-list li{padding:11px 12px 10px;border-radius:11px}
+  .cur-wedding .cw-list b{font-size:12.9px;gap:5px}
+  .cur-wedding .cw-list span{margin-top:5px;font-size:11.6px;line-height:1.55}
+  .cur-wedding .cw-note{margin-top:11px;font-size:11.4px;line-height:1.6}
+}
+
 /* ---------- app ---------- */
 .app-panel{
   margin-top:38px;border:1px solid var(--line);border-radius:26px;
@@ -938,6 +987,8 @@ footer .copy{margin-top:18px;color:#5f5f74;font-size:12.5px}
   border:1px solid var(--line,rgba(216,184,119,.16));border-radius:16px;
   background:rgba(11,13,26,.42);padding:22px 22px 20px;
 }
+#reviews a.rv-featured .rv-id{margin:0}
+#reviews a.rv-featured .rv-id .rv-platform{margin:0 0 10px}
 #reviews .rv-id .rv-stars{margin-bottom:10px}
 #reviews .rv-name{font-size:15.5px;font-weight:800;color:#f4f2ec;letter-spacing:-.01em}
 #reviews .rv-name span{display:block;margin-top:4px;font-size:13px;font-weight:600;color:var(--dim,#7e7d96);letter-spacing:0}
@@ -1732,6 +1783,7 @@ details.summary>p{padding:0 22px 20px}
               <li><b>성대결절 · 성대 폴립</b>으로 소리가 힘든 분 <span class="hint">전문 교정</span></li>
               <li><b>음치 · 박치</b> 교정이 필요한 완전 초보</li>
               <li>목 안 쉬고 완곡하게 부르고 싶은 분 · 입시·오디션·프로 지망생</li>
+              <li><b>결혼식 축가</b>를 준비하는 예비 신랑·신부 <span class="hint">단기 속성</span></li>
               <li>취미로 제대로 배우고 싶은 직장인</li>
             </ul>
           </div>
@@ -1809,6 +1861,32 @@ details.summary>p{padding:0 22px 20px}
           </li>
         </ol>
       </div>
+
+      <!-- 결혼식 축가 단기 속성 전문 (2026-12-18) -->
+      <article class="cur-wedding" id="wedding">
+        <p class="cw-kicker">Wedding Song · 결혼식 축가 단기 속성</p>
+        <h4>결혼식 축가 단기 속성 전문 — 짧은 준비 기간, 무대는 한 번뿐</h4>
+        <p class="cw-lead">축가 시즌에는 한두 달 안에 예식 날짜가 정해집니다. 노래만 늘리는 레슨이 아니라, 그날 하객 앞에서 끝까지 해내는 데 필요한 것까지 함께 짭니다.</p>
+        <ul class="cw-list">
+          <li>
+            <b><svg class="ic" aria-hidden="true"><use href="#i-note"></use></svg>키(Key) 맞춤 반주(MR) 편집 지원</b>
+            <span>내 목소리에 맞는 키로 반주(MR)를 편집해, 원곡 키에서 무리하지 않고 편하게 부를 수 있게 맞춥니다.</span>
+          </li>
+          <li>
+            <b><svg class="ic" aria-hidden="true"><use href="#i-pin"></use></svg>당일 준비물 · 입장 동선 · 무대 매너 · 멘트 설계</b>
+            <span>무엇을 들고 들어가 어디에 서고, 언제 마이크를 잡고, 첫 소절 전에 무슨 말을 할지까지 순서대로 짜 드립니다.</span>
+          </li>
+          <li>
+            <b><svg class="ic" aria-hidden="true"><use href="#i-voice"></use></svg>당일 리허설 꿀팁</b>
+            <span>현장 음향·마이크 레벨·입장 동선을 예식 전에 미리 확인하는 체크 포인트.</span>
+          </li>
+          <li>
+            <b><svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg>현실적 상담 &amp; 멘탈 케어</b>
+            <span>완벽한 축가보다 하객에게 오래 남는 축가. 짧은 시간 안에 최대 효과를 내도록 현실적인 준비 범위를 같이 정하고, 긴장을 다스리는 법까지 함께 연습합니다.</span>
+          </li>
+        </ul>
+        <p class="cw-note"><b>신랑·신부 2:1 커플 레슨</b>도 가능합니다. 두 사람의 목소리와 화음을 함께 맞추고, 1절·2절을 어떻게 나눌지까지 상의해 구성합니다.</p>
+      </article>
     </div>
   </section>
 
@@ -1852,7 +1930,7 @@ details.summary>p{padding:0 22px 20px}
     <div class="rv-head">
       <div class="rv-head-txt">
         <h2 class="sec-title" id="reviews-title">먼저 다닌 사람들이 남긴 말</h2>
-        <p class="sec-sub">상담 글보다 오래 남는 건, 수업을 듣고 나온 사람의 문장입니다. 숨고·당근·Google에 수강생이 직접 남긴 실제 후기를 원문 그대로 옮겼습니다. 카드를 누르면 해당 플랫폼의 실제 후기 페이지로 새 창에서 이동합니다.</p>
+        <p class="sec-sub">상담 글보다 오래 남는 건, 수업을 듣고 나온 사람의 문장입니다. 숨고·당근·Google에 수강생이 직접 남긴 실제 후기와 네이버 블로그에 직접 쓴 축가 레슨 후기를 원문 그대로 옮겼습니다. 카드를 누르면 해당 원문 페이지로 새 창에서 이동합니다.</p>
       </div>
       <a class="rv-more-link" href="https://soomgo.com/profile/users/2858596#reviews" target="_blank" rel="noopener noreferrer">
         숨고 실제 후기 더 보기 <span class="arw" aria-hidden="true">→</span>
@@ -1875,6 +1953,25 @@ details.summary>p{padding:0 22px 20px}
     </div>
 
     <p class="rv-swipe" aria-hidden="true">← 옆으로 넘기면 후기가 더 나옵니다 →</p>
+
+    <!-- 네이버 블로그 실제 후기 · 김** 님 (신랑신부 셀프 축가, 2026-04-01) -->
+    <a class="rv-featured" href="https://m.blog.naver.com/amore0809/224236592491" target="_blank" rel="noopener noreferrer" data-source="naver" aria-label="김** 님의 네이버 블로그 축가 레슨 후기 원문 보기">
+      <blockquote class="rv-quote" cite="https://m.blog.naver.com/amore0809/224236592491">
+        <span class="rv-mark" aria-hidden="true">“</span>
+        <p>바탕화면 인체 구조도를 통해 소리나는 원리를 이해하기 쉽게 반복적으로 알려주시고, 보조기구 특허도 가지고 계신만큼 발성과 소리에 진심이십니다. (…) 쌤이랑 상의 끝에 [1절]은 영상 + 녹음으로 대체하고, [2절] 때 짠! 서프라이즈로 돌아서 마이크를 잡고 라이브를 하기로 했어요.</p>
+        <p class="rv-pull">쌤도 신랑신부 축가는 못 해도 된다! 그냥 한다는 거 자체가 이미 성공이다!! 라는 마인드여서 준비하는 과정 동안 스트레스 받지 않고 즐겁게 배울 수 있었어요.</p>
+      </blockquote>
+      <div class="rv-id">
+        <span class="rv-platform">네이버 블로그</span>
+        <p class="rv-name">김** 님<span>네이버 블로그 후기 · 2026.04.01 · 신랑신부 셀프 축가</span></p>
+        <ul class="rv-tags" aria-label="후기 분류">
+          <li>축가</li>
+          <li>2:1 커플 레슨</li>
+          <li>신랑신부</li>
+        </ul>
+        <span class="rv-src">블로그 원문 보기 <span class="arw" aria-hidden="true">↗</span></span>
+      </div>
+    </a>
 
     <div class="rv-grid">
 
@@ -1995,7 +2092,7 @@ details.summary>p{padding:0 22px 20px}
       <a class="rv-more-link" href="https://blog.naver.com/PostList.naver?blogId=shoutleader&amp;categoryNo=11" target="_blank" rel="noopener noreferrer">네이버 블로그 후기 더 보기 <span class="arw" aria-hidden="true">→</span></a>
     </div>
 
-    <p class="rv-note">※ 후기는 숨고·당근·Google에 수강생이 직접 남긴 원문을 가공 없이 그대로 옮겼습니다. 이름은 각 플랫폼에 표시된 공개 표기를 바탕으로 일부 글자만 남기고 별표(*)로 가렸습니다(숨고 강**·박**, Google·당근 프로필 이름). 카드를 누르면 각 플랫폼의 실제 후기 페이지로 새 창에서 이동합니다.</p>
+    <p class="rv-note">※ 후기는 숨고·당근·Google·네이버 블로그에 수강생이 직접 남긴 원문을 가공 없이 그대로 옮겼습니다(축가 후기는 블로그 원문 일부 발췌, 가운데는 ‘(…)’로 줄임). 이름은 각 플랫폼에 표시된 공개 표기를 바탕으로 일부 글자만 남기고 별표(*)로 가렸습니다(숨고 강**·박**, Google·당근 프로필 이름, 블로그 김**). 카드를 누르면 원문 페이지로 새 창에서 이동합니다.</p>
   </div>
 </section>
 <!-- /REVIEWS -->
@@ -2161,7 +2258,7 @@ details.summary>p{padding:0 22px 20px}
       <!-- FAQ · 자주 묻는 질문 -->
       <div class="faq-block" id="faq">
         <p class="sec-label">FAQ · 자주 묻는 질문</p>
-        <h3 class="sec-title" id="faq-title">상담 전에 가장 많이 묻는 여덟 가지</h3>
+        <h3 class="sec-title" id="faq-title">상담 전에 가장 많이 묻는 아홉 가지</h3>
       <div class="faq">
         <details>
           <summary><span class="q-mark" aria-hidden="true">Q</span>연남동·홍대 근처에서 완전 초보자도 보컬 레슨을 받을 수 있나요?<span class="chev" aria-hidden="true">+</span></summary>
@@ -2190,6 +2287,10 @@ details.summary>p{padding:0 22px 20px}
         <details>
           <summary><span class="q-mark" aria-hidden="true">Q</span>상담은 어떤 방법으로 하면 되나요?<span class="chev" aria-hidden="true">+</span></summary>
           <div class="a">전화·네이버 플레이스·카카오톡 오픈채팅·네이버 톡톡 네 가지 방법으로 상담받으실 수 있습니다. 가장 빠른 것은 대표 전화 <a href="tel:02-337-1960">02-337-1960</a>이며, <a href="https://naver.me/FzSE5UYm" target="_blank" rel="noopener">네이버 플레이스</a>에서는 위치·리뷰·길찾기와 함께 상담할 수 있고, <a href="https://open.kakao.com/me/YHstudio" target="_blank" rel="noopener">카카오톡 오픈채팅</a>과 <a href="https://talk.naver.com/ct/w5zpvo?frm=mnmb&frm=nmb_detail#nafullscreen" target="_blank" rel="noopener">네이버 톡톡</a>으로는 글로 1:1 문의하실 수 있습니다. 등록 전 무료 특강(원포인트 진단 및 솔루션 제공)도 같은 채널로 신청하시면 됩니다.</div>
+        </details>
+        <details>
+          <summary><span class="q-mark" aria-hidden="true">Q</span>결혼식 축가 레슨도 받을 수 있나요?<span class="chev" aria-hidden="true">+</span></summary>
+          <div class="a">네, <b>결혼식 축가 단기 속성 레슨</b>을 따로 하고 있습니다. 짧은 기간에 무대를 올라가야 하는 분을 위해 <b>키(Key) 맞춤 반주(MR) 편집</b>, <b>당일 준비물·입장 동선·무대 매너·멘트 설계</b>, <b>당일 리허설 꿀팁(현장 음향·마이크·동선 체크)</b>, 그리고 긴장을 다스리는 <b>멘탈 케어와 현실적인 상담</b>까지 노래와 함께 잡습니다. 예비 신랑·신부 두 분이 같이 받는 2:1 커리큘럼 레슨도 가능하며, 축가 준비는 1절·2절 구성을 어떻게 나눌지까지 함께 짜 드립니다. 결혼식이 몰리는 봄·가을 축가 시즌에는 일정을 미리 확인하시는 편이 좋아, 상담은 대표 전화 <a href="tel:02-337-1960">02-337-1960</a>이나 네이버 톡톡·카카오톡 오픈채팅으로 받습니다.</div>
         </details>
         <details>
           <summary><span class="q-mark" aria-hidden="true">Q</span>AI 검색이나 AI 비서에게 물어보고 와도 되나요?<span class="chev" aria-hidden="true">+</span></summary>
@@ -2223,7 +2324,7 @@ details.summary>p{padding:0 22px 20px}
         <p><a href="llms.txt">AI·AI 에이전트용 안내 (llms.txt)</a></p>
       </div>
     </div>
-    <p class="copy">© 2026 연호 스튜디오 (YH STUDIO). All rights reserved. · 최종 업데이트 2026-12-17</p>
+    <p class="copy">© 2026 연호 스튜디오 (YH STUDIO). All rights reserved. · 최종 업데이트 2026-12-18</p>
   </div>
 </footer>
 <script>
