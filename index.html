@@ -738,15 +738,15 @@ details.summary>p a{color:var(--orange-2);text-decoration:underline;text-underli
 }
 
 /* ---------- lessons ---------- */
-.lesson-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:1px;margin-top:34px;align-items:start;border:1px solid var(--line);background:var(--line)}
-.price-card{background:linear-gradient(180deg,rgba(255,90,31,.06),rgba(11,11,11,0) 48%),var(--bg-2);padding:30px 28px}
+.lesson-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:1px;margin-top:34px;align-items:stretch;border:1px solid var(--line);background:var(--line)}
+.price-card{display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(255,90,31,.06),rgba(11,11,11,0) 48%),var(--bg-2);padding:30px 28px}
 .price-card .price-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .price-card .amount{
   font-size:clamp(2.1rem,3.8vw,2.75rem);font-weight:800;color:#fff;letter-spacing:-.04em;line-height:1.15;
 }
 .price-card .amount em{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--orange);font-weight:700;margin-left:10px;letter-spacing:.06em}
 .price-card .price-note{margin-top:8px;font-size:14px;color:var(--muted);line-height:1.6}
-.price-card .perks{margin-top:20px;display:grid;gap:1px;border:1px solid var(--line);background:var(--line)}
+.price-card .perks{margin-top:20px;flex:1;display:grid;gap:1px;border:1px solid var(--line);background:var(--line)}
 .price-card .perk{position:relative;display:block;background:var(--panel);padding:14px 16px 13px 19px}
 .price-card .perk::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--orange)}
 .price-card .perk-k{display:block;font-size:clamp(1.1rem,1.8vw,1.36rem);font-weight:800;color:var(--orange);letter-spacing:-.03em;line-height:1.3}
@@ -767,8 +767,11 @@ details.summary>p a{color:var(--orange-2);text-decoration:underline;text-underli
 .side-card.highlight h3{color:var(--orange);margin-bottom:6px}
 .side-card.highlight p{color:var(--ink);margin-top:0}
 .side-card.highlight p b{color:#fff}
+.lesson-art{position:relative;margin:0;width:100%}
+.lesson-art img{display:block;width:100%;height:auto;aspect-ratio:1344/756;mix-blend-mode:lighten;-webkit-mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 45%,transparent 100%);mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 45%,transparent 100%);filter:saturate(1.04) contrast(1.02)}
 @media (max-width:860px){
   .lesson-grid{grid-template-columns:1fr}
+  .lesson-art{max-width:520px;margin-left:auto;margin-right:auto}
 }
 
 /* ---------- studio gallery (lessons) ---------- */
@@ -1565,6 +1568,9 @@ footer .tel{font-family:var(--mono)}
               <li>취미로 제대로 배우고 싶은 직장인</li>
             </ul>
           </div>
+          <figure class="lesson-art">
+            <img src="assets/hero-resonance.webp" width="1344" height="756" alt="연호 스튜디오 소리 공명 기하학 아트워크 — 금빛 고리와 파동이 겹치는 3D 발성 공명 비주얼" loading="lazy" decoding="async">
+          </figure>
         </div>
       </div>
 
