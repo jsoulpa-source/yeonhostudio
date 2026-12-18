@@ -8,6 +8,7 @@
   - 스튜디오 실사 사진: 히어로 복도(`assets/studio-corridor.jpg`) + 갤러리(`#studio`) 데스크 3컷 — `studio-desk-mic.jpg`(30125 원본, 노이만 마이크·태블릿 DAW·키보드/마우스 3:2 클로즈업) · `studio-desk-tannoy.jpg`(30126 원본, 탄노이+구강·비강 해부 일러스트·DAW, 모니터 왼쪽 실물 해부 사진과 탄노이 위 아이 얼굴 스티커는 블러/톤다운) · `studio-desk-main.jpg`(30134 원본, 큰 모니터의 연호스튜디오 홈페이지+노이만 마이크+DAW+탄노이; 유명인 사인·아이 사진·브라우저 북마크 바는 크롭 제외, 탄노이 위 아이 얼굴 스티커는 블러). 데스크톱 3열(3:2) · ≤860px 2열(3번째 컷 전체 폭) · ≤760px 1열 스택. 개인 연습실·기타 벽면 사진은 2026-12-18 제외.
   - 사용 금지 자료: 하버드 수료증·보컬 자격증(생년월일 포함) 컷, 모니터 해부도 원본, 5단계 풀세트·4동굴 수치.
 - **가독성·문구 다이어트 (2026-12-18 4차)** — `#strengths` 카드 5장을 큰 오렌지(`#ff5a1f`) 핵심 키워드(`특허 보유` / `17년 이상` / `리뷰 770+ · 숨고 5.0` / `전용 앱 '연호 스튜디오'`(현재 운영 중) / `AI 추천 최적화 스튜디오`) + 1~2줄 본문으로 압축하고 3+2 그리드로 재배치(데스크톱 1440×900에서 5장 모두 한 화면). `#lessons` 「4회 25만 원」 카드에 핵심 혜택 3종(등록 전 1:1 무료 특강 · 365일 연습실 무료 이용 · 전용 연습 앱 무료 제공)을 오렌지 굵은 타이포로 강조, `레슨에서 다루는 것`·`걸리는 시간` 블록 제거(《걸리는 시간》은 FAQ로 이동). `#contact` FAQ는 10문항으로 정리(개인 연습실 365일·24시간 무료 개방, 1회 7만 원·격주·보강, 성대결절·폴립·고음·상담·축가 답변 교체). 연습 앱 상태 `개발 중` → `운영 중`. 데스크 사진 3컷은 같은 크롭·프라이버시 블러를 유지하고 노이즈 감소 + 블랙 레벨/대비 정돈 + 약한 샤프닝으로 재저장(quality 90).
+- **수강 안내 소리 공명 아트워크 (2026-12-18 5차)** — `#lessons` 「4회 25만 원」 카드 오른쪽 칸(「이런 분이 오십니다」 아래)의 빈 회색 사각형을 없애기 위해 기존 골드 공명 웨이브 아트 `assets/hero-resonance.webp`(1344×756, 72KB · 푸딩이 제작)를 글자·캡션 없이 `<figure class="lesson-art">` 1장으로 배치. `.lesson-grid`를 `align-items:stretch`로, 오른쪽 칸을 flex column으로 두고 아트는 16:9 원비율. `.price-card`도 flex column + `.perks{flex:1}`로 두 열의 아래 끝을 맞춘다. 아트는 `mix-blend-mode:lighten` + 방사형 마스크로 패널(`#0e0e0e`)에 자연스럽게 페이드되며, ≤860px 1열에서는 최대 520px 가운데 정렬. `alt="연호 스튜디오 소리 공명 기하학 아트워크 — 금빛 고리와 파동이 겹치는 3D 발성 공명 비주얼"`.
 - **영문 상호 표기 (2026-12-18)** — `YEONHO STUDIO` / `연호스튜디오`로 통일합니다. `YH STUDIO`·`Voice Art`·`YONO` 표기는 쓰지 않습니다.
 - **특허 표기 (2026-12-16 기준)** — 반드시 구분해서 씁니다. 2호를 '등록'으로 쓰면 안 됩니다.
   - 1호 `제10-2519216호` = **등록특허** (발성 훈련 보조 기구, 2023-04-05 등록)
@@ -20,7 +21,7 @@
   - `hongdae-vocal-guide.html` — `/hongdae-vocal-guide.html` 질문형 안내. 소제목을 사람들이 AI에게 묻는 문장 그대로 두고 첫 문단에 답을 먼저 씁니다. `WebPage`·`FAQPage` JSON-LD.
   - `index.html`의 FAQ 영역·푸터에서 두 페이지로 연결하고, `<link rel="alternate" type="text/plain" href=".../llms.txt">`를 넣었습니다. `sitemap.xml`에 신규 URL 2건(`lastmod` 2026-12-17)을 추가했습니다.
 - 구성: `index.html`(랜딩·히어로·7탭·비교 섹션·발성 시범·스튜디오 갤러리·수강생 후기·JSON-LD/FAQ), `llms.txt`, `patent.html`, `hongdae-vocal-guide.html`, `assets/`(앱 아이콘 · `studio-corridor.jpg` + `studio-desk-{mic,tannoy,main}.jpg` 실사 사진 4장 · `demo-face.gif`·`demo-tongue.gif` 시범 GIF 2개), `robots.txt`, `sitemap.xml`, 구글·네이버 소유확인 파일
-  - 컨셉 비주얼: 루트 `yh-resonance-visual.png`(1344×756) — 홈 탭 `.stat-grid` 아래 `.resonance-visual` 카드. 아직 실물 특허 기구가 제작되기 전이라 실물 사진이 아닌 「발성 공명·과학 원리」 콘셉트 이미지(우상단 `콘셉트 비주얼` 배지·캡션 명시)로 둡니다.
+  - 컨셉 비주얼: `assets/hero-resonance.webp`(1344×756, 72KB) — 푸딩이(김민정 님 측)가 만든 3D 골드 공명 웨이브 아트. 2026-12-18 현재는 `#lessons` 오른쪽 칸 `.lesson-art`(글자·캡션 없음)로만 씁니다.
 - 연습 앱(연호 스튜디오 · 비밀 발성 연구실)은 이 저장소가 아니라 **`jsoulpa-source/soul` 저장소의 `gh-pages`** 에서 서비스됩니다 → `https://jsoulpa-source.github.io/soul/vocal-player/`
   - 앱 주소가 `https://jsoulpa-source.github.io/soul/...` 로 유지되어야 브라우저 localStorage 학습 기록이 그대로 남습니다. 이 저장소나 `soul` 저장소에 커스텀 도메인을 다시 붙이면 그 계정의 모든 github.io 주소가 도메인으로 301 되어 앱 기록이 끊어집니다.
 - 옛 주소(`/vocal-player/` 등)는 앱의 새 주소로 넘겨주는 안내 페이지만 둡니다.
