@@ -555,9 +555,9 @@ details[open]>summary{color:var(--violet)}
 .studio .sdesc b{color:var(--ink)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .chips span{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid #d6cdec;border-radius:24px;padding:7px 14px;font-size:14px;font-weight:620;color:var(--ink)}
-.sgallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sgallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .sgallery figure{margin:0}
-.sgallery img{width:100%;aspect-ratio:1.85;border-radius:16px;background:#e9e5fa}
+.sgallery img{width:100%;aspect-ratio:4/3;border-radius:16px;background:#e9e5fa}
 .sgallery figcaption{margin-top:8px;font-size:13.5px;color:var(--muted);line-height:1.45}
 .sgallery figcaption span{font-weight:780;color:var(--violet);margin-right:6px}
 
@@ -874,7 +874,7 @@ footer a:hover{color:#cfc3fc}
         </div>
       </div>
       <figure class="herofig">
-        <img src="assets/studio-desk-mic.jpg" width="1600" height="1067" alt="연호 스튜디오 레슨 데스크 클로즈업 — 노이만(Neumann) 콘덴서 마이크와 태블릿 DAW 파형, 키보드, 마우스" fetchpriority="high" decoding="async">
+        <img src="assets/studio-desk-front.jpg" width="1600" height="1200" alt="연호 스튜디오 레슨 데스크 정면 — 모니터에 연호스튜디오 홈페이지, 노이만(Neumann) 콘덴서 마이크, 태블릿 DAW, 키보드와 TANNOY 모니터 스피커" fetchpriority="high" decoding="async">
         <svg class="stroke" viewBox="0 0 240 60" aria-hidden="true"><path d="M4 44C18 8 30 8 40 34S60 60 70 30 88 4 96 36 112 58 124 30 140 6 152 36 168 56 182 28 196 12 216 26 236 40"/></svg>
       </figure>
     </div>
@@ -1041,16 +1041,20 @@ footer a:hover{color:#cfc3fc}
       </div>
       <div class="sgallery">
         <figure>
-          <img src="assets/studio-desk-mic.jpg" width="1600" height="1067" loading="lazy" decoding="async" alt="연호 스튜디오 레슨 데스크 클로즈업 — 노이만(Neumann) 콘덴서 마이크와 태블릿 DAW 파형, 키보드, 마우스">
-          <figcaption><span>01</span>레슨 데스크 — 노이만(Neumann) 마이크</figcaption>
+          <img src="assets/studio-desk-front.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="연호 스튜디오 레슨 데스크 정면 — 모니터에 연호스튜디오 홈페이지, 노이만(Neumann) 콘덴서 마이크, 태블릿 DAW, 키보드, TANNOY 모니터 스피커와 팩맨 조명·피규어 소품">
+          <figcaption><span>01</span>데스크 정면 — 연호스튜디오 홈페이지와 장비</figcaption>
         </figure>
         <figure>
-          <img src="assets/studio-desk-tannoy.jpg" width="1600" height="1067" loading="lazy" decoding="async" alt="연호 스튜디오의 TANNOY 모니터 스피커와 구강·비강 발성 해부 일러스트가 띄워진 모니터, 태블릿 DAW 화면">
-          <figcaption><span>02</span>TANNOY 모니터 스피커</figcaption>
+          <img src="assets/studio-desk-side.jpg" width="1152" height="864" loading="lazy" decoding="async" alt="연호 스튜디오 레슨 데스크 측면 — TANNOY 모니터 스피커와 연호스튜디오 홈페이지가 띄워진 모니터, 태블릿 DAW, 키보드와 마우스">
+          <figcaption><span>02</span>데스크 측면 — TANNOY 모니터 스피커</figcaption>
         </figure>
         <figure>
-          <img src="assets/studio-desk-main.jpg" width="1600" height="1067" loading="lazy" decoding="async" alt="연호 스튜디오 메인 데스크 — 큰 모니터에 연호스튜디오 홈페이지, 노이만 마이크, 태블릿 DAW, TANNOY 모니터 스피커">
-          <figcaption><span>03</span>메인 데스크 — 연호스튜디오 홈페이지와 장비</figcaption>
+          <img src="assets/studio-guitar.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="연호 스튜디오 벽면에 걸린 어쿠스틱 기타 — 분홍빛 조명이 비치는 방음 패널 벽">
+          <figcaption><span>03</span>기타 영역 — 벽면에 걸린 어쿠스틱 기타</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/studio-practice.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="수강생 개인 연습실 — 흰 책상과 모니터 스피커, 태블릿·키보드, 사무용 의자">
+          <figcaption><span>04</span>수강생 개인 연습실</figcaption>
         </figure>
       </div>
     </div>
@@ -1058,8 +1062,8 @@ footer a:hover{color:#cfc3fc}
     <div class="cards">
       <article class="card" id="coaching">
         <figure>
-          <img src="assets/studio-desk-main.jpg" width="1600" height="1067" loading="lazy" decoding="async" alt="연호 스튜디오 메인 데스크 — 큰 모니터에 연호스튜디오 홈페이지, 노이만 마이크, 태블릿 DAW, TANNOY 모니터 스피커">
-          <figcaption>03 · 메인 데스크 — 연호스튜디오 홈페이지와 장비</figcaption>
+          <img src="assets/studio-desk-side.jpg" width="1152" height="864" loading="lazy" decoding="async" alt="연호 스튜디오 레슨 데스크 측면 — TANNOY 모니터 스피커와 연호스튜디오 홈페이지가 띄워진 모니터, 태블릿 DAW, 키보드와 마우스">
+          <figcaption>02 · 데스크 측면 — TANNOY 모니터 스피커</figcaption>
         </figure>
         <div class="intro">
           <span class="kicker">COACHING</span>
