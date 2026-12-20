@@ -449,6 +449,9 @@ h1 em{font-style:normal;color:var(--violet)}
 .ghost:hover{border-color:var(--violet);color:var(--violet)}
 .textlink{display:inline-flex;align-items:center;gap:4px;font-weight:650;border-bottom:1.5px solid transparent}
 .textlink:hover{border-color:var(--violet)}
+.heroside{display:flex;flex-direction:column;align-items:center;gap:14px}
+.whybtn{display:inline-flex;align-items:center;justify-content:center;gap:5px;line-height:1.3;padding:11px 22px;border-radius:30px;background:var(--violet-soft2);border:1.5px solid #c3b2f4;color:var(--violet-dark);font-weight:700;font-size:15.5px;letter-spacing:-.02em;box-shadow:3px 4px 0 #d9ccff}
+.whybtn:hover{background:#e2d7ff;border-color:var(--violet);color:var(--violet-dark);box-shadow:3px 4px 0 #c9b9f5}
 .herofig{position:relative}
 .herofig img{width:100%;aspect-ratio:1.26;object-position:50% 46%;border-radius:46% 46% 18px 18px / 50% 50% 18px 18px}
 .stroke{position:absolute;width:40%;left:-8%;bottom:3%;stroke:#a9f0d2;fill:none;stroke-width:7;stroke-linecap:round;transform:rotate(-11deg);pointer-events:none}
@@ -789,7 +792,7 @@ footer a:hover{color:#cfc3fc}
 }
 @media(max-width:980px){
   .hero{grid-template-columns:1fr;gap:30px}
-  .herofig{order:2}
+  .heroside{order:2}
   .herofig img{aspect-ratio:1.44;object-position:50% 44%}
   .hero-figure-cap{display:none}
   .trust{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -818,6 +821,8 @@ footer a:hover{color:#cfc3fc}
   h1{font-size:clamp(34px,10vw,50px);margin:14px 0 16px}
   .hero-lead{font-size:16px;line-height:1.58}
   .heroactions{margin-top:20px;gap:16px}
+  .heroside{gap:12px}
+  .whybtn{font-size:15px;padding:11px 16px;box-shadow:2px 3px 0 #d9ccff}
   .trust{margin-top:24px;gap:10px}
   .trust-item{padding:15px 15px 14px;min-height:112px;border-radius:14px}
   .trust-item strong{font-size:clamp(24px,7.4vw,32px)}
@@ -862,6 +867,9 @@ footer a:hover{color:#cfc3fc}
 @media(max-width:380px){
   .trust{grid-template-columns:1fr}
   .trust-item{min-height:0}
+  .heroactions{gap:10px}
+  .heroactions .cta{padding:14px 16px;font-size:15px}
+  .heroactions .textlink{font-size:14.5px}
 }
 @media(max-width:360px){
   .bar{gap:6px}
@@ -912,14 +920,16 @@ footer a:hover{color:#cfc3fc}
         <div class="heroactions">
           <a class="cta" href="#contact">무료 원포인트 교정 신청 ↗</a>
           <a class="textlink" href="#lessons">수강료 보기 ↓</a>
-          <a class="textlink" href="#why">왜 연호 스튜디오인가? ↓</a>
         </div>
       </div>
-      <figure class="herofig">
-        <img src="assets/studio-desk-front.jpg" width="1600" height="1200" alt="연호 스튜디오 레슨 데스크 정면 — 모니터에 연호스튜디오 홈페이지, 노이만(Neumann) 콘덴서 마이크, 태블릿 DAW, 키보드와 TANNOY 모니터 스피커" fetchpriority="high" decoding="async">
-        <p class="herobadge herobadge-bottom"><span class="hb-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="hbtext"><b><span class="heart" aria-hidden="true">♥</span> 무료 원포인트 교정</b><small>30분 + 질의응답 (총 40~50분) · 등록 전 1회 무료</small></span></p>
-        <svg class="stroke" viewBox="0 0 240 60" aria-hidden="true"><path d="M4 44C18 8 30 8 40 34S60 60 70 30 88 4 96 36 112 58 124 30 140 6 152 36 168 56 182 28 196 12 216 26 236 40"/></svg>
-      </figure>
+      <div class="heroside">
+        <figure class="herofig">
+          <img src="assets/studio-desk-front.jpg" width="1600" height="1200" alt="연호 스튜디오 레슨 데스크 정면 — 모니터에 연호스튜디오 홈페이지, 노이만(Neumann) 콘덴서 마이크, 태블릿 DAW, 키보드와 TANNOY 모니터 스피커" fetchpriority="high" decoding="async">
+          <p class="herobadge herobadge-bottom"><span class="hb-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="hbtext"><b><span class="heart" aria-hidden="true">♥</span> 무료 원포인트 교정</b><small>30분 + 질의응답 (총 40~50분) · 등록 전 1회 무료</small></span></p>
+          <svg class="stroke" viewBox="0 0 240 60" aria-hidden="true"><path d="M4 44C18 8 30 8 40 34S60 60 70 30 88 4 96 36 112 58 124 30 140 6 152 36 168 56 182 28 196 12 216 26 236 40"/></svg>
+        </figure>
+        <a class="whybtn" href="#why">왜 연호 스튜디오에 와야 하나요? ↓</a>
+      </div>
     </div>
 
     <!-- 신뢰 팩트 배지 -->
