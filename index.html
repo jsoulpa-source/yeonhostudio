@@ -426,7 +426,6 @@
   --patent-bg:#fff; --patent-glow:#e7e0fb; --patent-frame:#5a38cf; --patent-frame-bg:#f3f0ff;
   --switch-bg:#ffffffcc; --switch-border:#d6cdec; --switch-ink:#5d596f; --switch-active-bg:#5a38cf; --switch-active-ink:#fff; --switch-hover:#f3f0ff;
   --pb-a-bg:#5a38cf; --pb-a-ink:#ffffff; --pb-b-bg:#a9f0d2; --pb-b-ink:#0f4d38;
-  --flow-a:#5a38cf; --flow-b:#9d83ee;
   --cb-bg:linear-gradient(135deg,#5a38cf 0%,#4526ae 100%); --cb-ink:#ffffff; --cb-body:#ebe4ff; --cb-label:#efeaff; --cb-em:#a9f0d2; --cb-line:#ffffff4a;
   --cb-btn1-bg:#ffffff; --cb-btn1-ink:#201c35; --cb-btn2-bg:#201c35; --cb-btn2-ink:#ffffff; --cb-btn3-ink:#ffffff; --cb-btn3-border:#ffffff80;
   --cb-hover1:#ebe4ff; --cb-hover2:#120f2a; --cb-hover3:#ffffff1f; --cb-shadow:#120c2e66;
@@ -474,7 +473,6 @@ html[data-theme="atelier"]{
   --patent-bg:#FFFDF8; --patent-glow:#D2E3E4; --patent-frame:#5C9CA4; --patent-frame-bg:#E6F0F0;
   --switch-bg:#FFFDF8d9; --switch-border:#A69E86; --switch-ink:#261F14; --switch-active-bg:linear-gradient(180deg,#AF6444 0%,#9C5638 100%); --switch-active-ink:#FFFFFF; --switch-hover:#BC9359;
   --pb-a-bg:#3A2616; --pb-a-ink:#FFE9A6; --pb-b-bg:#FFE9A6; --pb-b-ink:#3A2616;
-  --flow-a:#964E30; --flow-b:#BC9359;
   --cb-bg:linear-gradient(135deg,#964E30 0%,#7A3D23 100%); --cb-ink:#FFF9EF; --cb-body:#FFF3E6; --cb-label:#FFE9A6; --cb-em:#FFE9A6; --cb-line:#fff9ef55;
   --cb-btn1-bg:#FFF9EF; --cb-btn1-ink:#3A2616; --cb-btn2-bg:#3A2616; --cb-btn2-ink:#FFF3E6; --cb-btn3-ink:#FFF9EF; --cb-btn3-border:#fff9ef88;
   --cb-hover1:#F0E6D2; --cb-hover2:#24160C; --cb-hover3:#ffffff1f; --cb-shadow:#2a180b66;
@@ -515,7 +513,6 @@ html[data-theme="dark-gold"]{
   --patent-bg:#18151C; --patent-glow:#3B2F1A; --patent-frame:#E5C882; --patent-frame-bg:#1F1A12;
   --switch-bg:#18151C; --switch-border:#3D3428; --switch-ink:#A9A092; --switch-active-bg:#E5C882; --switch-active-ink:#17130E; --switch-hover:#241F18;
   --pb-a-bg:#17130E; --pb-a-ink:#EAD190; --pb-b-bg:#FFF9EF; --pb-b-ink:#17130E;
-  --flow-a:#B8923F; --flow-b:#F0D794;
   --cb-bg:linear-gradient(135deg,#EAD190 0%,#CFA95A 100%); --cb-ink:#17130E; --cb-body:#3F3018; --cb-label:#5A2F0E; --cb-em:#6E2C12; --cb-line:#17130e40;
   --cb-btn1-bg:#FFFDF8; --cb-btn1-ink:#17130E; --cb-btn2-bg:#17130E; --cb-btn2-ink:#EAD190; --cb-btn3-ink:#17130E; --cb-btn3-border:#17130e80;
   --cb-hover1:#F4EFE4; --cb-hover2:#000000; --cb-hover3:#17130e14; --cb-shadow:#00000080;
@@ -642,12 +639,6 @@ html[data-theme="dark-gold"] .trust-item.trust-patent::before{opacity:.11}
 .fn-card h3{font-size:17px;font-weight:780;letter-spacing:-.04em;line-height:1.3;color:var(--ink)}
 .fn-card p{font-size:14px;color:var(--muted);line-height:1.55}
 .firstnote .note{margin-top:18px;padding:13px 16px;border-radius:12px;background:var(--surface-2);border:1px solid var(--surface-2-border);color:var(--ink-soft);font-size:14.5px;line-height:1.6;font-weight:540}
-.fnflow{display:flex;gap:5px;margin-top:20px}
-.fnseg{flex:var(--g) 1 0;min-width:max-content;display:flex;flex-direction:column;gap:4px}
-.fnseg b{font-size:12px;font-weight:820;letter-spacing:.02em;line-height:1.1;color:var(--accent-text)}
-.fnseg i{font-style:normal;font-size:11.5px;font-weight:640;line-height:1.15;color:var(--muted);white-space:nowrap}
-.fnseg::after{content:"";display:block;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--flow-a),var(--flow-b))}
-.fnbreak{display:none}
 
 /* 히어로 사진 배지 */
 .herobadge{position:absolute;z-index:2;display:inline-flex;align-items:center;line-height:1.25;letter-spacing:-.02em}
@@ -1078,11 +1069,6 @@ footer a:hover{color:var(--foot-link-hover)}
   .sb-seg{min-height:50px;padding:10px 12px;border-radius:12px}
   .sb-seg b{font-size:14.5px}
   .sb-seg i{font-size:19px}
-  .fnflow{flex-wrap:wrap;gap:0 3px;margin-top:16px}
-  .fnbreak{display:block;flex:0 0 100%;height:10px}
-  .fnseg b{font-size:11px}
-  .fnseg i{font-size:10.5px}
-  .fnseg::after{height:6px}
   .firstnote .note{padding:12px 13px;font-size:13.5px;line-height:1.55}
   .fbar{gap:14px}
   .logo-foot{width:100%;font-size:21px}
@@ -1264,16 +1250,6 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
           <p class="fn-lead">수강료를 내기 전에, 지금 목소리가 어디서 막히는지 직접 진단하고 해결 방법(솔루션)까지 받아 가세요.</p>
         </div>
         <a class="cta" href="#contact-panel">무료 원포인트 교정 신청 ↗</a>
-      </div>
-      <div class="fnflow" role="img" aria-label="진행 흐름: 01 약 2분 → 02 약 5분 → 03 약 5분 → 04 약 10분 → 05 약 5분 → 06 약 3분 → 07 약 10~20분 (총 40~50분)">
-        <span class="fnseg" style="--g:2"><b>01</b><i>약 2분</i></span>
-        <span class="fnseg" style="--g:5"><b>02</b><i>약 5분</i></span>
-        <span class="fnseg" style="--g:5"><b>03</b><i>약 5분</i></span>
-        <span class="fnseg" style="--g:10"><b>04</b><i>약 10분</i></span>
-        <span class="fnbreak" aria-hidden="true"></span>
-        <span class="fnseg" style="--g:5"><b>05</b><i>약 5분</i></span>
-        <span class="fnseg" style="--g:3"><b>06</b><i>약 3분</i></span>
-        <span class="fnseg" style="--g:15"><b>07</b><i>약 10~20분</i></span>
       </div>
       <ol class="fn-cards" aria-label="무료 원포인트 교정 진행 순서 7단계">
         <li class="fn-card"><span class="fn-step"><b>01</b> · 약 2분</span><h3>고민과 목표 확인</h3><p>좋아하는 노래, 부르다 막히는 지점, 평소 목소리 고민을 먼저 여쭙습니다.</p></li>
