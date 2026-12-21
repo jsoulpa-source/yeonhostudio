@@ -23,7 +23,7 @@
 <link rel="canonical" href="https://www.yeonhostudio.com/">
 <link rel="sitemap" type="application/xml" href="https://www.yeonhostudio.com/sitemap.xml">
 <link rel="alternate" type="text/plain" href="https://www.yeonhostudio.com/llms.txt" title="llms.txt — AI용 사이트 요약">
-<meta name="theme-color" content="#f3f0ff">
+<meta name="theme-color" content="#131218">
 <meta name="format-detection" content="telephone=no">
 <meta name="geo.region" content="KR-11">
 <meta name="geo.placename" content="서울특별시 마포구 연남동">
@@ -381,62 +381,93 @@
       "isPartOf": { "@id": "https://www.yeonhostudio.com/#website" },
       "about": { "@id": "https://www.yeonhostudio.com/#organization" },
       "usageInfo": "https://www.yeonhostudio.com/llms.txt",
-      "dateModified": "2026-12-21"
+      "dateModified": "2026-12-22"
     }
   ]
 }
 </script>
 <style>
 /* ============================================================
-   YEONHO STUDIO — 바이올렛 리디자인 (2026-12-19)
-   바이올렛 프리뷰(journal.css) 디자인 토큰 기반 · 전체 세로 스크롤
+   YEONHO STUDIO — HYBRID PURPLE REDESIGN (2026-12-22)
+   기본(바이올렛) = Hybrid 추천안: 그레이 오디오 계기판 × 퍼플/바이올렛 포인트
+   아뜰리에 = 밝은 갤러리 팔레트 · 다크 골드 = 차콜 × 샴페인 골드
    ============================================================ */
 :root{
-  --violet:#5a38cf; --violet-dark:#4526ae; --violet-soft:#f3f0ff; --violet-soft2:#ebe4ff;
-  --ink:#201c35; --muted:#5d596f; --line:#dfdce8; --pink:#df395f; --paper:#fcfbf9;
-  --mint:#a9f0d2; --mint-deep:#1f7a58; --night:#242035; --foot:#181526;
+  /* 바이올렛 — Hybrid 퍼플 (다크 그레이 계기판) */
+  --violet:#7c4dfa; --violet-dark:#6338e0; --violet-soft:#1d1a2b; --violet-soft2:#262239;
+  --ink:#f2f1f8; --muted:#a7a4ba; --line:#2c2a38; --pink:#f28cb3; --paper:#131218;
+  --mint:#a5f3d4; --mint-deep:#35c79b; --night:#0e0d14; --foot:#0b0a10;
   --space:max(6vw,(100vw - 1160px)/2);
   /* 의미 토큰 — 기본(바이올렛) */
-  --accent-text:#5a38cf; --on-accent:#fff;
-  --ink-soft:#403c55; --rule-strong:#201c35;
-  --line-soft:#ded6f4;
-  --surface:#fff; --surface-2:#f7f4ff; --surface-2-border:#e1d9f6;
-  --band:#f6f3ff; --band-paper:#fbfaf6;
-  --hero-gradient:linear-gradient(#f3f0ff,#f1eeff);
-  --header-bg:#f3f0fffa; --header-solid:#f3f0ff; --header-line:#e6e0f7; --header-shadow:0 16px 30px #1c154618;
-  --focus-ring:#b196ff;
-  --highlight:#d9ccff; --highlight-strong:#c9b9f5;
-  --card-border:#d6cdec; --card-shadow:#e7e0fb;
-  --img-bg:#e9e5fa; --img-bg-2:#ece8fb;
-  --chip-bg:#f1eefe; --chip-ink:#4a3a94; --chip-soft:#efeaff;
-  --tag-bg:#f5f2ff; --tag-ink:#57479a;
-  --mint-ink:#0f4d38;
-  --solid-bg:#201c35; --solid-ink:#fff; --solid-hover-bg:#4526ae; --solid-hover-ink:#fff;
-  --accent-soft-border:#c3b2f4; --accent-soft-hover:#e2d7ff; --ghost-border:#cfc6ea;
-  --glass-bg:#201c35d9; --glass-ink:#fff; --glass-bar:#c9b8ff; --glass-heart:#ff8fac; --glass-sub:#e4def6;
-  --why-shadow:#d9ccff; --star:#f0a400; --accent-dot:#8e75df; --logo-stroke:#6844ed;
-  --hot-bg:#201c35; --hot-border:#201c35; --hot-ink:#fff; --hot-accent:#a9f0d2; --hot-sub:#d5cfe8; --hot-shadow:#d3c5ff;
-  --night-ink:#fff; --night-body:#e0dcec; --night-muted:#d5cfe8; --night-sub:#bdb6d8;
-  --night-accent:#b9f6df; --night-accent-2:#a9f0d2; --night-line:#ffffff40; --night-line-2:#ffffff2e;
-  --night-figcap:#c9c2e4; --night-linkline:#b9f6df66;
-  --ch-bg:#e6ddff; --ch-ink:#201c35; --ch-hover-bg:#fff; --ch-hover-ink:#201c35; --ch-first-bg:#a9f0d2; --ch-first-ink:#201c35;
-  --foot-ink:#fff; --foot-muted:#bdb6d8; --foot-dim:#9d95be; --foot-link:#d9d2f2; --foot-link-hover:#cfc3fc; --foot-logo:#8d74f2;
-  --price-bg:#fff; --price-border:#d6cdec; --price-shadow:#e7e0fb;
-  --price-ink:#201c35; --price-muted:#5d596f; --price-kicker:#5a38cf;
-  --price-em:#5a38cf; --price-em-bg:linear-gradient(transparent 62%,#FFE49A 62%);
-  --price-benefit-line:#5a38cf; --price-tag-bg:#a9f0d2; --price-tag-ink:#0f4d38;
-  --price-ribbon:linear-gradient(90deg,#5a38cf 0%,#8a6ae8 48%,#E2B42E 100%);
-  --patent-bg:#fff; --patent-glow:#e7e0fb; --patent-frame:#5a38cf; --patent-frame-bg:#f3f0ff;
-  --switch-bg:#ffffffcc; --switch-border:#d6cdec; --switch-ink:#5d596f; --switch-active-bg:#5a38cf; --switch-active-ink:#fff; --switch-hover:#f3f0ff;
-  --pb-a-bg:#5a38cf; --pb-a-ink:#ffffff; --pb-b-bg:#a9f0d2; --pb-b-ink:#0f4d38;
-  --cb-bg:linear-gradient(135deg,#5a38cf 0%,#4526ae 100%); --cb-ink:#ffffff; --cb-body:#ebe4ff; --cb-label:#efeaff; --cb-em:#a9f0d2; --cb-line:#ffffff4a;
-  --cb-btn1-bg:#ffffff; --cb-btn1-ink:#201c35; --cb-btn2-bg:#201c35; --cb-btn2-ink:#ffffff; --cb-btn3-ink:#ffffff; --cb-btn3-border:#ffffff80;
-  --cb-hover1:#ebe4ff; --cb-hover2:#120f2a; --cb-hover3:#ffffff1f; --cb-shadow:#120c2e66;
+  --accent-text:#c4a9ff; --on-accent:#ffffff;
+  --ink-soft:#d3d0e2; --rule-strong:#c4a9ff;
+  --line-soft:#2e2b3c;
+  --surface:#1a1922; --surface-2:#211f2b; --surface-2-border:#343143;
+  --band:#17161e; --band-paper:#101017;
+  --hero-gradient:radial-gradient(900px 560px at 86% -2%, rgba(124,77,250,.30), transparent 62%), radial-gradient(700px 480px at 0% 46%, rgba(124,77,250,.08), transparent 60%), #131218;
+  --header-bg:#131218f0; --header-solid:#131218; --header-line:#262432; --header-shadow:0 16px 30px #00000066;
+  --focus-ring:#b79bff;
+  --highlight:#43317f; --highlight-strong:#5a44a8;
+  --card-border:#343143; --card-shadow:#07060c;
+  --img-bg:#1e1c28; --img-bg-2:#232130;
+  --chip-bg:#251f3d; --chip-ink:#d4c6ff; --chip-soft:#2a2348;
+  --tag-bg:#221e35; --tag-ink:#c9b8ff;
+  --mint-ink:#0c3b2c;
+  --solid-bg:#7c4dfa; --solid-ink:#ffffff; --solid-hover-bg:#6a3ef0; --solid-hover-ink:#ffffff;
+  --cta-bg:linear-gradient(180deg,#8e63ff 0%,#7c4dfa 46%,#6a3ef0 100%); --cta-hover:linear-gradient(180deg,#7c4dfa 0%,#6338e0 100%); --cta-shadow:0 12px 28px rgba(124,77,250,.34),inset 0 1px 0 rgba(255,255,255,.28);
+  --accent-soft-border:#5a44a8; --accent-soft-hover:#2f2850; --ghost-border:#4a4564;
+  --glass-bg:#0f0e17d9; --glass-ink:#ffffff; --glass-bar:#c4a9ff; --glass-heart:#ff9dbf; --glass-sub:#d9d4ee;
+  --why-shadow:#3c2f76; --star:#f4c152; --accent-dot:#a98cff; --logo-stroke:#c4a9ff;
+  --hot-bg:linear-gradient(135deg,#7a4ff0 0%,#6338e0 55%,#4b27c4 100%); --hot-border:#8f6bff; --hot-ink:#ffffff; --hot-accent:#ffe6a8; --hot-sub:#e6dcff; --hot-shadow:#2a1c66;
+  --night-ink:#f6f4ff; --night-body:#d8d3ee; --night-muted:#b9b3d6; --night-sub:#9a94ba;
+  --night-accent:#c9b2ff; --night-accent-2:#b79bff; --night-line:#ffffff2b; --night-line-2:#ffffff1f;
+  --night-figcap:#b7b1d4; --night-linkline:#c9b2ff66;
+  --ch-bg:#262138; --ch-ink:#e9e2ff; --ch-hover-bg:#f1edff; --ch-hover-ink:#1b1530; --ch-first-bg:#8b63ff; --ch-first-ink:#ffffff;
+  --foot-ink:#f2f1f8; --foot-muted:#a7a4ba; --foot-dim:#7e7a97; --foot-link:#d6d1ee; --foot-link-hover:#c4a9ff; --foot-logo:#c4a9ff;
+  --price-bg:linear-gradient(140deg,#2a2058 0%,#1e1938 55%,#1a1729 100%); --price-border:#4a3b8f; --price-shadow:#07060c;
+  --price-ink:#f6f4ff; --price-muted:#c9c3e6; --price-kicker:#c4a9ff;
+  --price-em:#ffffff; --price-em-bg:linear-gradient(transparent 68%,#7c4dfa 68%);
+  --price-benefit-line:#8b63ff; --price-tag-bg:#8b63ff; --price-tag-ink:#ffffff;
+  --price-ribbon:linear-gradient(90deg,#6f46e8 0%,#a78bff 50%,#6f46e8 100%);
+  --patent-bg:#1a1822; --patent-glow:#33295f; --patent-frame:#8b63ff; --patent-frame-bg:#1f1b33;
+  --switch-bg:#1a1922cc; --switch-border:#3a3550; --switch-ink:#c4a9ff; --switch-active-bg:#7c4dfa; --switch-active-ink:#ffffff; --switch-hover:#221e35;
+  --pb-a-bg:#7c4dfa; --pb-a-ink:#ffffff; --pb-b-bg:#e9dcff; --pb-b-ink:#2a1c6b;
+  --cb-bg:linear-gradient(135deg,#2b2160 0%,#1c1840 100%); --cb-ink:#ffffff; --cb-body:#d5cef2; --cb-label:#c9b2ff; --cb-em:#ffe6a8; --cb-line:#ffffff3d;
+  --cb-btn1-bg:#ffffff; --cb-btn1-ink:#221a4a; --cb-btn2-bg:#7c4dfa; --cb-btn2-ink:#ffffff; --cb-btn3-ink:#ffffff; --cb-btn3-border:#ffffff66;
+  --cb-hover1:#ece5ff; --cb-hover2:#9366ff; --cb-hover3:#ffffff1f; --cb-shadow:#05040c;
+
+  /* Hybrid 계기판(오디오 인스트루먼트) 토큰 — 바이올렛 */
+  --inst-panel:#1a1922;
+  --inst-panel-2:#21202b;
+  --inst-well:#121119;
+  --inst-well-dot:#ffffff14;
+  --inst-line:#2f2c3d;
+  --inst-ink:#f1f3f8;
+  --inst-muted:#a29fb8;
+  --inst-dim:#57546d;
+  --inst-accent:#a98cff;
+  --inst-accent-strong:#7c4dfa;
+  --inst-accent-ink:#ffffff;
+  --inst-accent-soft:rgba(124,77,250,.18);
+  --inst-warm:#e7d4ff;
+  --db-on:#e9e6f5;
+  --db-dim:#2b2938;
+  --eq-1:#a98cff; --eq-2:#8a6bf0; --eq-3:#7c6ba8;
+  --wave-in:#6d6a86; --wave-out:#a98cff;
+  --vinyl-1:#d8c9ff; --vinyl-2:#8d66f5; --vinyl-3:#4a2fb0; --vinyl-4:#241552; --vinyl-edge:#b9a0ff; --vinyl-glow:rgba(124,77,250,.35);
+  --label-bg-1:#fbf7ee; --label-bg-2:#efe3cf; --label-bg-3:#d9c4a2; --label-ink:#2a1c52;
+  --arm-1:#f2eff8; --arm-2:#a9a2c2; --arm-3:#4f4a66;
+  --scroll-track:#ffffff12; --scroll-fill:linear-gradient(90deg,#5b34d6,#a98cff); --scroll-glow:#7c4dfa;
+  --h1-grad:linear-gradient(100deg,#d9c9ff 0%,#a98cff 45%,#7c4dfa 100%);
+  --vf-color:rgba(255,255,255,.94);
+  --play-bg:#7c4dfa; --play-ink:#ffffff;
+  --play-lime:#c5f25b; --play-lime-ink:#14210a;
+  --np-bg:#0f0e17d9; --np-ink:#ffffff; --np-sub:#d9d4ee; --np-k:#c4a9ff; --np-bar-1:#a98cff; --np-bar-2:#7c4dfa;
+  --shadow-soft:0 24px 56px rgba(0,0,0,.42);
+  --shadow-tight:0 14px 30px rgba(0,0,0,.34);
 }
 html[data-theme="atelier"]{
-  /* 아뜰리에 — 원본 갤러리 그림 스포이드 실측 팔레트
-     웜 오커 #BC9359 41.4% · 샌드 크림 #A69E86 35.9% · 버밀리온 오렌지 #AF6444 15.5%
-     세룰리안 블루 #5C9CA4 3.4% · 카나리 옐로우 #D5BC48 2.7% · 딥 엄버 #765133 1.2% */
+  /* 아뜰리에 — 원본 갤러리 그림 스포이드 실측 팔레트 */
   --at-ocher:#BC9359; --at-sand:#A69E86; --at-vermilion:#AF6444; --at-blue:#5C9CA4; --at-canary:#D5BC48; --at-umber:#765133;
   --at-ocher-ink:#7A5A2C; --at-ocher-ink-deep:#6E4F24; --at-blue-ink:#2E6B73; --at-verm-ink:#964E30;
   --at-ocher-tint:#F0E6D2; --at-sand-tint:#F1ECE1; --at-band:#EFE5D2;
@@ -459,6 +490,7 @@ html[data-theme="atelier"]{
   --tag-bg:#EFEBE0; --tag-ink:#5A4A38;
   --mint-ink:#0E2A2E;
   --solid-bg:linear-gradient(180deg,#AF6444 0%,#A85F3E 30%,#9C5638 100%); --solid-ink:#FFFFFF; --solid-hover-bg:#964E30; --solid-hover-ink:#FFFFFF;
+  --cta-bg:linear-gradient(180deg,#AF6444 0%,#A85F3E 30%,#9C5638 100%); --cta-hover:linear-gradient(180deg,#9C5638 0%,#964E30 100%); --cta-shadow:0 12px 24px rgba(74,50,31,.22);
   --accent-soft-border:#BC9359; --accent-soft-hover:#E7D8BE; --ghost-border:#A69E86;
   --glass-bg:#3A2616e0; --glass-ink:#FFF9F1; --glass-bar:#5C9CA4; --glass-heart:#D5BC48; --glass-sub:#EFE2D0;
   --why-shadow:#D5BC48; --star:#D5BC48; --accent-dot:#5C9CA4; --logo-stroke:#AF6444;
@@ -479,6 +511,35 @@ html[data-theme="atelier"]{
   --cb-bg:linear-gradient(135deg,#964E30 0%,#7A3D23 100%); --cb-ink:#FFF9EF; --cb-body:#FFF3E6; --cb-label:#FFE9A6; --cb-em:#FFE9A6; --cb-line:#fff9ef55;
   --cb-btn1-bg:#FFF9EF; --cb-btn1-ink:#3A2616; --cb-btn2-bg:#3A2616; --cb-btn2-ink:#FFF3E6; --cb-btn3-ink:#FFF9EF; --cb-btn3-border:#fff9ef88;
   --cb-hover1:#F0E6D2; --cb-hover2:#24160C; --cb-hover3:#ffffff1f; --cb-shadow:#2a180b66;
+
+  /* Hybrid 계기판 토큰 — 아뜰리에(밝은 크림/오커) */
+  --inst-panel:#FFFDF8;
+  --inst-panel-2:#F5F0E6;
+  --inst-well:#F1EADB;
+  --inst-well-dot:#BC935929;
+  --inst-line:#D3C8B4;
+  --inst-ink:#3A2616;
+  --inst-muted:#6A6452;
+  --inst-dim:#E0D5C2;
+  --inst-accent:#964E30;
+  --inst-accent-strong:#A45A3A;
+  --inst-accent-ink:#FFFFFF;
+  --inst-accent-soft:#F3E4D6;
+  --inst-warm:#4E3B2A;
+  --db-on:#4E3B2A;
+  --db-dim:#E3D9C6;
+  --eq-1:#AF6444; --eq-2:#BC9359; --eq-3:#C4B49A;
+  --wave-in:#A69E86; --wave-out:#AF6444;
+  --vinyl-1:#FFC38A; --vinyl-2:#E07A3A; --vinyl-3:#B24F20; --vinyl-4:#5C240C; --vinyl-edge:#FFD9B0; --vinyl-glow:rgba(217,106,43,.26);
+  --label-bg-1:#FFFBF2; --label-bg-2:#F5EAD6; --label-bg-3:#E2CFAE; --label-ink:#3A2616;
+  --arm-1:#F5F2EC; --arm-2:#B6AD9E; --arm-3:#6A5F4F;
+  --scroll-track:#D6CEBB; --scroll-fill:linear-gradient(90deg,#AF6444,#D5BC48); --scroll-glow:#AF6444;
+  --h1-grad:linear-gradient(100deg,#C2551C 0%,#A9481A 45%,#8A3A12 100%);
+  --vf-color:rgba(255,255,255,.95);
+  --play-bg:#D5BC48; --play-ink:#2A1F07;
+  --np-bg:#3A2616eb; --np-ink:#FFF9F1; --np-sub:#EFE2D0; --np-k:#E8CF74; --np-bar-1:#E8CF74; --np-bar-2:#D5BC48;
+  --shadow-soft:0 20px 44px rgba(74,50,31,.14);
+  --shadow-tight:0 12px 26px rgba(74,50,31,.12);
 }
 html[data-theme="dark-gold"]{
   --violet:#E5C882; --violet-dark:#D4AF63; --violet-soft:#18151C; --violet-soft2:#231E16;
@@ -489,7 +550,7 @@ html[data-theme="dark-gold"]{
   --line-soft:#2E2820;
   --surface:#18151C; --surface-2:#1F1B24; --surface-2-border:#332C24;
   --band:#131017; --band-paper:#100E14;
-  --hero-gradient:linear-gradient(160deg,#141018 0%,#0F0D12 55%,#15110D 100%);
+  --hero-gradient:radial-gradient(900px 560px at 86% -2%, rgba(229,200,130,.16), transparent 62%), radial-gradient(700px 480px at 0% 46%, rgba(229,200,130,.05), transparent 60%), #0F0D12;
   --header-bg:#0F0D12f2; --header-solid:#121016; --header-line:#2A241C; --header-shadow:0 16px 30px #00000066;
   --focus-ring:#E5C882;
   --highlight:#5A4720; --highlight-strong:#7A6230;
@@ -499,6 +560,7 @@ html[data-theme="dark-gold"]{
   --tag-bg:#221D16; --tag-ink:#D8C08A;
   --mint-ink:#17130E;
   --solid-bg:#E5C882; --solid-ink:#17130E; --solid-hover-bg:#F1D99B; --solid-hover-ink:#17130E;
+  --cta-bg:linear-gradient(180deg,#EAD190 0%,#E5C882 55%,#D4AF63 100%); --cta-hover:linear-gradient(180deg,#F1D99B 0%,#E5C882 100%); --cta-shadow:0 12px 26px rgba(229,200,130,.18);
   --accent-soft-border:#5A4A2C; --accent-soft-hover:#2E2718; --ghost-border:#4A3E2C;
   --glass-bg:#0B0910d9; --glass-ink:#F7F2E8; --glass-bar:#E5C882; --glass-heart:#E39A7A; --glass-sub:#CFC4AE;
   --why-shadow:#2B2416; --star:#E5C882; --accent-dot:#E5C882; --logo-stroke:#E5C882;
@@ -519,7 +581,37 @@ html[data-theme="dark-gold"]{
   --cb-bg:linear-gradient(135deg,#EAD190 0%,#CFA95A 100%); --cb-ink:#17130E; --cb-body:#3F3018; --cb-label:#5A2F0E; --cb-em:#6E2C12; --cb-line:#17130e40;
   --cb-btn1-bg:#FFFDF8; --cb-btn1-ink:#17130E; --cb-btn2-bg:#17130E; --cb-btn2-ink:#EAD190; --cb-btn3-ink:#17130E; --cb-btn3-border:#17130e80;
   --cb-hover1:#F4EFE4; --cb-hover2:#000000; --cb-hover3:#17130e14; --cb-shadow:#00000080;
+
+  /* Hybrid 계기판 토큰 — 다크 골드 */
+  --inst-panel:#18151C;
+  --inst-panel-2:#1F1B24;
+  --inst-well:#100E14;
+  --inst-well-dot:#ffffff12;
+  --inst-line:#342C22;
+  --inst-ink:#F4EFE4;
+  --inst-muted:#A9A092;
+  --inst-dim:#332D24;
+  --inst-accent:#E5C882;
+  --inst-accent-strong:#D4AF63;
+  --inst-accent-ink:#17130E;
+  --inst-accent-soft:rgba(229,200,130,.14);
+  --inst-warm:#F0E2BE;
+  --db-on:#EFE6D2;
+  --db-dim:#2A251E;
+  --eq-1:#E5C882; --eq-2:#C9A968; --eq-3:#8B7649;
+  --wave-in:#8C8474; --wave-out:#E5C882;
+  --vinyl-1:#FFF0C4; --vinyl-2:#D9B261; --vinyl-3:#8F6C2E; --vinyl-4:#3D2C0E; --vinyl-edge:#F3DCA2; --vinyl-glow:rgba(229,200,130,.22);
+  --label-bg-1:#FBF6E8; --label-bg-2:#EFE2C6; --label-bg-3:#D8C391; --label-ink:#2A2210;
+  --arm-1:#F7F2E4; --arm-2:#C3B38C; --arm-3:#6A5A36;
+  --scroll-track:#ffffff10; --scroll-fill:linear-gradient(90deg,#B8923F,#F7E7B9); --scroll-glow:#E5C882;
+  --h1-grad:linear-gradient(100deg,#F7E7B9 0%,#E5C882 45%,#D4AF63 100%);
+  --vf-color:rgba(255,255,255,.92);
+  --play-bg:#E5C882; --play-ink:#17130E;
+  --np-bg:#0B0910d9; --np-ink:#F7F2E8; --np-sub:#CFC4AE; --np-k:#E5C882; --np-bar-1:#E5C882; --np-bar-2:#D4AF63;
+  --shadow-soft:0 24px 56px rgba(0,0,0,.5);
+  --shadow-tight:0 14px 30px rgba(0,0,0,.4);
 }
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%}
 body,h1,h2,h3,h4,figure,p,blockquote,ol,ul{margin:0}
@@ -1115,6 +1207,7 @@ footer a:hover{color:var(--foot-link-hover)}
 }
 
 
+
 /* ============================================================
    아뜰리에(atélier) 전용 — 스포이드 6색 비율에 맞춘 요소별 배치
    ============================================================ */
@@ -1188,10 +1281,465 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
   html[data-theme="atelier"] .lead .eyebrow{padding:2px clamp(6px,1.6vw,10px) 2px clamp(5px,1.5vw,8px)}
 }
 
+
+/* ============================================================
+   HYBRID PURPLE — 계기판 컴포넌트 · 모션 · 반응형 (2026-12-22)
+   ============================================================ */
+.mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;letter-spacing:.08em}
+
+/* ---------- 상단 스크롤 진행바 ---------- */
+.scrollprogress{position:fixed;left:0;right:0;top:0;height:4px;z-index:60;background:var(--scroll-track);pointer-events:none}
+.scrollprogress i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--scroll-fill);box-shadow:0 0 14px var(--scroll-glow);will-change:transform}
+.scrollprogress::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 15px,rgba(0,0,0,.35) 15px 16px);opacity:.35;pointer-events:none}
+
+/* ---------- 헤더 보정 ---------- */
+.site-header{box-shadow:0 1px 0 var(--header-line)}
+.logo .logo-mark{box-shadow:0 2px 8px rgba(0,0,0,.28)}
+.tel{color:var(--ink)}
+.site-header nav a{transition:color .15s}
+
+/* ---------- 히어로 ---------- */
+.lead{padding:34px var(--space) 44px}
+.hero{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);align-items:start;gap:34px 4.5%}
+.hero .opening{min-width:0}
+.eyebrow{font-size:13px;letter-spacing:.1em;text-transform:none;font-weight:700;color:var(--inst-accent)}
+.eyebrow::before{width:7px;height:7px;box-shadow:0 0 12px var(--inst-accent);background:var(--inst-accent);animation:livePulse 2s ease-in-out infinite}
+h1{font-size:clamp(42px,4.55vw,68px);letter-spacing:-.055em;margin:16px 0 18px;font-weight:820;line-height:1.1}
+h1 em{font-style:normal;display:inline-block;position:relative;padding-bottom:12px;background:var(--h1-grad);-webkit-background-clip:text;background-clip:text;color:var(--accent-text);-webkit-text-fill-color:transparent}
+h1 .h1wave{position:absolute;left:2px;right:0;bottom:0;width:100%;height:13px;overflow:visible}
+h1 .h1wave path{fill:none;stroke:var(--inst-accent-strong);stroke-width:5;stroke-linecap:round;opacity:.9}
+.hero-lead{max-width:31em;font-size:clamp(16px,1.22vw,18.5px);line-height:1.72;color:var(--muted)}
+.hero-lead strong,.hero-lead b{color:var(--ink)}
+.heroactions{margin-top:26px;gap:20px}
+.cta{background:var(--cta-bg);box-shadow:var(--cta-shadow);font-weight:740;letter-spacing:-.02em;transition:background .18s,transform .18s,box-shadow .18s}
+.cta:hover{background:var(--cta-hover)}
+.cta:active{transform:translateY(1px)}
+.heroactions .cta{padding:17px 28px;font-size:17px}
+.textlink{padding-bottom:2px;border-bottom:1.5px solid transparent}
+.micronote{margin-top:14px;font-size:12.5px;letter-spacing:-.01em;color:var(--inst-muted);line-height:1.5}
+.micronote b{color:var(--inst-accent);font-weight:650}
+
+/* ---------- 바이닐 스테이지 ---------- */
+.heroside{display:flex;flex-direction:column;align-items:center;gap:16px;min-width:0}
+.vinylstage{position:relative;width:100%;max-width:470px;height:480px;flex:none}
+.vinylstage .rpm{position:absolute;left:6px;top:4px;z-index:3;font-size:11px;letter-spacing:.24em;color:var(--inst-accent);opacity:.95}
+.vinyl{position:absolute;left:50%;top:30px;width:404px;height:404px;margin-left:-202px;border-radius:50%;
+  background:radial-gradient(circle at 32% 26%,var(--vinyl-1) 0%,var(--vinyl-2) 28%,var(--vinyl-3) 62%,var(--vinyl-4) 100%);
+  box-shadow:0 30px 66px rgba(0,0,0,.48),0 0 110px var(--vinyl-glow),inset 0 0 0 2px var(--vinyl-edge),inset 0 0 0 8px rgba(10,4,30,.35)}
+.vinyl-rotor{position:absolute;inset:0;border-radius:50%;animation:vinylSpin 22s linear infinite;will-change:transform}
+.vinyl-rotor::before{content:"";position:absolute;inset:5px;border-radius:50%;
+  background:
+    repeating-radial-gradient(circle at 50% 50%,transparent 0 2.7px,rgba(8,3,24,.28) 2.7px 3.6px),
+    repeating-radial-gradient(circle at 50% 50%,transparent 0 17px,rgba(10,4,30,.24) 17px 18.4px,rgba(255,255,255,.07) 18.4px 19.4px,transparent 19.4px 36px);
+  opacity:.94}
+.vinyl-rotor::after{content:"";position:absolute;inset:0;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,transparent 0 36.5%,rgba(10,4,30,.42) 37%,transparent 38.5%,transparent 62%,rgba(255,255,255,.08) 63%,transparent 64%)}
+.vinyl-label{position:absolute;left:50%;top:50%;width:154px;height:154px;margin:-77px 0 0 -77px;border-radius:50%;overflow:hidden;
+  background:radial-gradient(circle at 38% 32%,var(--label-bg-1),var(--label-bg-2) 62%,var(--label-bg-3));
+  box-shadow:inset 0 0 0 1.5px rgba(20,10,40,.45),inset 0 0 0 6px rgba(255,255,255,.22);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.vinyl-emblem{display:block;width:98px;height:auto;margin-top:9px;filter:drop-shadow(0 1px 1px rgba(20,10,40,.22))}
+.vinyl-name{display:block;margin-top:1px;font-size:10px;font-weight:820;letter-spacing:.02em;color:var(--label-ink);line-height:1}
+.labelring{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.labelring text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:9.6px;letter-spacing:2px;fill:var(--label-ink);opacity:.85}
+.vinyl-sheen{position:absolute;inset:0;border-radius:50%;pointer-events:none;mix-blend-mode:screen;
+  background:conic-gradient(from 205deg,transparent 0 7%,rgba(255,255,255,.20) 12%,transparent 20% 46%,rgba(255,255,255,.10) 53%,transparent 61% 86%,rgba(255,255,255,.17) 93%,transparent 100%)}
+.vinyl-sheen::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 22%,rgba(255,255,255,.22),transparent 42%)}
+
+.tonearm{position:absolute;right:-2px;top:-6px;width:158px;height:270px;z-index:4;pointer-events:none;transform-origin:84% 15%;animation:armSway 6.5s ease-in-out infinite alternate;filter:drop-shadow(0 10px 14px rgba(0,0,0,.4))}
+.tonearm .arm-shadow{stroke:#000;stroke-opacity:.25;stroke-width:9;stroke-linecap:round}
+.tonearm .arm-base{fill:var(--inst-panel-2);stroke:var(--inst-line);stroke-width:2}
+.tonearm .arm-base-in{fill:var(--inst-well);stroke:var(--inst-line);stroke-width:1.5}
+.tonearm .arm-pivot{fill:var(--arm-2)}
+.tonearm .arm-cw{stroke:var(--arm-3);stroke-width:13;stroke-linecap:round}
+.tonearm .arm-cw-hi{stroke:var(--arm-2);stroke-width:5;stroke-linecap:round;opacity:.65}
+.tonearm .arm-tube{stroke:var(--arm-2);stroke-width:9;stroke-linecap:round}
+.tonearm .arm-tube-hi{stroke:var(--arm-1);stroke-width:2.2;stroke-linecap:round;opacity:.75}
+.tonearm .arm-head{fill:var(--inst-panel);stroke:var(--arm-2);stroke-width:1.2}
+.tonearm .arm-head-cap{fill:var(--inst-accent-strong)}
+.tonearm .arm-stylus{stroke:var(--arm-1);stroke-width:3.2;stroke-linecap:round}
+.tonearm .arm-tip{fill:var(--inst-accent)}
+.tonearm .arm-tip-halo{fill:var(--inst-accent);opacity:.28;animation:tipPulse 1.8s ease-in-out infinite}
+
+.np{position:absolute;left:0;bottom:0;z-index:5;display:flex;align-items:center;gap:12px;max-width:100%;padding:11px 15px;border-radius:16px;border:1px solid var(--inst-line);background:var(--np-bg);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:var(--shadow-tight)}
+.np-bars{display:flex;align-items:flex-end;gap:3px;height:26px;flex:none}
+.np-bars i{display:block;width:3px;border-radius:2px;background:linear-gradient(180deg,var(--np-bar-1),var(--np-bar-2));transform-origin:50% 100%;animation:barPulse .9s ease-in-out infinite alternate}
+.np-k{font-size:9.5px;letter-spacing:.16em;color:var(--np-k)}
+.np-t{font-size:13.5px;font-weight:760;color:var(--np-ink);margin-top:2px;letter-spacing:-.02em}
+.np-s{font-size:11px;color:var(--np-sub);margin-top:1px}
+
+/* ---------- SIGNAL MONITOR · dB 미터 ---------- */
+.monitor{width:100%;max-width:470px;background:linear-gradient(180deg,var(--inst-panel-2),var(--inst-panel));border:1px solid var(--inst-line);border-radius:18px;padding:13px 16px 13px;box-shadow:var(--shadow-soft)}
+.mon-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.mon-head .t{font-size:10.5px;letter-spacing:.16em;color:var(--inst-muted)}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:10px;letter-spacing:.16em;color:var(--inst-accent);white-space:nowrap}
+.live i{display:block;width:6px;height:6px;border-radius:50%;background:var(--inst-accent);box-shadow:0 0 10px var(--inst-accent);animation:livePulse 1.6s ease-in-out infinite}
+.well{border-radius:12px;border:1px solid var(--inst-line);background-color:var(--inst-well);background-image:radial-gradient(var(--inst-well-dot) 1px,transparent 1.25px);background-size:14px 14px;padding:11px 13px;line-height:0}
+.well>.dbtable{line-height:1.3}
+.dbtable{display:flex;flex-direction:column;gap:11px}
+.dbrow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:10px;row-gap:3px;align-items:center}
+.dblabel{font-size:12.5px;font-weight:650;color:var(--inst-warm);letter-spacing:-.01em;white-space:nowrap}
+.dbtrack{position:relative;height:15px;overflow:hidden;border-radius:2px}
+.dbtrack::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,var(--db-dim) 0 6px,transparent 6px 9px)}
+.dbfill{position:absolute;left:0;top:0;bottom:0;width:50%;background:repeating-linear-gradient(90deg,var(--db-on) 0 6px,transparent 6px 9px);border-radius:2px;transition:width .24s linear}
+.dbunit{font-size:10.5px;letter-spacing:.08em;color:var(--inst-muted)}
+.dbmeta{grid-column:2;font-size:10.5px;letter-spacing:.06em;color:var(--inst-muted)}
+.dbmeta b{color:var(--inst-ink);font-weight:700}
+.dbtick{display:flex;justify-content:space-between;padding:9px 2px 0 52px;font-size:9px;letter-spacing:.1em;color:var(--inst-dim);line-height:1}
+
+/* ---------- FIG.01 FIGCARD · 뷰파인더 · L R · SPECTRUM ---------- */
+.figcard{position:relative;margin:30px 0 0;background:linear-gradient(180deg,var(--inst-panel-2),var(--inst-panel));border:1px solid var(--inst-line);border-radius:24px;padding:18px 22px 20px;box-shadow:var(--shadow-soft)}
+.fig-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;font-size:12px;letter-spacing:.18em;color:var(--inst-accent)}
+.fig-top .r{letter-spacing:.3em}
+.fig-body{display:flex;gap:16px;align-items:stretch}
+.figphoto{position:relative;flex:1;min-width:0;border-radius:14px;overflow:hidden;border:1px solid var(--inst-line);background:#0b0a10;aspect-ratio:2.08/1}
+.figphoto img{width:100%;height:100%;object-fit:cover;object-position:50% 46%}
+.figphoto::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(8,6,16,.30),rgba(8,6,16,0) 24%,rgba(8,6,16,0) 62%,rgba(8,6,16,.62))}
+.figcap{display:flex;align-items:baseline;gap:10px;margin-top:10px;font-size:13px;color:var(--inst-muted);line-height:1.45}
+.figcap b{color:var(--inst-accent);font-size:11.5px;letter-spacing:.14em;font-weight:700}
+
+/* 뷰파인더 코너 ┌ ┐ └ ┘ */
+.vf{position:absolute;width:26px;height:26px;border:0 solid var(--vf-color);pointer-events:none;z-index:3;opacity:.95;filter:drop-shadow(0 1px 3px rgba(0,0,0,.55))}
+.vf-tl{left:13px;top:13px;border-left-width:2.5px;border-top-width:2.5px}
+.vf-tr{right:13px;top:13px;border-right-width:2.5px;border-top-width:2.5px}
+.vf-bl{left:13px;bottom:13px;border-left-width:2.5px;border-bottom-width:2.5px}
+.vf-br{right:13px;bottom:13px;border-right-width:2.5px;border-bottom-width:2.5px}
+.figphoto .herobadge-bottom{left:46px;right:46px;bottom:14px;max-width:560px;border-radius:12px;padding:9px 13px;gap:10px}
+.figphoto .herobadge-bottom b{font-size:13px}
+.figphoto .herobadge-bottom small{font-size:11px}
+
+/* L R 볼륨 미터 */
+.volwrap{display:flex;gap:8px;flex:none;width:50px;padding:2px 0}
+.volmeter{position:relative;flex:1;border-radius:5px;overflow:hidden;background:repeating-linear-gradient(180deg,var(--db-dim) 0 6px,transparent 6px 10px) left bottom/100% auto repeat-y}
+.vol-fill{position:absolute;left:0;right:0;bottom:0;height:70%;background:repeating-linear-gradient(180deg,var(--inst-accent-strong) 0 6px,transparent 6px 10px) left bottom/100% auto repeat-y;transition:height .16s linear;will-change:height}
+.vol-fill::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--inst-warm);opacity:.95}
+
+/* SPECTRUM 이퀄라이저 */
+.eqblock{margin-top:16px}
+.eq-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.eq-head .l{font-size:10.5px;letter-spacing:.2em;color:var(--inst-accent)}
+.eq-head .r{font-size:10.5px;letter-spacing:.14em;color:var(--inst-muted)}
+.eqbars{display:flex;align-items:stretch;gap:3px;height:94px;padding:2px 1px 0}
+.eqbars i{display:block;flex:1 1 0;min-width:2px;max-width:9px;border-radius:2px 2px 1px 1px;background:linear-gradient(180deg,var(--eq-1),var(--eq-2));transform-origin:50% 100%;transform:scaleY(var(--hi,.6));animation:eqPulse var(--dur,1s) ease-in-out var(--delay,0s) infinite alternate;will-change:transform;opacity:.94}
+.eqbars i.b2{background:linear-gradient(180deg,var(--eq-2),var(--eq-3))}
+.eqbars i.b3{background:linear-gradient(180deg,var(--eq-3),var(--eq-3));opacity:.72}
+.eq-labels{display:flex;justify-content:space-between;margin-top:7px;padding:0 2px;font-size:10px;letter-spacing:.24em;color:var(--inst-muted)}
+
+.whybtn{margin:18px auto 0;display:flex;width:max-content;max-width:100%}
+html[data-theme="violet"] .whybtn{color:var(--accent-text)}
+html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
+/* 바이올렛(다크) — 특허증 워터마크는 은은한 스크린 블렌드로 */
+html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:grayscale(1) contrast(1.08);mix-blend-mode:screen}
+.micronote b{color:var(--inst-accent);font-weight:650}
+
+/* ---------- 신뢰 지표 — 리드아웃 스트립 ---------- */
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:34px;border-block:1px solid var(--inst-line)}
+.trust-item{background:transparent;border:0;border-left:1px solid var(--inst-line);border-radius:0;padding:16px 18px 18px;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;gap:6px}
+.trust-item:first-child{border-left:0;padding-left:0}
+.trust-item .tk{display:block;font-size:10px;font-weight:600;letter-spacing:.18em;color:var(--inst-accent);text-transform:uppercase;line-height:1.2}
+.trust-item strong{font-size:clamp(22px,2.15vw,31px);letter-spacing:-.05em;line-height:1.08}
+.trust-item span{font-size:13.5px;line-height:1.5;color:var(--muted)}
+.trust-item.trust-patent strong{font-size:clamp(21px,1.95vw,28px)}
+.trust-item.trust-free strong{font-size:clamp(16px,1.32vw,20px);letter-spacing:-.04em;line-height:1.35}
+.trust-item.hot{background:var(--hot-bg);border-radius:14px;border-left:0;padding:16px 18px 18px;box-shadow:6px 8px 0 var(--hot-shadow)}
+.trust-item.hot .tk{color:var(--hot-accent)}
+.trust-item.hot strong,.trust-item.hot span{color:var(--hot-ink)}
+.trust-item.hot strong em{color:var(--hot-accent)}
+.trust-item.hot span b{color:var(--hot-ink)}
+.trust-item.hot span{color:var(--hot-sub)}
+
+/* ---------- 섹션 공통 ---------- */
+.journal{padding:78px var(--space)}
+.chapter{margin-bottom:32px}
+.chapter em{display:inline-flex;align-items:center;gap:10px;font:600 12px/1.3 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:var(--inst-accent);margin-bottom:10px}
+.chapter em::before{content:"";display:inline-block;width:22px;height:1.5px;border-radius:2px;background:var(--inst-accent);opacity:.8}
+.chapter h2{letter-spacing:-.05em}
+.chapter p{font-size:14.5px;line-height:1.6}
+.bigline{margin-bottom:26px}
+
+/* ---------- WHY — 계기 카드 3장 ---------- */
+.points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.point{background:linear-gradient(180deg,var(--inst-panel-2),var(--inst-panel));border:1px solid var(--inst-line);border-radius:18px;padding:14px 14px 20px;border-top:1px solid var(--inst-line)}
+.point .well{padding:10px 12px;min-height:112px;display:flex;align-items:center}
+.point .well>svg,.point .well>.dbtable,.point .well>.wavepair{width:100%}
+.point .icard-body{padding:15px 6px 0}
+.icard-meta{display:flex;align-items:center;gap:9px;font-size:10px;letter-spacing:.16em;color:var(--inst-muted);line-height:1}
+.icard-meta .idx{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--inst-accent-ink);background:var(--inst-accent-strong);border-radius:6px;padding:4px 8px;line-height:1}
+.icard-meta .tag{letter-spacing:.16em}
+.point .pt-kicker{font-size:12px;font-weight:680;margin-top:0;color:var(--inst-accent);letter-spacing:.01em}
+.point h3{font-size:clamp(20px,1.85vw,25px);margin:8px 0 8px;line-height:1.28;letter-spacing:-.04em}
+.point p{font-size:14.5px;line-height:1.68;color:var(--inst-muted)}
+.point p b{color:var(--inst-ink);font-weight:700}
+.point .pno{display:none}
+
+/* 계기 SVG — 눈금자 · 파형 */
+.ruler-marker{animation:rulerMove 5.2s ease-in-out infinite alternate}
+.ruler-scan{animation:rulerScan 7s ease-in-out infinite alternate}
+.waveflow{animation:wf100 2.8s linear infinite}
+.waveflow.slow{animation-duration:3.9s}
+.waveflow.rev{animation-direction:reverse}
+.waveflow.wf200{animation-name:wf200}
+.wvlabel{font-size:11.5px;font-weight:650;fill:var(--inst-muted)}
+.wvlabel.accent{fill:var(--inst-accent)}
+.wavepair{display:flex;flex-direction:column;gap:8px;line-height:0}
+.wavepair .wvrow{display:flex;align-items:center;gap:10px}
+.wavepair .wvrow .wvname{flex:none;width:56px;font-size:11.5px;font-weight:650;color:var(--inst-muted);line-height:1.2}
+.wavepair .wvrow.acc .wvname{color:var(--inst-accent)}
+.wavepair .wvrow svg{flex:1;min-width:0;height:32px;overflow:hidden}
+
+/* ---------- IN → OUT ---------- */
+.iosec{margin-top:54px}
+.io-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:16px}
+.io-head .k{display:block;font-size:11px;letter-spacing:.16em;color:var(--inst-accent)}
+.io-head h2{font-size:clamp(25px,2.5vw,37px);font-weight:800;letter-spacing:-.045em;line-height:1.2;margin-top:8px}
+.io-head .sec-note{font-size:11.5px;line-height:1.55;color:var(--muted);max-width:420px;text-align:right;flex:none}
+.iogrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ioc{background:var(--inst-panel);border:1px solid var(--inst-line);border-radius:16px;padding:14px 16px 13px;min-width:0}
+.ioc-in{display:flex;align-items:center;gap:12px}
+.ioc-in .wvin{flex:none;width:84px;height:18px;line-height:0;overflow:hidden}
+.ioc-in .wvin svg{width:100%;height:100%;display:block;overflow:hidden}
+.ioc-in .q{font-size:16px;font-weight:600;color:var(--inst-muted);letter-spacing:-.015em}
+.ioc-mid{display:flex;align-items:center;gap:10px;padding:9px 2px}
+.ioc-mid .l,.ioc-mid .l2{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--inst-line))}
+.ioc-mid .l2{background:linear-gradient(90deg,var(--inst-line),transparent)}
+.ioc-mid .chip{font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--inst-accent);border:1px solid var(--inst-accent-soft);background:var(--inst-accent-soft);border-radius:999px;padding:4px 11px;white-space:nowrap}
+.ioc-out{display:flex;align-items:flex-start;gap:12px;background:var(--inst-panel-2);border:1px solid var(--inst-line);border-radius:12px;padding:12px 14px}
+.ioc-out .wvout{flex:none;width:100px;height:20px;line-height:0;margin-top:3px;overflow:hidden}
+.ioc-out .wvout svg{width:100%;height:100%;display:block;overflow:hidden}
+.ioc-out .a{font-size:15px;font-weight:560;color:var(--inst-ink);letter-spacing:-.015em;line-height:1.56}
+.ioc-out .a b{color:var(--inst-accent);font-weight:720}
+
+/* ---------- 수업 구성(0·25·50 min) + TIMELINE ---------- */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px;align-items:stretch}
+.panel{background:linear-gradient(180deg,var(--inst-panel-2),var(--inst-panel));border:1px solid var(--inst-line);border-radius:20px;padding:20px 22px;min-width:0}
+.ph{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:10px}
+.ph .k{font-size:11px;letter-spacing:.14em;color:var(--inst-accent);font-weight:600}
+.ph .t{margin-top:8px;font-size:clamp(20px,1.9vw,26px);font-weight:850;letter-spacing:-.04em;color:var(--inst-ink);line-height:1.25}
+.ph .t .plus{color:var(--inst-accent);margin:0 2px}
+.ph .right{font-size:11px;letter-spacing:.1em;color:var(--inst-muted);padding-bottom:4px;white-space:nowrap}
+.class-ruler{line-height:0;margin:4px 0 10px;overflow:hidden}
+.class-ruler svg{width:100%;height:auto;display:block;overflow:visible}
+.chgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:4px}
+.chcard{background:var(--inst-panel);border:1px solid var(--inst-line);border-radius:14px;padding:13px 15px 11px;min-width:0}
+.ch-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cha{font-size:10px;letter-spacing:.14em;color:var(--inst-accent-ink);background:var(--inst-accent-strong);border-radius:5px;padding:3px 8px;font-weight:800;line-height:1.4;white-space:nowrap}
+.dur{font-size:10px;letter-spacing:.1em;color:var(--inst-muted);white-space:nowrap}
+.ch-t{margin-top:9px;font-size:15.5px;font-weight:800;letter-spacing:-.02em;color:var(--inst-ink)}
+.ch-v{margin-top:2px;font-size:32px;font-weight:900;letter-spacing:-.04em;color:var(--inst-ink);line-height:1.1}
+.ch-v span{font-size:15px;font-weight:800;margin-left:3px;color:var(--inst-muted)}
+.ch-p{margin-top:5px;font-size:12.5px;line-height:1.55;color:var(--inst-muted);min-height:38px}
+.ticks{margin-top:8px;line-height:0;height:22px;overflow:hidden}
+.ticks svg{width:100%;height:22px;display:block}
+.cfoot{margin-top:10px;font-size:12.5px;color:var(--inst-muted);line-height:1.55;border-top:1px solid var(--inst-line);padding-top:10px}
+.cfoot b{color:var(--inst-accent);font-weight:700}
+
+.tl-left{display:flex;align-items:center;gap:9px}
+.tl-dot{display:block;width:8px;height:8px;border-radius:50%;background:var(--inst-accent);box-shadow:0 0 10px var(--inst-accent);animation:livePulse 1.8s ease-in-out infinite}
+.tl-left .k{font-size:11.5px;letter-spacing:.2em;color:var(--inst-ink);font-weight:700}
+.tl-sub{font-size:12.5px;color:var(--inst-muted);margin-left:4px;letter-spacing:-.01em}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.step{background:var(--inst-panel);border:1px solid var(--inst-line);border-radius:14px;padding:12px 14px 11px;display:flex;flex-direction:column;min-width:0}
+.step.cur{background:linear-gradient(180deg,var(--inst-accent-soft),transparent);border-color:var(--inst-accent);box-shadow:inset 3px 0 0 var(--inst-accent-strong)}
+.step-k{font-size:10px;letter-spacing:.14em;color:var(--inst-accent-ink);background:var(--inst-accent-strong);border-radius:5px;padding:3px 8px;font-weight:800;align-self:flex-start;line-height:1.4}
+.step:not(.cur) .step-k{background:var(--chip-bg);color:var(--chip-ink)}
+.step-now{display:inline-block;margin-left:6px;font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--inst-accent);border:1px solid var(--inst-accent-soft);border-radius:999px;padding:2px 7px;vertical-align:1px}
+.step-t{margin-top:9px;font-size:16px;font-weight:800;letter-spacing:-.03em;color:var(--inst-ink);line-height:1.28}
+.step-p{margin-top:5px;font-size:12.5px;line-height:1.55;color:var(--inst-muted);flex:1}
+.step-bars{margin-top:8px;display:flex;align-items:flex-end;gap:2px;height:24px}
+.step-bars i{display:block;flex:1;height:100%;border-radius:1px;background:linear-gradient(180deg,var(--inst-accent),var(--inst-accent-strong));transform-origin:50% 100%;opacity:.82}
+.step:not(.cur) .step-bars i{background:linear-gradient(180deg,var(--inst-dim),var(--inst-dim));opacity:.9}
+
+/* ---------- 스튜디오 실사 — 뷰파인더 ---------- */
+.sgallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.sgallery figure{margin:0;min-width:0}
+.sgallery .pimg{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--inst-line);background:var(--img-bg)}
+.sgallery img{width:100%;aspect-ratio:4/3;height:auto;display:block;object-fit:cover}
+.sgallery .vf{width:20px;height:20px}
+.sgallery .vf-tl{left:10px;top:10px}.sgallery .vf-tr{right:10px;top:10px}.sgallery .vf-bl{left:10px;bottom:10px}.sgallery .vf-br{right:10px;bottom:10px}
+.sgallery figcaption{display:flex;align-items:baseline;gap:8px;margin-top:9px;font-size:12.5px;color:var(--inst-muted);line-height:1.45}
+.sgallery figcaption span{font-weight:700;color:var(--inst-accent);font-size:11px;letter-spacing:.12em;margin-right:0}
+.sgallery .play{position:absolute;left:14px;bottom:12px;font-size:9.5px;letter-spacing:.12em;font-weight:800;border-radius:5px;padding:4px 8px;background:var(--play-bg);color:var(--play-ink);z-index:4;line-height:1.2}
+
+/* ---------- DEMO ---------- */
+.demogrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.democard{display:flex;gap:20px;align-items:center;background:linear-gradient(180deg,var(--inst-panel-2),var(--inst-panel));border:1px solid var(--inst-line);border-radius:18px;padding:14px 14px 16px;min-width:0}
+.democard .dimg{position:relative;flex:none;width:232px;max-width:46%;border-radius:12px;overflow:hidden;border:1px solid var(--inst-line);background:#0b0a10}
+.democard .dimg img{width:100%;aspect-ratio:400/528;height:auto;display:block;object-fit:cover;border-radius:0}
+.democard .dimg .vf{width:20px;height:20px}
+.democard .dimg .vf-tl{left:9px;top:9px}.democard .dimg .vf-tr{right:9px;top:9px}.democard .dimg .vf-bl{left:9px;bottom:9px}.democard .dimg .vf-br{right:9px;bottom:9px}
+.democard .play{position:absolute;left:32px;bottom:11px;z-index:4;font-size:9.5px;letter-spacing:.12em;font-weight:800;border-radius:5px;padding:4px 8px;background:var(--play-lime);color:var(--play-lime-ink);line-height:1.2}
+.democard .dbody{padding:2px 8px 2px 0;min-width:0}
+.democard .kicker{display:block;font-size:10.5px;font-weight:700;letter-spacing:.14em;color:var(--inst-accent)}
+.democard h3{margin:7px 0 8px;font-size:clamp(20px,1.95vw,25px);font-weight:800;letter-spacing:-.04em;line-height:1.28}
+.democard p{font-size:14px;line-height:1.66;color:var(--inst-muted)}
+.demo-foot{margin-top:18px}
+.demo-foot .fine{max-width:640px;font-size:12px;color:var(--muted)}
+
+/* ---------- 문의처 복도 사진 뷰파인더 ---------- */
+.endfig .pimg{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--inst-line)}
+.endfig .pimg img{border-radius:0;display:block}
+.endfig figcaption b.figk{color:var(--night-accent);letter-spacing:.14em;font-size:11.5px;margin-right:4px}
+
+/* ---------- 스크롤 등장(선택) 없음 — 정적 안정성 우선 ---------- */
+.cards{margin-top:48px}
+.panelwide{border-radius:20px}
+
+/* ---------- 모션 키프레임 ---------- */
+@keyframes vinylSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes armSway{0%{transform:rotate(-1.5deg)}100%{transform:rotate(1.1deg)}}
+@keyframes tipPulse{0%,100%{opacity:.18;r:5}50%{opacity:.5;r:8}}
+@keyframes livePulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes barPulse{0%{transform:scaleY(.4)}100%{transform:scaleY(1)}}
+@keyframes eqPulse{0%{transform:scaleY(var(--lo,.3))}100%{transform:scaleY(var(--hi,.9))}}
+@keyframes rulerMove{0%{transform:translateX(0)}100%{transform:translateX(122px)}}
+@keyframes rulerScan{0%{transform:translateX(0)}100%{transform:translateX(560px)}}
+@keyframes wf100{from{transform:translateX(0)}to{transform:translateX(-100px)}}
+@keyframes wf200{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+
+/* ---------- 반응형 ---------- */
+@media(max-width:1180px){
+  .vinylstage{max-width:440px}
+  .sgallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:980px){
+  .hero{grid-template-columns:1fr;gap:28px}
+  .heroside{align-items:center}
+  .vinylstage{max-width:420px;height:470px}
+  .monitor{max-width:520px}
+  .trust{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .trust-item{padding:16px 16px 16px;border-left:1px solid var(--inst-line)}
+  .trust-item:first-child{border-left:0;padding-left:0}
+  .trust-item:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--inst-line)}
+  .trust-item:nth-child(4){border-top:1px solid var(--inst-line)}
+  .trust-item.hot{grid-column:auto}
+  .points{grid-template-columns:1fr;gap:14px}
+  .point{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:0 16px;align-items:center;padding:14px 16px 16px}
+  .point .well{min-height:120px}
+  .point .icard-body{padding:0}
+  .iogrid{grid-template-columns:1fr}
+  .duo{grid-template-columns:1fr}
+  .io-head{display:block}
+  .io-head .sec-note{text-align:left;margin-top:8px;max-width:none}
+  .demogrid{grid-template-columns:1fr}
+  .democard .dimg{width:210px}
+}
+@media(max-width:700px){
+  .lead{padding:22px var(--space) 30px}
+  .hero{gap:22px}
+  h1{font-size:clamp(33px,9.6vw,46px);margin:12px 0 14px}
+  h1 em{padding-bottom:10px}
+  h1 .h1wave{height:11px}
+  .hero-lead{font-size:15.5px;line-height:1.62}
+  .heroactions{margin-top:18px;gap:14px}
+  .heroactions .cta{padding:14px 20px;font-size:15.5px}
+  .micronote{font-size:11px;margin-top:12px}
+  .vinylstage{max-width:340px;height:400px}
+  .vinyl{width:300px;height:300px;margin-left:-150px;top:26px;box-shadow:0 22px 48px rgba(0,0,0,.48),0 0 70px var(--vinyl-glow),inset 0 0 0 2px var(--vinyl-edge),inset 0 0 0 6px rgba(10,4,30,.35)}
+  .vinyl-rotor::before{inset:4px}
+  .vinyl-label{width:118px;height:118px;margin:-59px 0 0 -59px}
+  .vinyl-emblem{width:74px;margin-top:7px}
+  .vinyl-name{font-size:8.5px}
+  .labelring text{font-size:10.4px;letter-spacing:2px}
+  .tonearm{width:118px;height:200px;right:-4px;top:-4px}
+  .np{left:0;right:0;bottom:0;padding:9px 11px;gap:10px;border-radius:13px}
+  .np-t{font-size:12px}.np-s{font-size:10px}.np-k{font-size:8.5px}
+  .np-bars{height:20px}
+  .monitor{padding:11px 12px 12px;border-radius:15px}
+  .mon-head .t{font-size:9.5px;letter-spacing:.1em}
+  .well{padding:10px 10px}
+  .dblabel{font-size:11.5px}
+  .dbtick{padding-left:46px}
+  .figcard{margin-top:22px;padding:12px 12px 16px;border-radius:18px}
+  .fig-top{font-size:10.5px;letter-spacing:.14em;margin-bottom:9px}
+  .fig-body{gap:10px}
+  .figphoto{aspect-ratio:4/3}
+  .volwrap{width:32px;gap:5px}
+  .figphoto .herobadge-bottom{left:10px;right:10px;bottom:10px;padding:8px 10px;gap:8px;border-radius:11px}
+  .figphoto .herobadge-bottom b{font-size:12px}
+  .figphoto .herobadge-bottom small{font-size:10.5px}
+  .vf{width:18px;height:18px}
+  .vf-tl{left:9px;top:9px}.vf-tr{right:9px;top:9px}.vf-bl{left:9px;bottom:9px}.vf-br{right:9px;bottom:9px}
+  .figcap{font-size:12px;margin-top:8px}
+  .eqbars{height:64px;gap:2px}
+  .eq-head .l,.eq-head .r{font-size:9.5px}
+  .eq-labels{font-size:9px;margin-top:5px}
+  .whybtn{margin-top:14px;font-size:14.5px;padding:10px 16px}
+  .trust{margin-top:22px}
+  .trust-item{padding:13px 12px 14px}
+  .trust-item strong{font-size:clamp(20px,6.2vw,26px)}
+  .trust-item.trust-patent strong{font-size:clamp(18px,5.4vw,22px)}
+  .trust-item.trust-free strong{font-size:clamp(14px,4.1vw,17px)}
+  .trust-item span{font-size:11.5px}
+  .trust-item .tk{font-size:9px;letter-spacing:.12em}
+  .trust-item.hot{padding:13px 12px 14px;box-shadow:4px 5px 0 var(--hot-shadow)}
+  html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.09}
+  .journal{padding:50px var(--space)}
+  .chapter{margin-bottom:26px}
+  .chapter em{font-size:10.5px;letter-spacing:.14em;margin-bottom:8px}
+  .point{display:block;padding:12px 12px 16px}
+  .point .well{min-height:0;margin-bottom:13px}
+  .point .icard-body{padding:0 4px}
+  .io-head h2{font-size:24px}
+  .ioc{padding:12px 12px 11px}
+  .ioc-in .q{font-size:14.5px}
+  .ioc-in .wvin{width:64px;height:16px}
+  .ioc-out .wvout{width:76px;height:18px}
+  .ioc-out .a{font-size:14px}
+  .ioc{padding:12px 12px 11px}
+  .panel{padding:15px 14px}
+  .ph{flex-wrap:wrap;gap:6px 10px;align-items:flex-start}
+  .ph .right{padding-bottom:0}
+  .tl-left{flex-wrap:wrap;row-gap:4px}
+  .tl-left .k{white-space:nowrap}
+  .tl-sub{white-space:nowrap}
+  .ch-top{gap:4px}
+  .cha{padding:2px 6px;font-size:9px;letter-spacing:.08em}
+  .dur{font-size:8.5px;letter-spacing:.04em}
+  .duo{gap:12px;margin-top:16px}
+  .steps{gap:8px}
+  .step{padding:10px 11px 10px}
+  .step-t{font-size:14px}
+  .step-p{font-size:11.5px}
+  .ch-t{font-size:14px}.ch-v{font-size:26px}.ch-p{font-size:11.5px;min-height:0}
+  .sgallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .sgallery figcaption{font-size:11px;display:block}
+  .sgallery figcaption span{display:block;margin-bottom:2px}
+  .democard{display:block;padding:12px 12px 16px}
+  .democard .dimg{width:100%;max-width:260px;margin:0 auto 14px}
+  .democard .dbody{padding:0 4px}
+  .democard h3{font-size:21px}
+  .demo-foot{gap:14px}
+  .endfig .pimg img{border-radius:0;aspect-ratio:1.24}
+}
+
+@media(max-width:380px){
+  .heroactions{gap:10px}
+  .heroactions .cta{padding:13px 15px;font-size:14.5px}
+  .heroactions .textlink{font-size:14px}
+  .trust{grid-template-columns:1fr}
+  .trust-item{border-left:0;padding-left:0;border-top:1px solid var(--inst-line)}
+  .trust-item:first-child{border-top:0;padding-top:14px}
+  .trust-item:nth-child(3){padding-left:0}
+  .trust-item.hot{margin:2px 0}
+  .vinylstage{max-width:300px;height:360px}
+  .vinyl{width:264px;height:264px;margin-left:-132px}
+  .vinyl-label{width:104px;height:104px;margin:-52px 0 0 -52px}
+  .vinyl-emblem{width:64px}
+  .steps{grid-template-columns:1fr}
+}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .vinyl-rotor,.tonearm,.np-bars i,.eqbars i,.waveflow,.ruler-marker,.ruler-scan,.live i,.eyebrow::before,.tl-dot,.tonearm .arm-tip-halo{animation:none !important}
+  .vinyl-rotor{transform:rotate(-16deg)}
+  .dbfill,.vol-fill{transition:none}
+}
+
 </style>
 </head>
 <body>
+
 <a class="skip" href="#main">본문으로 바로 가기</a>
+<div class="scrollprogress" id="scrollprogress" role="progressbar" aria-label="페이지 읽기 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
 
 <header class="site-header" id="top">
   <div class="bar">
@@ -1226,38 +1774,107 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
             <button type="button" class="theme-opt" data-theme-set="dark-gold" aria-pressed="false">다크 골드</button>
           </div>
         </div>
-        <h1 id="hero-title">노래는 예술이며,<br><em>소리는 과학입니다.</em></h1>
+        <h1 id="hero-title">노래는 예술이며,<br><em>소리는 과학입니다.<svg class="h1wave" viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 10 C 40 2, 86 2, 120 8 S 190 14, 217 6"/></svg></em></h1>
         <p class="hero-lead"><span class="kw-dream">마음속에 꿈꿔 오던,</span> 하지만 도전하기 힘들었던 곡을 골라 오세요. 정현호 트레이너가 <span class="kw">해부학·진동학</span>으로 연구한 소리 원리를 직접 시범으로 보여 드리고, 처음과 어떻게 달라졌는지 함께 들어 봅니다. 두루뭉술한 설명 대신, 얼굴 근육을 직접 움직여 보여 드립니다.</p>
         <div class="heroactions">
           <a class="cta" href="#contact-panel">무료 원포인트 교정 신청 ↗</a>
           <a class="textlink" href="#lessons">수강료 보기 ↓</a>
         </div>
+        <p class="micronote">30분 + 질의응답 (총 40~50분) · 등록 전 1회 무료 · 상담 <b>02-337-1960</b></p>
       </div>
       <div class="heroside">
-        <figure class="herofig">
-          <img src="assets/studio-desk-front.jpg" width="1600" height="1200" alt="연호 스튜디오 레슨 데스크 정면 — 모니터에 연호스튜디오 홈페이지, 노이만(Neumann) 콘덴서 마이크, 태블릿 DAW, 키보드와 TANNOY 모니터 스피커" fetchpriority="high" decoding="async">
-          <p class="herobadge herobadge-bottom"><span class="hb-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="hbtext"><b><span class="heart" aria-hidden="true">♥</span> 무료 원포인트 교정</b><small>30분 + 질의응답 (총 40~50분) · 등록 전 1회 무료</small></span></p>
-          <svg class="stroke" viewBox="0 0 240 60" aria-hidden="true"><path d="M4 44C18 8 30 8 40 34S60 60 70 30 88 4 96 36 112 58 124 30 140 6 152 36 168 56 182 28 196 12 216 26"/></svg>
-        </figure>
-        <a class="whybtn" href="#why">왜 연호 스튜디오에 와야 하나요? ↓</a>
+        <div class="vinylstage">
+          <span class="rpm mono" aria-hidden="true">33⅓ RPM</span>
+          <div class="vinyl" role="img" aria-label="연호 스튜디오 레코드판 — 중앙 라벨에 새 YH 엠블럼, 33⅓ RPM 회전">
+            <div class="vinyl-rotor">
+              <div class="vinyl-label">
+                <svg class="labelring" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><defs><path id="lpcircle" d="M 100,100 m -87,0 a 87,87 0 1,1 174,0 a 87,87 0 1,1 -174,0"/></defs><text><textPath href="#lpcircle" startOffset="0%">YEONHO STUDIO · SIDE A · 33⅓ RPM · STEREO ·</textPath></text></svg>
+                <img class="vinyl-emblem" src="assets/logo-emblem.png?v=20261222" width="440" height="336" alt="" decoding="async">
+                <span class="vinyl-name">연호 스튜디오</span>
+              </div>
+            </div>
+            <span class="vinyl-sheen" aria-hidden="true"></span>
+          </div>
+          <svg class="tonearm" viewBox="0 0 170 260" aria-hidden="true" focusable="false">
+  <line class="arm-shadow" x1="64" y1="172" x2="134" y2="52"/>
+  <line class="arm-cw" x1="132" y1="42" x2="166" y2="12"/>
+  <line class="arm-cw-hi" x1="132" y1="42" x2="166" y2="12" transform="translate(-1.5,-2)"/>
+  <circle class="arm-base" cx="132" cy="42" r="27"/>
+  <circle class="arm-base-in" cx="132" cy="42" r="17"/>
+  <circle class="arm-pivot" cx="132" cy="42" r="8"/>
+  <circle cx="132" cy="42" r="3" fill="var(--inst-well)"/>
+  <line class="arm-tube" x1="132" y1="42" x2="58" y2="168"/>
+  <line class="arm-tube-hi" x1="130" y1="40" x2="56" y2="166"/>
+  <g transform="translate(58,168) rotate(126)">
+    <rect class="arm-head" x="-10" y="-6" width="48" height="15" rx="5"/>
+    <rect class="arm-head-cap" x="22" y="-7" width="24" height="18" rx="4"/>
+    <line class="arm-stylus" x1="46" y1="3" x2="64" y2="3"/>
+    <circle class="arm-tip-halo" cx="65" cy="3" r="7"/>
+    <circle class="arm-tip" cx="65" cy="3" r="2.6"/>
+  </g>
+  <path d="M 66 196 q 16 4 28 18" fill="none" stroke="var(--arm-2)" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>
+</svg>
+          <div class="np">
+            <div class="np-bars" aria-hidden="true"><i style="height:9px;animation-duration:0.8s;animation-delay:-0.1s"></i><i style="height:17px;animation-duration:0.68s;animation-delay:-0.42s"></i><i style="height:23px;animation-duration:0.92s;animation-delay:-0.25s"></i><i style="height:12px;animation-duration:0.76s;animation-delay:-0.58s"></i><i style="height:20px;animation-duration:0.86s;animation-delay:-0.07s"></i><i style="height:8px;animation-duration:0.64s;animation-delay:-0.36s"></i><i style="height:15px;animation-duration:0.95s;animation-delay:-0.18s"></i><i style="height:22px;animation-duration:0.7s;animation-delay:-0.52s"></i><i style="height:11px;animation-duration:0.82s;animation-delay:-0.3s"></i><i style="height:18px;animation-duration:0.74s;animation-delay:-0.64s"></i></div>
+            <div>
+              <div class="np-k mono">NOW PLAYING — SIDE A</div>
+              <div class="np-t">1:1 보컬 레슨 · 50분 수업</div>
+              <div class="np-s">25분 가창 및 녹음 + 25분 맞춤 발성</div>
+            </div>
+          </div>
+        </div>
+        <div class="monitor">
+          <div class="mon-head"><span class="t mono">SIGNAL MONITOR — CH.03 · 1위 이유</span><span class="live mono"><i aria-hidden="true"></i>MEASURING</span></div>
+          <div class="well">
+            <div class="dbtable " data-db role="img" aria-label="공기량·성량 실시간 dB 미터"><div class="dbrow" data-base="64" data-amp="5" data-level="0.64"><span class="dblabel">공기량</span><span class="dbtrack"><i class="dbfill" style="width:64%"></i></span><span class="dbunit mono">dB</span><span class="dbmeta mono"><b class="dbnum">64</b> dB</span></div><div class="dbrow" data-base="77" data-amp="6" data-level="0.77"><span class="dblabel">성량</span><span class="dbtrack"><i class="dbfill" style="width:77%"></i></span><span class="dbunit mono">dB</span><span class="dbmeta mono"><b class="dbnum">77</b> dB</span></div></div>
+            <div class="dbtick mono" aria-hidden="true"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span><span>100 dB</span></div>
+          </div>
+        </div>
       </div>
     </div>
 
-    <!-- 신뢰 팩트 배지 -->
+    <!-- FIG.01 — 레슨 데스크 (뷰파인더 · L R 볼륨바 · SPECTRUM) -->
+    <figure class="figcard" id="fig01">
+      <div class="fig-top"><span class="l mono">FIG.01&nbsp;&nbsp;LESSON DESK</span><span class="r mono" aria-hidden="true">L&nbsp;&nbsp;&nbsp;R</span></div>
+      <div class="fig-body">
+        <div class="figphoto">
+          <img src="assets/studio-desk-front.jpg" width="1600" height="1200" alt="연호 스튜디오 레슨 데스크 정면 — 모니터에 연호스튜디오 홈페이지, 노이만(Neumann) 콘덴서 마이크, 태블릿 DAW, 키보드와 TANNOY 모니터 스피커" fetchpriority="high" decoding="async">
+          <span class="vf vf-tl" aria-hidden="true"></span><span class="vf vf-tr" aria-hidden="true"></span><span class="vf vf-bl" aria-hidden="true"></span><span class="vf vf-br" aria-hidden="true"></span>
+          <p class="herobadge herobadge-bottom"><span class="hb-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="hbtext"><b><span class="heart" aria-hidden="true">♥</span> 무료 원포인트 교정</b><small>30분 + 질의응답 (총 40~50분) · 등록 전 1회 무료</small></span></p>
+        </div>
+        <div class="volwrap" aria-hidden="true">
+          <div class="volmeter"><span class="vol-fill" data-vol="l"></span></div>
+          <div class="volmeter"><span class="vol-fill" data-vol="r"></span></div>
+        </div>
+      </div>
+      <figcaption class="figcap"><b class="mono">FIG.01</b> 데스크 정면 — 연호스튜디오 홈페이지와 장비</figcaption>
+      <div class="eqblock">
+        <div class="eq-head"><span class="l mono">SPECTRUM · LIVE</span><span class="r mono">48 kHz · 24 bit</span></div>
+        <div class="eqbars" id="eqbars" aria-hidden="true"><i class="b1" style="--lo:0.22;--hi:0.61;--dur:1.14s;--delay:-0.85s"></i><i class="b1" style="--lo:0.22;--hi:0.57;--dur:0.92s;--delay:-1.39s"></i><i class="b1" style="--lo:0.31;--hi:0.52;--dur:0.81s;--delay:-0.99s"></i><i class="b1" style="--lo:0.28;--hi:0.48;--dur:0.90s;--delay:-0.86s"></i><i class="b1" style="--lo:0.18;--hi:0.49;--dur:0.99s;--delay:-0.94s"></i><i class="b1" style="--lo:0.28;--hi:0.57;--dur:1.30s;--delay:-0.12s"></i><i class="b1" style="--lo:0.28;--hi:0.65;--dur:1.37s;--delay:-0.82s"></i><i class="b1" style="--lo:0.29;--hi:0.64;--dur:1.02s;--delay:-1.38s"></i><i class="b1" style="--lo:0.29;--hi:0.59;--dur:0.73s;--delay:-1.12s"></i><i class="b1" style="--lo:0.24;--hi:0.55;--dur:1.05s;--delay:-0.30s"></i><i class="b1" style="--lo:0.25;--hi:0.54;--dur:0.96s;--delay:-0.12s"></i><i class="b1" style="--lo:0.31;--hi:0.61;--dur:0.80s;--delay:-1.10s"></i><i class="b1" style="--lo:0.23;--hi:0.65;--dur:1.31s;--delay:-1.13s"></i><i class="b1" style="--lo:0.27;--hi:0.56;--dur:1.25s;--delay:-0.35s"></i><i class="b1" style="--lo:0.23;--hi:0.43;--dur:1.04s;--delay:-0.32s"></i><i class="b1" style="--lo:0.22;--hi:0.37;--dur:1.02s;--delay:-0.52s"></i><i class="b1" style="--lo:0.21;--hi:0.37;--dur:1.00s;--delay:-0.93s"></i><i class="b1" style="--lo:0.16;--hi:0.42;--dur:1.35s;--delay:-0.36s"></i><i class="b1" style="--lo:0.18;--hi:0.50;--dur:1.45s;--delay:-0.24s"></i><i class="b1" style="--lo:0.31;--hi:0.53;--dur:1.46s;--delay:-0.85s"></i><i class="b2" style="--lo:0.19;--hi:0.54;--dur:0.77s;--delay:-0.29s"></i><i class="b2" style="--lo:0.26;--hi:0.58;--dur:1.18s;--delay:-1.35s"></i><i class="b2" style="--lo:0.26;--hi:0.60;--dur:0.83s;--delay:-0.79s"></i><i class="b2" style="--lo:0.21;--hi:0.53;--dur:0.78s;--delay:-0.78s"></i><i class="b2" style="--lo:0.23;--hi:0.45;--dur:0.77s;--delay:-0.63s"></i><i class="b2" style="--lo:0.21;--hi:0.39;--dur:1.29s;--delay:-0.54s"></i><i class="b2" style="--lo:0.22;--hi:0.39;--dur:0.85s;--delay:-1.00s"></i><i class="b2" style="--lo:0.25;--hi:0.46;--dur:1.38s;--delay:-0.69s"></i><i class="b2" style="--lo:0.18;--hi:0.49;--dur:0.76s;--delay:-0.74s"></i><i class="b2" style="--lo:0.17;--hi:0.44;--dur:1.19s;--delay:-0.12s"></i><i class="b2" style="--lo:0.22;--hi:0.40;--dur:0.89s;--delay:-0.02s"></i><i class="b2" style="--lo:0.17;--hi:0.43;--dur:1.06s;--delay:-0.78s"></i><i class="b2" style="--lo:0.24;--hi:0.55;--dur:0.85s;--delay:-0.67s"></i><i class="b2" style="--lo:0.42;--hi:0.71;--dur:1.12s;--delay:-1.32s"></i><i class="b2" style="--lo:0.29;--hi:0.82;--dur:1.46s;--delay:-1.24s"></i><i class="b2" style="--lo:0.38;--hi:0.78;--dur:1.11s;--delay:-0.75s"></i><i class="b2" style="--lo:0.36;--hi:0.62;--dur:0.77s;--delay:-0.90s"></i><i class="b2" style="--lo:0.24;--hi:0.50;--dur:0.95s;--delay:-1.01s"></i><i class="b2" style="--lo:0.25;--hi:0.46;--dur:0.80s;--delay:-0.98s"></i><i class="b2" style="--lo:0.22;--hi:0.47;--dur:1.09s;--delay:-0.89s"></i><i class="b3" style="--lo:0.18;--hi:0.50;--dur:1.17s;--delay:-0.52s"></i><i class="b3" style="--lo:0.32;--hi:0.55;--dur:0.89s;--delay:-1.15s"></i><i class="b3" style="--lo:0.30;--hi:0.56;--dur:1.19s;--delay:-1.23s"></i><i class="b3" style="--lo:0.20;--hi:0.55;--dur:1.17s;--delay:-0.86s"></i><i class="b3" style="--lo:0.28;--hi:0.54;--dur:1.03s;--delay:-0.10s"></i><i class="b3" style="--lo:0.22;--hi:0.55;--dur:1.18s;--delay:-0.25s"></i><i class="b3" style="--lo:0.19;--hi:0.52;--dur:0.99s;--delay:-0.66s"></i><i class="b3" style="--lo:0.20;--hi:0.41;--dur:0.74s;--delay:-1.09s"></i><i class="b3" style="--lo:0.15;--hi:0.35;--dur:1.31s;--delay:-0.01s"></i><i class="b3" style="--lo:0.20;--hi:0.35;--dur:1.16s;--delay:-1.37s"></i><i class="b3" style="--lo:0.21;--hi:0.34;--dur:1.34s;--delay:-0.15s"></i><i class="b3" style="--lo:0.15;--hi:0.35;--dur:0.89s;--delay:-1.09s"></i><i class="b3" style="--lo:0.14;--hi:0.36;--dur:0.89s;--delay:-0.15s"></i><i class="b3" style="--lo:0.15;--hi:0.40;--dur:1.42s;--delay:-1.37s"></i><i class="b3" style="--lo:0.21;--hi:0.48;--dur:1.28s;--delay:-0.65s"></i><i class="b3" style="--lo:0.29;--hi:0.60;--dur:1.00s;--delay:-0.89s"></i><i class="b3" style="--lo:0.26;--hi:0.63;--dur:0.91s;--delay:-0.72s"></i><i class="b3" style="--lo:0.22;--hi:0.56;--dur:1.05s;--delay:-1.32s"></i><i class="b3" style="--lo:0.16;--hi:0.46;--dur:0.80s;--delay:-1.12s"></i><i class="b3" style="--lo:0.15;--hi:0.41;--dur:0.91s;--delay:-1.19s"></i><i class="b3" style="--lo:0.22;--hi:0.44;--dur:0.89s;--delay:-0.08s"></i><i class="b3" style="--lo:0.24;--hi:0.56;--dur:0.95s;--delay:-1.12s"></i><i class="b3" style="--lo:0.47;--hi:0.78;--dur:1.31s;--delay:-1.26s"></i><i class="b3" style="--lo:0.58;--hi:1.00;--dur:1.38s;--delay:-1.29s"></i></div>
+        <div class="eq-labels mono" aria-hidden="true"><span>LOW</span><span>MID</span><span>HIGH</span></div>
+      </div>
+    </figure>
+    <a class="whybtn" href="#why">왜 연호 스튜디오에 와야 하나요? ↓</a>
+
+    <!-- 신뢰 팩트 리드아웃 -->
     <div class="trust" role="list" aria-label="연호 스튜디오 신뢰 지표">
       <div class="trust-item trust-career" role="listitem">
+        <span class="tk mono">EXPERIENCE</span>
         <strong>17년<em>+</em></strong>
         <span>보컬 레슨, 아티스트 매니지먼트</span>
       </div>
       <div class="trust-item trust-patent" role="listitem">
+        <span class="tk mono">PATENT</span>
         <strong>특허 <em class="nb">등록·출원</em></strong>
         <span>발성 훈련 보조 기구 등록특허 <span class="nb">제10-2519216호</span><br>발성 음향 분석 앱 특허 출원 <span class="nb">제10-2026-0263892호</span> (등록 전)</span>
       </div>
       <div class="trust-item hot" role="listitem">
+        <span class="tk mono">REVIEWS · 2026.12</span>
         <strong>전국 1위<br><em>리뷰 수</em></strong>
         <span><b>숨고 보컬 레슨 리뷰 수 기준</b> <span class="nb">(2026.12 기준)</span><br><b>숨고 518+ · 네이버 210+ · 구글 51+ · 당근 43+</b><br>누적 820+ · 5.0</span>
       </div>
       <div class="trust-item trust-free" role="listitem">
+        <span class="tk mono">PRACTICE ROOM</span>
         <strong>연습실 무료 개방 및 전용 연습 앱 운영</strong>
         <span>수강생 전용</span>
       </div>
@@ -1285,37 +1902,81 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
       <p class="note">※ 변화의 정도와 체감 속도에는 개인차가 있습니다. 무료 원포인트 교정은 한 번의 체험 자리이며, 등록을 재촉하지 않습니다.</p>
     </div>
   </section>
-
   <!-- ===================== WHY ===================== -->
   <section class="journal" id="why" aria-labelledby="why-title">
     <div class="chapter">
       <div>
-        <em>Why Yeonho Studio</em>
+        <em>01 · 02 · 03 — Why Yeonho Studio</em>
         <h2 id="why-title">왜 연호 스튜디오가<br>숨고 보컬 레슨 리뷰 수 기준 <span class="hl nb">전국&nbsp;1위</span>가 되었을까요?</h2>
       </div>
       <p><b>숨고 보컬 레슨 리뷰 수 기준 전국 1위 (2026.12 기준)</b> · 숨고 리뷰 518+ · 평점 5.0 · 발성 특허 등록 1건 · 출원 1건 — 느낌이 아닌 <b>해부학·진동학</b>과 소리의 원리로 답합니다.</p>
     </div>
     <p class="bigline">감이 아닌 <em>해부학·진동학</em> — <em class="nb">전국&nbsp;1위</em>의 소리 원리.</p>
     <div class="points">
-      <article class="point">
-        <span class="pno">01</span>
-        <p class="pt-kicker">설명 기준</p>
-        <h3>눈으로 보고 잡는 기준</h3>
-        <p>연구개 모양, 혀의 위치, 턱의 위치, 배(호흡)의 쓰임을 정확한 기준(<span class="nb">cm·mm</span> 단위 감각)으로 하나하나 구체적으로 잡아 드립니다.</p>
+      <article class="point icard">
+        <div class="well"><svg viewBox="0 0 352 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cm·mm 단위 감각 눈금자"><line x1="14.0" y1="62" x2="14.0" y2="47" stroke="var(--inst-ink)" stroke-width="1.5" opacity="0.95"/><line x1="17.2" y1="62" x2="17.2" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="20.5" y1="62" x2="20.5" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="23.7" y1="62" x2="23.7" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="27.0" y1="62" x2="27.0" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="30.2" y1="62" x2="30.2" y2="53" stroke="var(--inst-muted)" stroke-width="1.2" opacity="0.85"/><line x1="33.4" y1="62" x2="33.4" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="36.7" y1="62" x2="36.7" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="39.9" y1="62" x2="39.9" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="43.2" y1="62" x2="43.2" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="46.4" y1="62" x2="46.4" y2="47" stroke="var(--inst-ink)" stroke-width="1.5" opacity="0.95"/><line x1="49.6" y1="62" x2="49.6" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="52.9" y1="62" x2="52.9" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="56.1" y1="62" x2="56.1" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="59.4" y1="62" x2="59.4" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="62.6" y1="62" x2="62.6" y2="53" stroke="var(--inst-muted)" stroke-width="1.2" opacity="0.85"/><line x1="65.8" y1="62" x2="65.8" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="69.1" y1="62" x2="69.1" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="72.3" y1="62" x2="72.3" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="75.6" y1="62" x2="75.6" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="78.8" y1="62" x2="78.8" y2="47" stroke="var(--inst-ink)" stroke-width="1.5" opacity="0.95"/><line x1="82.0" y1="62" x2="82.0" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="85.3" y1="62" x2="85.3" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="88.5" y1="62" x2="88.5" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="91.8" y1="62" x2="91.8" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="95.0" y1="62" x2="95.0" y2="53" stroke="var(--inst-muted)" stroke-width="1.2" opacity="0.85"/><line x1="98.2" y1="62" x2="98.2" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="101.5" y1="62" x2="101.5" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="104.7" y1="62" x2="104.7" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="108.0" y1="62" x2="108.0" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="111.2" y1="62" x2="111.2" y2="47" stroke="var(--inst-ink)" stroke-width="1.5" opacity="0.95"/><line x1="114.4" y1="62" x2="114.4" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="117.7" y1="62" x2="117.7" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="120.9" y1="62" x2="120.9" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="124.2" y1="62" x2="124.2" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="127.4" y1="62" x2="127.4" y2="53" stroke="var(--inst-muted)" stroke-width="1.2" opacity="0.85"/><line x1="130.6" y1="62" x2="130.6" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="133.9" y1="62" x2="133.9" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="137.1" y1="62" x2="137.1" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="140.4" y1="62" x2="140.4" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="143.6" y1="62" x2="143.6" y2="47" stroke="var(--inst-ink)" stroke-width="1.5" opacity="0.95"/><line x1="146.8" y1="62" x2="146.8" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="150.1" y1="62" x2="150.1" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="153.3" y1="62" x2="153.3" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="156.6" y1="62" x2="156.6" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="159.8" y1="62" x2="159.8" y2="53" stroke="var(--inst-muted)" stroke-width="1.2" opacity="0.85"/><line x1="163.0" y1="62" x2="163.0" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="166.3" y1="62" x2="166.3" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="169.5" y1="62" x2="169.5" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="172.8" y1="62" x2="172.8" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="176.0" y1="62" x2="176.0" y2="47" stroke="var(--inst-ink)" stroke-width="1.5" opacity="0.95"/><line x1="179.2" y1="62" x2="179.2" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="182.5" y1="62" x2="182.5" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="185.7" y1="62" x2="185.7" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="189.0" y1="62" x2="189.0" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="192.2" y1="62" x2="192.2" y2="53" stroke="var(--inst-muted)" stroke-width="1.2" opacity="0.85"/><line x1="195.4" y1="62" x2="195.4" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="198.7" y1="62" x2="198.7" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="201.9" y1="62" x2="201.9" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="205.2" y1="62" x2="205.2" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="208.4" y1="62" x2="208.4" y2="47" stroke="var(--inst-ink)" stroke-width="1.5" opacity="0.95"/><line x1="211.6" y1="62" x2="211.6" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="214.9" y1="62" x2="214.9" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="218.1" y1="62" x2="218.1" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="221.4" y1="62" x2="221.4" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="224.6" y1="62" x2="224.6" y2="53" stroke="var(--inst-muted)" stroke-width="1.2" opacity="0.85"/><line x1="227.8" y1="62" x2="227.8" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="231.1" y1="62" x2="231.1" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="234.3" y1="62" x2="234.3" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="237.6" y1="62" x2="237.6" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="240.8" y1="62" x2="240.8" y2="47" stroke="var(--inst-ink)" stroke-width="1.5" opacity="0.95"/><line x1="244.0" y1="62" x2="244.0" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="247.3" y1="62" x2="247.3" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="250.5" y1="62" x2="250.5" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="253.8" y1="62" x2="253.8" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="257.0" y1="62" x2="257.0" y2="53" stroke="var(--inst-muted)" stroke-width="1.2" opacity="0.85"/><line x1="260.2" y1="62" x2="260.2" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="263.5" y1="62" x2="263.5" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="266.7" y1="62" x2="266.7" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="270.0" y1="62" x2="270.0" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="273.2" y1="62" x2="273.2" y2="47" stroke="var(--inst-ink)" stroke-width="1.5" opacity="0.95"/><line x1="276.4" y1="62" x2="276.4" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="279.7" y1="62" x2="279.7" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="282.9" y1="62" x2="282.9" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="286.2" y1="62" x2="286.2" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="289.4" y1="62" x2="289.4" y2="53" stroke="var(--inst-muted)" stroke-width="1.2" opacity="0.85"/><line x1="292.6" y1="62" x2="292.6" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="295.9" y1="62" x2="295.9" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="299.1" y1="62" x2="299.1" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="302.4" y1="62" x2="302.4" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="305.6" y1="62" x2="305.6" y2="47" stroke="var(--inst-ink)" stroke-width="1.5" opacity="0.95"/><line x1="308.8" y1="62" x2="308.8" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="312.1" y1="62" x2="312.1" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="315.3" y1="62" x2="315.3" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="318.6" y1="62" x2="318.6" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="321.8" y1="62" x2="321.8" y2="53" stroke="var(--inst-muted)" stroke-width="1.2" opacity="0.85"/><line x1="325.0" y1="62" x2="325.0" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="328.3" y1="62" x2="328.3" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="331.5" y1="62" x2="331.5" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="334.8" y1="62" x2="334.8" y2="57" stroke="var(--inst-dim)" stroke-width="1.0" opacity="0.6"/><line x1="338.0" y1="62" x2="338.0" y2="47" stroke="var(--inst-ink)" stroke-width="1.5" opacity="0.95"/><line x1="14" y1="62" x2="338" y2="62" stroke="var(--inst-line)" stroke-width="1.4"/><text x="14.0" y="76" font-size="8.5" fill="var(--inst-muted)" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">0</text><text x="78.8" y="76" font-size="8.5" fill="var(--inst-muted)" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">20</text><text x="143.6" y="76" font-size="8.5" fill="var(--inst-muted)" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">40</text><text x="208.4" y="76" font-size="8.5" fill="var(--inst-muted)" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">60</text><text x="273.2" y="76" font-size="8.5" fill="var(--inst-muted)" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">80</text><text x="338.0" y="76" font-size="8.5" fill="var(--inst-muted)" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">100</text><text x="14" y="104" font-size="12" font-weight="650" fill="var(--inst-ink)" letter-spacing="1.4">cm</text><text x="338" y="104" font-size="12" font-weight="650" fill="var(--inst-ink)" letter-spacing="1.4" text-anchor="end">mm</text><line x1="111.2" y1="22" x2="234.3" y2="22" stroke="var(--inst-muted)" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.6"/><line x1="111.2" y1="11" x2="111.2" y2="38" stroke="var(--inst-ink)" stroke-width="1.6" opacity="0.8"/><path d="M 106.2 30 L 111.2 40 L 116.2 30 Z" fill="var(--inst-ink)" opacity="0.8"/><line x1="234.3" y1="11" x2="234.3" y2="38" stroke="var(--inst-ink)" stroke-width="1.6" opacity="0.8"/><path d="M 229.3 30 L 234.3 40 L 239.3 30 Z" fill="var(--inst-ink)" opacity="0.8"/><g class="ruler-marker"><line x1="111.2" y1="14" x2="111.2" y2="66" stroke="var(--inst-accent-strong)" stroke-width="2.4" stroke-linecap="round"/><circle cx="111.2" cy="10" r="5" fill="var(--inst-accent-strong)"/><circle cx="111.2" cy="10" r="9.5" fill="none" stroke="var(--inst-accent-strong)" stroke-width="1.4" opacity="0.5"/></g></svg></div>
+        <div class="icard-body">
+          <div class="icard-meta mono"><span class="idx">01</span><span class="tag">DESCRIPTION</span></div>
+          <p class="pt-kicker">설명 기준</p>
+          <h3>눈으로 보고 잡는 기준</h3>
+          <p>연구개 모양, 혀의 위치, 턱의 위치, 배(호흡)의 쓰임을 정확한 기준(<span class="nb">cm·mm</span> 단위 감각)으로 하나하나 구체적으로 잡아 드립니다.</p>
+        </div>
       </article>
-      <article class="point">
-        <span class="pno">02</span>
-        <p class="pt-kicker">공기량 · 성량</p>
-        <h3>수치로 확인하는 피드백</h3>
-        <p>입에서 나오는 공기량과 성량(<span class="nb">dB</span>·데시벨)까지 체크하며, 무엇이 어떻게 달라졌는지 <b>구체적 수치로 피드백</b>합니다.</p>
+      <article class="point icard">
+        <div class="well">
+          <div class="dbtable " data-db role="img" aria-label="공기량·성량 실시간 dB 미터"><div class="dbrow" data-base="68" data-amp="5" data-level="0.68"><span class="dblabel">공기량</span><span class="dbtrack"><i class="dbfill" style="width:68%"></i></span><span class="dbunit mono">dB</span><span class="dbmeta mono"><b class="dbnum">68</b> dB</span></div><div class="dbrow" data-base="77" data-amp="6" data-level="0.77"><span class="dblabel">성량</span><span class="dbtrack"><i class="dbfill" style="width:77%"></i></span><span class="dbunit mono">dB</span><span class="dbmeta mono"><b class="dbnum">77</b> dB</span></div></div>
+        </div>
+        <div class="icard-body">
+          <div class="icard-meta mono"><span class="idx">02</span><span class="tag">AIR · VOLUME</span></div>
+          <p class="pt-kicker">공기량 · 성량</p>
+          <h3>수치로 확인하는 피드백</h3>
+          <p>입에서 나오는 공기량과 성량(<span class="nb">dB·데시벨</span>)까지 체크하며, 무엇이 어떻게 달라졌는지 <b>구체적 수치로 피드백</b>합니다.</p>
+        </div>
       </article>
-      <article class="point">
-        <span class="pno">03</span>
-        <p class="pt-kicker">지도 방식</p>
-        <h3>직접 시범으로 보여 주는 수업</h3>
-        <p>말로만 지시하지 않고 상황에 맞춰 <b>직접 시범을 보여 주고 함께 맞춰 가며</b>, 같은 자리에서 소리가 나는 원리를 확인합니다.</p>
+      <article class="point icard">
+        <div class="well"><div class="wavepair" aria-hidden="true"><div class="wvrow"><span class="wvname">시범</span><svg viewBox="0 0 200 32" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow wf200"><path d="M0.0,16.0 L0.8,15.3 L1.7,14.5 L2.5,13.8 L3.3,13.1 L4.2,12.4 L5.0,11.7 L5.8,11.0 L6.7,10.4 L7.5,9.8 L8.3,9.3 L9.2,8.8 L10.0,8.3 L10.8,7.9 L11.7,7.5 L12.5,7.2 L13.3,7.0 L14.2,6.8 L15.0,6.6 L15.8,6.5 L16.7,6.5 L17.5,6.5 L18.3,6.6 L19.2,6.8 L20.0,7.0 L20.8,7.2 L21.7,7.5 L22.5,7.9 L23.3,8.3 L24.2,8.8 L25.0,9.3 L25.8,9.8 L26.7,10.4 L27.5,11.0 L28.3,11.7 L29.2,12.4 L30.0,13.1 L30.8,13.8 L31.7,14.5 L32.5,15.3 L33.3,16.0 L34.2,16.7 L35.0,17.5 L35.8,18.2 L36.7,18.9 L37.5,19.6 L38.3,20.3 L39.2,21.0 L40.0,21.6 L40.8,22.2 L41.7,22.7 L42.5,23.2 L43.3,23.7 L44.2,24.1 L45.0,24.5 L45.8,24.8 L46.7,25.0 L47.5,25.2 L48.3,25.4 L49.2,25.5 L50.0,25.5 L50.8,25.5 L51.7,25.4 L52.5,25.2 L53.3,25.0 L54.2,24.8 L55.0,24.5 L55.8,24.1 L56.7,23.7 L57.5,23.2 L58.3,22.7 L59.2,22.2 L60.0,21.6 L60.8,21.0 L61.7,20.3 L62.5,19.6 L63.3,18.9 L64.2,18.2 L65.0,17.5 L65.8,16.7 L66.7,16.0 L67.5,15.3 L68.3,14.5 L69.2,13.8 L70.0,13.1 L70.8,12.4 L71.7,11.7 L72.5,11.0 L73.3,10.4 L74.2,9.8 L75.0,9.3 L75.8,8.8 L76.7,8.3 L77.5,7.9 L78.3,7.5 L79.2,7.2 L80.0,7.0 L80.8,6.8 L81.7,6.6 L82.5,6.5 L83.3,6.5 L84.2,6.5 L85.0,6.6 L85.8,6.8 L86.7,7.0 L87.5,7.2 L88.3,7.5 L89.2,7.9 L90.0,8.3 L90.8,8.8 L91.7,9.3 L92.5,9.8 L93.3,10.4 L94.2,11.0 L95.0,11.7 L95.8,12.4 L96.7,13.1 L97.5,13.8 L98.3,14.5 L99.2,15.3 L100.0,16.0 L100.8,16.7 L101.7,17.5 L102.5,18.2 L103.3,18.9 L104.2,19.6 L105.0,20.3 L105.8,21.0 L106.7,21.6 L107.5,22.2 L108.3,22.7 L109.2,23.2 L110.0,23.7 L110.8,24.1 L111.7,24.5 L112.5,24.8 L113.3,25.0 L114.2,25.2 L115.0,25.4 L115.8,25.5 L116.7,25.5 L117.5,25.5 L118.3,25.4 L119.2,25.2 L120.0,25.0 L120.8,24.8 L121.7,24.5 L122.5,24.1 L123.3,23.7 L124.2,23.2 L125.0,22.7 L125.8,22.2 L126.7,21.6 L127.5,21.0 L128.3,20.3 L129.2,19.6 L130.0,18.9 L130.8,18.2 L131.7,17.5 L132.5,16.7 L133.3,16.0 L134.2,15.3 L135.0,14.5 L135.8,13.8 L136.7,13.1 L137.5,12.4 L138.3,11.7 L139.2,11.0 L140.0,10.4 L140.8,9.8 L141.7,9.3 L142.5,8.8 L143.3,8.3 L144.2,7.9 L145.0,7.5 L145.8,7.2 L146.7,7.0 L147.5,6.8 L148.3,6.6 L149.2,6.5 L150.0,6.5 L150.8,6.5 L151.7,6.6 L152.5,6.8 L153.3,7.0 L154.2,7.2 L155.0,7.5 L155.8,7.9 L156.7,8.3 L157.5,8.8 L158.3,9.3 L159.2,9.8 L160.0,10.4 L160.8,11.0 L161.7,11.7 L162.5,12.4 L163.3,13.1 L164.2,13.8 L165.0,14.5 L165.8,15.3 L166.7,16.0 L167.5,16.7 L168.3,17.5 L169.2,18.2 L170.0,18.9 L170.8,19.6 L171.7,20.3 L172.5,21.0 L173.3,21.6 L174.2,22.2 L175.0,22.7 L175.8,23.2 L176.7,23.7 L177.5,24.1 L178.3,24.5 L179.2,24.8 L180.0,25.0 L180.8,25.2 L181.7,25.4 L182.5,25.5 L183.3,25.5 L184.2,25.5 L185.0,25.4 L185.8,25.2 L186.7,25.0 L187.5,24.8 L188.3,24.5 L189.2,24.1 L190.0,23.7 L190.8,23.2 L191.7,22.7 L192.5,22.2 L193.3,21.6 L194.2,21.0 L195.0,20.3 L195.8,19.6 L196.7,18.9 L197.5,18.2 L198.3,17.5 L199.2,16.7 L200.0,16.0 L200.8,15.3 L201.7,14.5 L202.5,13.8 L203.3,13.1 L204.2,12.4 L205.0,11.7 L205.8,11.0 L206.7,10.4 L207.5,9.8 L208.3,9.3 L209.2,8.8 L210.0,8.3 L210.8,7.9 L211.7,7.5 L212.5,7.2 L213.3,7.0 L214.2,6.8 L215.0,6.6 L215.8,6.5 L216.7,6.5 L217.5,6.5 L218.3,6.6 L219.2,6.8 L220.0,7.0 L220.8,7.2 L221.7,7.5 L222.5,7.9 L223.3,8.3 L224.2,8.8 L225.0,9.3 L225.8,9.8 L226.7,10.4 L227.5,11.0 L228.3,11.7 L229.2,12.4 L230.0,13.1 L230.8,13.8 L231.7,14.5 L232.5,15.3 L233.3,16.0 L234.2,16.7 L235.0,17.5 L235.8,18.2 L236.7,18.9 L237.5,19.6 L238.3,20.3 L239.2,21.0 L240.0,21.6 L240.8,22.2 L241.7,22.7 L242.5,23.2 L243.3,23.7 L244.2,24.1 L245.0,24.5 L245.8,24.8 L246.7,25.0 L247.5,25.2 L248.3,25.4 L249.2,25.5 L250.0,25.5 L250.8,25.5 L251.7,25.4 L252.5,25.2 L253.3,25.0 L254.2,24.8 L255.0,24.5 L255.8,24.1 L256.7,23.7 L257.5,23.2 L258.3,22.7 L259.2,22.2 L260.0,21.6 L260.8,21.0 L261.7,20.3 L262.5,19.6 L263.3,18.9 L264.2,18.2 L265.0,17.5 L265.8,16.7 L266.7,16.0 L267.5,15.3 L268.3,14.5 L269.2,13.8 L270.0,13.1 L270.8,12.4 L271.7,11.7 L272.5,11.0 L273.3,10.4 L274.2,9.8 L275.0,9.3 L275.8,8.8 L276.7,8.3 L277.5,7.9 L278.3,7.5 L279.2,7.2 L280.0,7.0 L280.8,6.8 L281.7,6.6 L282.5,6.5 L283.3,6.5 L284.2,6.5 L285.0,6.6 L285.8,6.8 L286.7,7.0 L287.5,7.2 L288.3,7.5 L289.2,7.9 L290.0,8.3 L290.8,8.8 L291.7,9.3 L292.5,9.8 L293.3,10.4 L294.2,11.0 L295.0,11.7 L295.8,12.4 L296.7,13.1 L297.5,13.8 L298.3,14.5 L299.2,15.3 L300.0,16.0 L300.8,16.7 L301.7,17.5 L302.5,18.2 L303.3,18.9 L304.2,19.6 L305.0,20.3 L305.8,21.0 L306.7,21.6 L307.5,22.2 L308.3,22.7 L309.2,23.2 L310.0,23.7 L310.8,24.1 L311.7,24.5 L312.5,24.8 L313.3,25.0 L314.2,25.2 L315.0,25.4 L315.8,25.5 L316.7,25.5 L317.5,25.5 L318.3,25.4 L319.2,25.2 L320.0,25.0 L320.8,24.8 L321.7,24.5 L322.5,24.1 L323.3,23.7 L324.2,23.2 L325.0,22.7 L325.8,22.2 L326.7,21.6 L327.5,21.0 L328.3,20.3 L329.2,19.6 L330.0,18.9 L330.8,18.2 L331.7,17.5 L332.5,16.7 L333.3,16.0 L334.2,15.3 L335.0,14.5 L335.8,13.8 L336.7,13.1 L337.5,12.4 L338.3,11.7 L339.2,11.0 L340.0,10.4 L340.8,9.8 L341.7,9.3 L342.5,8.8 L343.3,8.3 L344.2,7.9 L345.0,7.5 L345.8,7.2 L346.7,7.0 L347.5,6.8 L348.3,6.6 L349.2,6.5 L350.0,6.5 L350.8,6.5 L351.7,6.6 L352.5,6.8 L353.3,7.0 L354.2,7.2 L355.0,7.5 L355.8,7.9 L356.7,8.3 L357.5,8.8 L358.3,9.3 L359.2,9.8 L360.0,10.4 L360.8,11.0 L361.7,11.7 L362.5,12.4 L363.3,13.1 L364.2,13.8 L365.0,14.5 L365.8,15.3 L366.7,16.0 L367.5,16.7 L368.3,17.5 L369.2,18.2 L370.0,18.9 L370.8,19.6 L371.7,20.3 L372.5,21.0 L373.3,21.6 L374.2,22.2 L375.0,22.7 L375.8,23.2 L376.7,23.7 L377.5,24.1 L378.3,24.5 L379.2,24.8 L380.0,25.0 L380.8,25.2 L381.7,25.4 L382.5,25.5 L383.3,25.5 L384.2,25.5 L385.0,25.4 L385.8,25.2 L386.7,25.0 L387.5,24.8 L388.3,24.5 L389.2,24.1 L390.0,23.7 L390.8,23.2 L391.7,22.7 L392.5,22.2 L393.3,21.6 L394.2,21.0 L395.0,20.3 L395.8,19.6 L396.7,18.9 L397.5,18.2 L398.3,17.5 L399.2,16.7 L400.0,16.0" fill="none" stroke="var(--inst-ink)" stroke-width="8" stroke-linecap="round" opacity="0.08"/><path d="M0.0,16.0 L0.8,15.3 L1.7,14.5 L2.5,13.8 L3.3,13.1 L4.2,12.4 L5.0,11.7 L5.8,11.0 L6.7,10.4 L7.5,9.8 L8.3,9.3 L9.2,8.8 L10.0,8.3 L10.8,7.9 L11.7,7.5 L12.5,7.2 L13.3,7.0 L14.2,6.8 L15.0,6.6 L15.8,6.5 L16.7,6.5 L17.5,6.5 L18.3,6.6 L19.2,6.8 L20.0,7.0 L20.8,7.2 L21.7,7.5 L22.5,7.9 L23.3,8.3 L24.2,8.8 L25.0,9.3 L25.8,9.8 L26.7,10.4 L27.5,11.0 L28.3,11.7 L29.2,12.4 L30.0,13.1 L30.8,13.8 L31.7,14.5 L32.5,15.3 L33.3,16.0 L34.2,16.7 L35.0,17.5 L35.8,18.2 L36.7,18.9 L37.5,19.6 L38.3,20.3 L39.2,21.0 L40.0,21.6 L40.8,22.2 L41.7,22.7 L42.5,23.2 L43.3,23.7 L44.2,24.1 L45.0,24.5 L45.8,24.8 L46.7,25.0 L47.5,25.2 L48.3,25.4 L49.2,25.5 L50.0,25.5 L50.8,25.5 L51.7,25.4 L52.5,25.2 L53.3,25.0 L54.2,24.8 L55.0,24.5 L55.8,24.1 L56.7,23.7 L57.5,23.2 L58.3,22.7 L59.2,22.2 L60.0,21.6 L60.8,21.0 L61.7,20.3 L62.5,19.6 L63.3,18.9 L64.2,18.2 L65.0,17.5 L65.8,16.7 L66.7,16.0 L67.5,15.3 L68.3,14.5 L69.2,13.8 L70.0,13.1 L70.8,12.4 L71.7,11.7 L72.5,11.0 L73.3,10.4 L74.2,9.8 L75.0,9.3 L75.8,8.8 L76.7,8.3 L77.5,7.9 L78.3,7.5 L79.2,7.2 L80.0,7.0 L80.8,6.8 L81.7,6.6 L82.5,6.5 L83.3,6.5 L84.2,6.5 L85.0,6.6 L85.8,6.8 L86.7,7.0 L87.5,7.2 L88.3,7.5 L89.2,7.9 L90.0,8.3 L90.8,8.8 L91.7,9.3 L92.5,9.8 L93.3,10.4 L94.2,11.0 L95.0,11.7 L95.8,12.4 L96.7,13.1 L97.5,13.8 L98.3,14.5 L99.2,15.3 L100.0,16.0 L100.8,16.7 L101.7,17.5 L102.5,18.2 L103.3,18.9 L104.2,19.6 L105.0,20.3 L105.8,21.0 L106.7,21.6 L107.5,22.2 L108.3,22.7 L109.2,23.2 L110.0,23.7 L110.8,24.1 L111.7,24.5 L112.5,24.8 L113.3,25.0 L114.2,25.2 L115.0,25.4 L115.8,25.5 L116.7,25.5 L117.5,25.5 L118.3,25.4 L119.2,25.2 L120.0,25.0 L120.8,24.8 L121.7,24.5 L122.5,24.1 L123.3,23.7 L124.2,23.2 L125.0,22.7 L125.8,22.2 L126.7,21.6 L127.5,21.0 L128.3,20.3 L129.2,19.6 L130.0,18.9 L130.8,18.2 L131.7,17.5 L132.5,16.7 L133.3,16.0 L134.2,15.3 L135.0,14.5 L135.8,13.8 L136.7,13.1 L137.5,12.4 L138.3,11.7 L139.2,11.0 L140.0,10.4 L140.8,9.8 L141.7,9.3 L142.5,8.8 L143.3,8.3 L144.2,7.9 L145.0,7.5 L145.8,7.2 L146.7,7.0 L147.5,6.8 L148.3,6.6 L149.2,6.5 L150.0,6.5 L150.8,6.5 L151.7,6.6 L152.5,6.8 L153.3,7.0 L154.2,7.2 L155.0,7.5 L155.8,7.9 L156.7,8.3 L157.5,8.8 L158.3,9.3 L159.2,9.8 L160.0,10.4 L160.8,11.0 L161.7,11.7 L162.5,12.4 L163.3,13.1 L164.2,13.8 L165.0,14.5 L165.8,15.3 L166.7,16.0 L167.5,16.7 L168.3,17.5 L169.2,18.2 L170.0,18.9 L170.8,19.6 L171.7,20.3 L172.5,21.0 L173.3,21.6 L174.2,22.2 L175.0,22.7 L175.8,23.2 L176.7,23.7 L177.5,24.1 L178.3,24.5 L179.2,24.8 L180.0,25.0 L180.8,25.2 L181.7,25.4 L182.5,25.5 L183.3,25.5 L184.2,25.5 L185.0,25.4 L185.8,25.2 L186.7,25.0 L187.5,24.8 L188.3,24.5 L189.2,24.1 L190.0,23.7 L190.8,23.2 L191.7,22.7 L192.5,22.2 L193.3,21.6 L194.2,21.0 L195.0,20.3 L195.8,19.6 L196.7,18.9 L197.5,18.2 L198.3,17.5 L199.2,16.7 L200.0,16.0 L200.8,15.3 L201.7,14.5 L202.5,13.8 L203.3,13.1 L204.2,12.4 L205.0,11.7 L205.8,11.0 L206.7,10.4 L207.5,9.8 L208.3,9.3 L209.2,8.8 L210.0,8.3 L210.8,7.9 L211.7,7.5 L212.5,7.2 L213.3,7.0 L214.2,6.8 L215.0,6.6 L215.8,6.5 L216.7,6.5 L217.5,6.5 L218.3,6.6 L219.2,6.8 L220.0,7.0 L220.8,7.2 L221.7,7.5 L222.5,7.9 L223.3,8.3 L224.2,8.8 L225.0,9.3 L225.8,9.8 L226.7,10.4 L227.5,11.0 L228.3,11.7 L229.2,12.4 L230.0,13.1 L230.8,13.8 L231.7,14.5 L232.5,15.3 L233.3,16.0 L234.2,16.7 L235.0,17.5 L235.8,18.2 L236.7,18.9 L237.5,19.6 L238.3,20.3 L239.2,21.0 L240.0,21.6 L240.8,22.2 L241.7,22.7 L242.5,23.2 L243.3,23.7 L244.2,24.1 L245.0,24.5 L245.8,24.8 L246.7,25.0 L247.5,25.2 L248.3,25.4 L249.2,25.5 L250.0,25.5 L250.8,25.5 L251.7,25.4 L252.5,25.2 L253.3,25.0 L254.2,24.8 L255.0,24.5 L255.8,24.1 L256.7,23.7 L257.5,23.2 L258.3,22.7 L259.2,22.2 L260.0,21.6 L260.8,21.0 L261.7,20.3 L262.5,19.6 L263.3,18.9 L264.2,18.2 L265.0,17.5 L265.8,16.7 L266.7,16.0 L267.5,15.3 L268.3,14.5 L269.2,13.8 L270.0,13.1 L270.8,12.4 L271.7,11.7 L272.5,11.0 L273.3,10.4 L274.2,9.8 L275.0,9.3 L275.8,8.8 L276.7,8.3 L277.5,7.9 L278.3,7.5 L279.2,7.2 L280.0,7.0 L280.8,6.8 L281.7,6.6 L282.5,6.5 L283.3,6.5 L284.2,6.5 L285.0,6.6 L285.8,6.8 L286.7,7.0 L287.5,7.2 L288.3,7.5 L289.2,7.9 L290.0,8.3 L290.8,8.8 L291.7,9.3 L292.5,9.8 L293.3,10.4 L294.2,11.0 L295.0,11.7 L295.8,12.4 L296.7,13.1 L297.5,13.8 L298.3,14.5 L299.2,15.3 L300.0,16.0 L300.8,16.7 L301.7,17.5 L302.5,18.2 L303.3,18.9 L304.2,19.6 L305.0,20.3 L305.8,21.0 L306.7,21.6 L307.5,22.2 L308.3,22.7 L309.2,23.2 L310.0,23.7 L310.8,24.1 L311.7,24.5 L312.5,24.8 L313.3,25.0 L314.2,25.2 L315.0,25.4 L315.8,25.5 L316.7,25.5 L317.5,25.5 L318.3,25.4 L319.2,25.2 L320.0,25.0 L320.8,24.8 L321.7,24.5 L322.5,24.1 L323.3,23.7 L324.2,23.2 L325.0,22.7 L325.8,22.2 L326.7,21.6 L327.5,21.0 L328.3,20.3 L329.2,19.6 L330.0,18.9 L330.8,18.2 L331.7,17.5 L332.5,16.7 L333.3,16.0 L334.2,15.3 L335.0,14.5 L335.8,13.8 L336.7,13.1 L337.5,12.4 L338.3,11.7 L339.2,11.0 L340.0,10.4 L340.8,9.8 L341.7,9.3 L342.5,8.8 L343.3,8.3 L344.2,7.9 L345.0,7.5 L345.8,7.2 L346.7,7.0 L347.5,6.8 L348.3,6.6 L349.2,6.5 L350.0,6.5 L350.8,6.5 L351.7,6.6 L352.5,6.8 L353.3,7.0 L354.2,7.2 L355.0,7.5 L355.8,7.9 L356.7,8.3 L357.5,8.8 L358.3,9.3 L359.2,9.8 L360.0,10.4 L360.8,11.0 L361.7,11.7 L362.5,12.4 L363.3,13.1 L364.2,13.8 L365.0,14.5 L365.8,15.3 L366.7,16.0 L367.5,16.7 L368.3,17.5 L369.2,18.2 L370.0,18.9 L370.8,19.6 L371.7,20.3 L372.5,21.0 L373.3,21.6 L374.2,22.2 L375.0,22.7 L375.8,23.2 L376.7,23.7 L377.5,24.1 L378.3,24.5 L379.2,24.8 L380.0,25.0 L380.8,25.2 L381.7,25.4 L382.5,25.5 L383.3,25.5 L384.2,25.5 L385.0,25.4 L385.8,25.2 L386.7,25.0 L387.5,24.8 L388.3,24.5 L389.2,24.1 L390.0,23.7 L390.8,23.2 L391.7,22.7 L392.5,22.2 L393.3,21.6 L394.2,21.0 L395.0,20.3 L395.8,19.6 L396.7,18.9 L397.5,18.2 L398.3,17.5 L399.2,16.7 L400.0,16.0" fill="none" stroke="var(--inst-ink)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></g></svg></div><div class="wvrow acc"><span class="wvname">따라 하기</span><svg viewBox="0 0 200 32" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow wf200 slow rev"><path d="M0.0,12.1 L0.8,11.8 L1.7,11.5 L2.5,11.2 L3.3,10.9 L4.2,10.7 L5.0,10.5 L5.8,10.3 L6.7,10.2 L7.5,10.1 L8.3,10.0 L9.2,10.0 L10.0,10.0 L10.8,10.1 L11.7,10.2 L12.5,10.3 L13.3,10.4 L14.2,10.6 L15.0,10.9 L15.8,11.1 L16.7,11.4 L17.5,11.7 L18.3,12.1 L19.2,12.4 L20.0,12.8 L20.8,13.2 L21.7,13.7 L22.5,14.1 L23.3,14.6 L24.2,15.0 L25.0,15.5 L25.8,16.0 L26.7,16.4 L27.5,16.9 L28.3,17.4 L29.2,17.8 L30.0,18.3 L30.8,18.7 L31.7,19.1 L32.5,19.5 L33.3,19.9 L34.2,20.2 L35.0,20.5 L35.8,20.8 L36.7,21.1 L37.5,21.3 L38.3,21.5 L39.2,21.7 L40.0,21.8 L40.8,21.9 L41.7,22.0 L42.5,22.0 L43.3,22.0 L44.2,21.9 L45.0,21.8 L45.8,21.7 L46.7,21.6 L47.5,21.4 L48.3,21.1 L49.2,20.9 L50.0,20.6 L50.8,20.3 L51.7,19.9 L52.5,19.6 L53.3,19.2 L54.2,18.8 L55.0,18.3 L55.8,17.9 L56.7,17.4 L57.5,17.0 L58.3,16.5 L59.2,16.0 L60.0,15.6 L60.8,15.1 L61.7,14.6 L62.5,14.2 L63.3,13.7 L64.2,13.3 L65.0,12.9 L65.8,12.5 L66.7,12.1 L67.5,11.8 L68.3,11.5 L69.2,11.2 L70.0,10.9 L70.8,10.7 L71.7,10.5 L72.5,10.3 L73.3,10.2 L74.2,10.1 L75.0,10.0 L75.8,10.0 L76.7,10.0 L77.5,10.1 L78.3,10.2 L79.2,10.3 L80.0,10.4 L80.8,10.6 L81.7,10.9 L82.5,11.1 L83.3,11.4 L84.2,11.7 L85.0,12.1 L85.8,12.4 L86.7,12.8 L87.5,13.2 L88.3,13.7 L89.2,14.1 L90.0,14.6 L90.8,15.0 L91.7,15.5 L92.5,16.0 L93.3,16.4 L94.2,16.9 L95.0,17.4 L95.8,17.8 L96.7,18.3 L97.5,18.7 L98.3,19.1 L99.2,19.5 L100.0,19.9 L100.8,20.2 L101.7,20.5 L102.5,20.8 L103.3,21.1 L104.2,21.3 L105.0,21.5 L105.8,21.7 L106.7,21.8 L107.5,21.9 L108.3,22.0 L109.2,22.0 L110.0,22.0 L110.8,21.9 L111.7,21.8 L112.5,21.7 L113.3,21.6 L114.2,21.4 L115.0,21.1 L115.8,20.9 L116.7,20.6 L117.5,20.3 L118.3,19.9 L119.2,19.6 L120.0,19.2 L120.8,18.8 L121.7,18.3 L122.5,17.9 L123.3,17.4 L124.2,17.0 L125.0,16.5 L125.8,16.0 L126.7,15.6 L127.5,15.1 L128.3,14.6 L129.2,14.2 L130.0,13.7 L130.8,13.3 L131.7,12.9 L132.5,12.5 L133.3,12.1 L134.2,11.8 L135.0,11.5 L135.8,11.2 L136.7,10.9 L137.5,10.7 L138.3,10.5 L139.2,10.3 L140.0,10.2 L140.8,10.1 L141.7,10.0 L142.5,10.0 L143.3,10.0 L144.2,10.1 L145.0,10.2 L145.8,10.3 L146.7,10.4 L147.5,10.6 L148.3,10.9 L149.2,11.1 L150.0,11.4 L150.8,11.7 L151.7,12.1 L152.5,12.4 L153.3,12.8 L154.2,13.2 L155.0,13.7 L155.8,14.1 L156.7,14.6 L157.5,15.0 L158.3,15.5 L159.2,16.0 L160.0,16.4 L160.8,16.9 L161.7,17.4 L162.5,17.8 L163.3,18.3 L164.2,18.7 L165.0,19.1 L165.8,19.5 L166.7,19.9 L167.5,20.2 L168.3,20.5 L169.2,20.8 L170.0,21.1 L170.8,21.3 L171.7,21.5 L172.5,21.7 L173.3,21.8 L174.2,21.9 L175.0,22.0 L175.8,22.0 L176.7,22.0 L177.5,21.9 L178.3,21.8 L179.2,21.7 L180.0,21.6 L180.8,21.4 L181.7,21.1 L182.5,20.9 L183.3,20.6 L184.2,20.3 L185.0,19.9 L185.8,19.6 L186.7,19.2 L187.5,18.8 L188.3,18.3 L189.2,17.9 L190.0,17.4 L190.8,17.0 L191.7,16.5 L192.5,16.0 L193.3,15.6 L194.2,15.1 L195.0,14.6 L195.8,14.2 L196.7,13.7 L197.5,13.3 L198.3,12.9 L199.2,12.5 L200.0,12.1 L200.8,11.8 L201.7,11.5 L202.5,11.2 L203.3,10.9 L204.2,10.7 L205.0,10.5 L205.8,10.3 L206.7,10.2 L207.5,10.1 L208.3,10.0 L209.2,10.0 L210.0,10.0 L210.8,10.1 L211.7,10.2 L212.5,10.3 L213.3,10.4 L214.2,10.6 L215.0,10.9 L215.8,11.1 L216.7,11.4 L217.5,11.7 L218.3,12.1 L219.2,12.4 L220.0,12.8 L220.8,13.2 L221.7,13.7 L222.5,14.1 L223.3,14.6 L224.2,15.0 L225.0,15.5 L225.8,16.0 L226.7,16.4 L227.5,16.9 L228.3,17.4 L229.2,17.8 L230.0,18.3 L230.8,18.7 L231.7,19.1 L232.5,19.5 L233.3,19.9 L234.2,20.2 L235.0,20.5 L235.8,20.8 L236.7,21.1 L237.5,21.3 L238.3,21.5 L239.2,21.7 L240.0,21.8 L240.8,21.9 L241.7,22.0 L242.5,22.0 L243.3,22.0 L244.2,21.9 L245.0,21.8 L245.8,21.7 L246.7,21.6 L247.5,21.4 L248.3,21.1 L249.2,20.9 L250.0,20.6 L250.8,20.3 L251.7,19.9 L252.5,19.6 L253.3,19.2 L254.2,18.8 L255.0,18.3 L255.8,17.9 L256.7,17.4 L257.5,17.0 L258.3,16.5 L259.2,16.0 L260.0,15.6 L260.8,15.1 L261.7,14.6 L262.5,14.2 L263.3,13.7 L264.2,13.3 L265.0,12.9 L265.8,12.5 L266.7,12.1 L267.5,11.8 L268.3,11.5 L269.2,11.2 L270.0,10.9 L270.8,10.7 L271.7,10.5 L272.5,10.3 L273.3,10.2 L274.2,10.1 L275.0,10.0 L275.8,10.0 L276.7,10.0 L277.5,10.1 L278.3,10.2 L279.2,10.3 L280.0,10.4 L280.8,10.6 L281.7,10.9 L282.5,11.1 L283.3,11.4 L284.2,11.7 L285.0,12.1 L285.8,12.4 L286.7,12.8 L287.5,13.2 L288.3,13.7 L289.2,14.1 L290.0,14.6 L290.8,15.0 L291.7,15.5 L292.5,16.0 L293.3,16.4 L294.2,16.9 L295.0,17.4 L295.8,17.8 L296.7,18.3 L297.5,18.7 L298.3,19.1 L299.2,19.5 L300.0,19.9 L300.8,20.2 L301.7,20.5 L302.5,20.8 L303.3,21.1 L304.2,21.3 L305.0,21.5 L305.8,21.7 L306.7,21.8 L307.5,21.9 L308.3,22.0 L309.2,22.0 L310.0,22.0 L310.8,21.9 L311.7,21.8 L312.5,21.7 L313.3,21.6 L314.2,21.4 L315.0,21.1 L315.8,20.9 L316.7,20.6 L317.5,20.3 L318.3,19.9 L319.2,19.6 L320.0,19.2 L320.8,18.8 L321.7,18.3 L322.5,17.9 L323.3,17.4 L324.2,17.0 L325.0,16.5 L325.8,16.0 L326.7,15.6 L327.5,15.1 L328.3,14.6 L329.2,14.2 L330.0,13.7 L330.8,13.3 L331.7,12.9 L332.5,12.5 L333.3,12.1 L334.2,11.8 L335.0,11.5 L335.8,11.2 L336.7,10.9 L337.5,10.7 L338.3,10.5 L339.2,10.3 L340.0,10.2 L340.8,10.1 L341.7,10.0 L342.5,10.0 L343.3,10.0 L344.2,10.1 L345.0,10.2 L345.8,10.3 L346.7,10.4 L347.5,10.6 L348.3,10.9 L349.2,11.1 L350.0,11.4 L350.8,11.7 L351.7,12.1 L352.5,12.4 L353.3,12.8 L354.2,13.2 L355.0,13.7 L355.8,14.1 L356.7,14.6 L357.5,15.0 L358.3,15.5 L359.2,16.0 L360.0,16.4 L360.8,16.9 L361.7,17.4 L362.5,17.8 L363.3,18.3 L364.2,18.7 L365.0,19.1 L365.8,19.5 L366.7,19.9 L367.5,20.2 L368.3,20.5 L369.2,20.8 L370.0,21.1 L370.8,21.3 L371.7,21.5 L372.5,21.7 L373.3,21.8 L374.2,21.9 L375.0,22.0 L375.8,22.0 L376.7,22.0 L377.5,21.9 L378.3,21.8 L379.2,21.7 L380.0,21.6 L380.8,21.4 L381.7,21.1 L382.5,20.9 L383.3,20.6 L384.2,20.3 L385.0,19.9 L385.8,19.6 L386.7,19.2 L387.5,18.8 L388.3,18.3 L389.2,17.9 L390.0,17.4 L390.8,17.0 L391.7,16.5 L392.5,16.0 L393.3,15.6 L394.2,15.1 L395.0,14.6 L395.8,14.2 L396.7,13.7 L397.5,13.3 L398.3,12.9 L399.2,12.5 L400.0,12.1" fill="none" stroke="var(--inst-accent)" stroke-width="8" stroke-linecap="round" opacity="0.12"/><path d="M0.0,12.1 L0.8,11.8 L1.7,11.5 L2.5,11.2 L3.3,10.9 L4.2,10.7 L5.0,10.5 L5.8,10.3 L6.7,10.2 L7.5,10.1 L8.3,10.0 L9.2,10.0 L10.0,10.0 L10.8,10.1 L11.7,10.2 L12.5,10.3 L13.3,10.4 L14.2,10.6 L15.0,10.9 L15.8,11.1 L16.7,11.4 L17.5,11.7 L18.3,12.1 L19.2,12.4 L20.0,12.8 L20.8,13.2 L21.7,13.7 L22.5,14.1 L23.3,14.6 L24.2,15.0 L25.0,15.5 L25.8,16.0 L26.7,16.4 L27.5,16.9 L28.3,17.4 L29.2,17.8 L30.0,18.3 L30.8,18.7 L31.7,19.1 L32.5,19.5 L33.3,19.9 L34.2,20.2 L35.0,20.5 L35.8,20.8 L36.7,21.1 L37.5,21.3 L38.3,21.5 L39.2,21.7 L40.0,21.8 L40.8,21.9 L41.7,22.0 L42.5,22.0 L43.3,22.0 L44.2,21.9 L45.0,21.8 L45.8,21.7 L46.7,21.6 L47.5,21.4 L48.3,21.1 L49.2,20.9 L50.0,20.6 L50.8,20.3 L51.7,19.9 L52.5,19.6 L53.3,19.2 L54.2,18.8 L55.0,18.3 L55.8,17.9 L56.7,17.4 L57.5,17.0 L58.3,16.5 L59.2,16.0 L60.0,15.6 L60.8,15.1 L61.7,14.6 L62.5,14.2 L63.3,13.7 L64.2,13.3 L65.0,12.9 L65.8,12.5 L66.7,12.1 L67.5,11.8 L68.3,11.5 L69.2,11.2 L70.0,10.9 L70.8,10.7 L71.7,10.5 L72.5,10.3 L73.3,10.2 L74.2,10.1 L75.0,10.0 L75.8,10.0 L76.7,10.0 L77.5,10.1 L78.3,10.2 L79.2,10.3 L80.0,10.4 L80.8,10.6 L81.7,10.9 L82.5,11.1 L83.3,11.4 L84.2,11.7 L85.0,12.1 L85.8,12.4 L86.7,12.8 L87.5,13.2 L88.3,13.7 L89.2,14.1 L90.0,14.6 L90.8,15.0 L91.7,15.5 L92.5,16.0 L93.3,16.4 L94.2,16.9 L95.0,17.4 L95.8,17.8 L96.7,18.3 L97.5,18.7 L98.3,19.1 L99.2,19.5 L100.0,19.9 L100.8,20.2 L101.7,20.5 L102.5,20.8 L103.3,21.1 L104.2,21.3 L105.0,21.5 L105.8,21.7 L106.7,21.8 L107.5,21.9 L108.3,22.0 L109.2,22.0 L110.0,22.0 L110.8,21.9 L111.7,21.8 L112.5,21.7 L113.3,21.6 L114.2,21.4 L115.0,21.1 L115.8,20.9 L116.7,20.6 L117.5,20.3 L118.3,19.9 L119.2,19.6 L120.0,19.2 L120.8,18.8 L121.7,18.3 L122.5,17.9 L123.3,17.4 L124.2,17.0 L125.0,16.5 L125.8,16.0 L126.7,15.6 L127.5,15.1 L128.3,14.6 L129.2,14.2 L130.0,13.7 L130.8,13.3 L131.7,12.9 L132.5,12.5 L133.3,12.1 L134.2,11.8 L135.0,11.5 L135.8,11.2 L136.7,10.9 L137.5,10.7 L138.3,10.5 L139.2,10.3 L140.0,10.2 L140.8,10.1 L141.7,10.0 L142.5,10.0 L143.3,10.0 L144.2,10.1 L145.0,10.2 L145.8,10.3 L146.7,10.4 L147.5,10.6 L148.3,10.9 L149.2,11.1 L150.0,11.4 L150.8,11.7 L151.7,12.1 L152.5,12.4 L153.3,12.8 L154.2,13.2 L155.0,13.7 L155.8,14.1 L156.7,14.6 L157.5,15.0 L158.3,15.5 L159.2,16.0 L160.0,16.4 L160.8,16.9 L161.7,17.4 L162.5,17.8 L163.3,18.3 L164.2,18.7 L165.0,19.1 L165.8,19.5 L166.7,19.9 L167.5,20.2 L168.3,20.5 L169.2,20.8 L170.0,21.1 L170.8,21.3 L171.7,21.5 L172.5,21.7 L173.3,21.8 L174.2,21.9 L175.0,22.0 L175.8,22.0 L176.7,22.0 L177.5,21.9 L178.3,21.8 L179.2,21.7 L180.0,21.6 L180.8,21.4 L181.7,21.1 L182.5,20.9 L183.3,20.6 L184.2,20.3 L185.0,19.9 L185.8,19.6 L186.7,19.2 L187.5,18.8 L188.3,18.3 L189.2,17.9 L190.0,17.4 L190.8,17.0 L191.7,16.5 L192.5,16.0 L193.3,15.6 L194.2,15.1 L195.0,14.6 L195.8,14.2 L196.7,13.7 L197.5,13.3 L198.3,12.9 L199.2,12.5 L200.0,12.1 L200.8,11.8 L201.7,11.5 L202.5,11.2 L203.3,10.9 L204.2,10.7 L205.0,10.5 L205.8,10.3 L206.7,10.2 L207.5,10.1 L208.3,10.0 L209.2,10.0 L210.0,10.0 L210.8,10.1 L211.7,10.2 L212.5,10.3 L213.3,10.4 L214.2,10.6 L215.0,10.9 L215.8,11.1 L216.7,11.4 L217.5,11.7 L218.3,12.1 L219.2,12.4 L220.0,12.8 L220.8,13.2 L221.7,13.7 L222.5,14.1 L223.3,14.6 L224.2,15.0 L225.0,15.5 L225.8,16.0 L226.7,16.4 L227.5,16.9 L228.3,17.4 L229.2,17.8 L230.0,18.3 L230.8,18.7 L231.7,19.1 L232.5,19.5 L233.3,19.9 L234.2,20.2 L235.0,20.5 L235.8,20.8 L236.7,21.1 L237.5,21.3 L238.3,21.5 L239.2,21.7 L240.0,21.8 L240.8,21.9 L241.7,22.0 L242.5,22.0 L243.3,22.0 L244.2,21.9 L245.0,21.8 L245.8,21.7 L246.7,21.6 L247.5,21.4 L248.3,21.1 L249.2,20.9 L250.0,20.6 L250.8,20.3 L251.7,19.9 L252.5,19.6 L253.3,19.2 L254.2,18.8 L255.0,18.3 L255.8,17.9 L256.7,17.4 L257.5,17.0 L258.3,16.5 L259.2,16.0 L260.0,15.6 L260.8,15.1 L261.7,14.6 L262.5,14.2 L263.3,13.7 L264.2,13.3 L265.0,12.9 L265.8,12.5 L266.7,12.1 L267.5,11.8 L268.3,11.5 L269.2,11.2 L270.0,10.9 L270.8,10.7 L271.7,10.5 L272.5,10.3 L273.3,10.2 L274.2,10.1 L275.0,10.0 L275.8,10.0 L276.7,10.0 L277.5,10.1 L278.3,10.2 L279.2,10.3 L280.0,10.4 L280.8,10.6 L281.7,10.9 L282.5,11.1 L283.3,11.4 L284.2,11.7 L285.0,12.1 L285.8,12.4 L286.7,12.8 L287.5,13.2 L288.3,13.7 L289.2,14.1 L290.0,14.6 L290.8,15.0 L291.7,15.5 L292.5,16.0 L293.3,16.4 L294.2,16.9 L295.0,17.4 L295.8,17.8 L296.7,18.3 L297.5,18.7 L298.3,19.1 L299.2,19.5 L300.0,19.9 L300.8,20.2 L301.7,20.5 L302.5,20.8 L303.3,21.1 L304.2,21.3 L305.0,21.5 L305.8,21.7 L306.7,21.8 L307.5,21.9 L308.3,22.0 L309.2,22.0 L310.0,22.0 L310.8,21.9 L311.7,21.8 L312.5,21.7 L313.3,21.6 L314.2,21.4 L315.0,21.1 L315.8,20.9 L316.7,20.6 L317.5,20.3 L318.3,19.9 L319.2,19.6 L320.0,19.2 L320.8,18.8 L321.7,18.3 L322.5,17.9 L323.3,17.4 L324.2,17.0 L325.0,16.5 L325.8,16.0 L326.7,15.6 L327.5,15.1 L328.3,14.6 L329.2,14.2 L330.0,13.7 L330.8,13.3 L331.7,12.9 L332.5,12.5 L333.3,12.1 L334.2,11.8 L335.0,11.5 L335.8,11.2 L336.7,10.9 L337.5,10.7 L338.3,10.5 L339.2,10.3 L340.0,10.2 L340.8,10.1 L341.7,10.0 L342.5,10.0 L343.3,10.0 L344.2,10.1 L345.0,10.2 L345.8,10.3 L346.7,10.4 L347.5,10.6 L348.3,10.9 L349.2,11.1 L350.0,11.4 L350.8,11.7 L351.7,12.1 L352.5,12.4 L353.3,12.8 L354.2,13.2 L355.0,13.7 L355.8,14.1 L356.7,14.6 L357.5,15.0 L358.3,15.5 L359.2,16.0 L360.0,16.4 L360.8,16.9 L361.7,17.4 L362.5,17.8 L363.3,18.3 L364.2,18.7 L365.0,19.1 L365.8,19.5 L366.7,19.9 L367.5,20.2 L368.3,20.5 L369.2,20.8 L370.0,21.1 L370.8,21.3 L371.7,21.5 L372.5,21.7 L373.3,21.8 L374.2,21.9 L375.0,22.0 L375.8,22.0 L376.7,22.0 L377.5,21.9 L378.3,21.8 L379.2,21.7 L380.0,21.6 L380.8,21.4 L381.7,21.1 L382.5,20.9 L383.3,20.6 L384.2,20.3 L385.0,19.9 L385.8,19.6 L386.7,19.2 L387.5,18.8 L388.3,18.3 L389.2,17.9 L390.0,17.4 L390.8,17.0 L391.7,16.5 L392.5,16.0 L393.3,15.6 L394.2,15.1 L395.0,14.6 L395.8,14.2 L396.7,13.7 L397.5,13.3 L398.3,12.9 L399.2,12.5 L400.0,12.1" fill="none" stroke="var(--inst-accent)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></g></svg></div></div></div>
+        <div class="icard-body">
+          <div class="icard-meta mono"><span class="idx">03</span><span class="tag">DEMONSTRATION</span></div>
+          <p class="pt-kicker">지도 방식</p>
+          <h3>직접 시범으로 보여 주는 수업</h3>
+          <p>말로만 지시하지 않고 상황에 맞춰 <b>직접 시범을 보여 주고 함께 맞춰 가며</b>, 같은 자리에서 소리가 나는 원리를 확인합니다.</p>
+        </div>
       </article>
     </div>
+
+    <!-- IN → OUT 사인파 비교 -->
+    <div class="iosec">
+      <div class="io-head">
+        <div>
+          <span class="k mono">IN 흔히 듣는 말 → OUT 연호 스튜디오의 기준</span>
+          <h2>같은 말도, <span class="hl">기준이 있으면</span> 다릅니다.</h2>
+        </div>
+        <p class="sec-note">카드 위 사인파 — IN은 잔물결(회색), OUT은 또렷한 기준(퍼플). 두 파형 모두 천천히 흐릅니다.</p>
+      </div>
+      <div class="iogrid">
+        <div class="ioc">
+          <div class="ioc-in"><span class="wvin"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow slow"><path d="M0.0,10.0 L0.9,9.7 L1.8,9.5 L2.7,9.2 L3.6,9.0 L4.5,8.7 L5.4,8.5 L6.2,8.3 L7.1,8.1 L8.0,8.0 L8.9,7.8 L9.8,7.7 L10.7,7.7 L11.6,7.6 L12.5,7.6 L13.4,7.6 L14.3,7.7 L15.2,7.7 L16.1,7.8 L17.0,8.0 L17.9,8.1 L18.8,8.3 L19.6,8.5 L20.5,8.7 L21.4,9.0 L22.3,9.2 L23.2,9.5 L24.1,9.7 L25.0,10.0 L25.9,10.3 L26.8,10.5 L27.7,10.8 L28.6,11.0 L29.5,11.3 L30.4,11.5 L31.2,11.7 L32.1,11.9 L33.0,12.0 L33.9,12.2 L34.8,12.3 L35.7,12.3 L36.6,12.4 L37.5,12.4 L38.4,12.4 L39.3,12.3 L40.2,12.3 L41.1,12.2 L42.0,12.0 L42.9,11.9 L43.8,11.7 L44.6,11.5 L45.5,11.3 L46.4,11.0 L47.3,10.8 L48.2,10.5 L49.1,10.3 L50.0,10.0 L50.9,9.7 L51.8,9.5 L52.7,9.2 L53.6,9.0 L54.5,8.7 L55.4,8.5 L56.2,8.3 L57.1,8.1 L58.0,8.0 L58.9,7.8 L59.8,7.7 L60.7,7.7 L61.6,7.6 L62.5,7.6 L63.4,7.6 L64.3,7.7 L65.2,7.7 L66.1,7.8 L67.0,8.0 L67.9,8.1 L68.8,8.3 L69.6,8.5 L70.5,8.7 L71.4,9.0 L72.3,9.2 L73.2,9.5 L74.1,9.7 L75.0,10.0 L75.9,10.3 L76.8,10.5 L77.7,10.8 L78.6,11.0 L79.5,11.3 L80.4,11.5 L81.2,11.7 L82.1,11.9 L83.0,12.0 L83.9,12.2 L84.8,12.3 L85.7,12.3 L86.6,12.4 L87.5,12.4 L88.4,12.4 L89.3,12.3 L90.2,12.3 L91.1,12.2 L92.0,12.0 L92.9,11.9 L93.8,11.7 L94.6,11.5 L95.5,11.3 L96.4,11.0 L97.3,10.8 L98.2,10.5 L99.1,10.3 L100.0,10.0 L100.9,9.7 L101.8,9.5 L102.7,9.2 L103.6,9.0 L104.5,8.7 L105.4,8.5 L106.2,8.3 L107.1,8.1 L108.0,8.0 L108.9,7.8 L109.8,7.7 L110.7,7.7 L111.6,7.6 L112.5,7.6 L113.4,7.6 L114.3,7.7 L115.2,7.7 L116.1,7.8 L117.0,8.0 L117.9,8.1 L118.8,8.3 L119.6,8.5 L120.5,8.7 L121.4,9.0 L122.3,9.2 L123.2,9.5 L124.1,9.7 L125.0,10.0 L125.9,10.3 L126.8,10.5 L127.7,10.8 L128.6,11.0 L129.5,11.3 L130.4,11.5 L131.2,11.7 L132.1,11.9 L133.0,12.0 L133.9,12.2 L134.8,12.3 L135.7,12.3 L136.6,12.4 L137.5,12.4 L138.4,12.4 L139.3,12.3 L140.2,12.3 L141.1,12.2 L142.0,12.0 L142.9,11.9 L143.8,11.7 L144.6,11.5 L145.5,11.3 L146.4,11.0 L147.3,10.8 L148.2,10.5 L149.1,10.3 L150.0,10.0 L150.9,9.7 L151.8,9.5 L152.7,9.2 L153.6,9.0 L154.5,8.7 L155.4,8.5 L156.2,8.3 L157.1,8.1 L158.0,8.0 L158.9,7.8 L159.8,7.7 L160.7,7.7 L161.6,7.6 L162.5,7.6 L163.4,7.6 L164.3,7.7 L165.2,7.7 L166.1,7.8 L167.0,8.0 L167.9,8.1 L168.8,8.3 L169.6,8.5 L170.5,8.7 L171.4,9.0 L172.3,9.2 L173.2,9.5 L174.1,9.7 L175.0,10.0 L175.9,10.3 L176.8,10.5 L177.7,10.8 L178.6,11.0 L179.5,11.3 L180.4,11.5 L181.2,11.7 L182.1,11.9 L183.0,12.0 L183.9,12.2 L184.8,12.3 L185.7,12.3 L186.6,12.4 L187.5,12.4 L188.4,12.4 L189.3,12.3 L190.2,12.3 L191.1,12.2 L192.0,12.0 L192.9,11.9 L193.8,11.7 L194.6,11.5 L195.5,11.3 L196.4,11.0 L197.3,10.8 L198.2,10.5 L199.1,10.3 L200.0,10.0" fill="none" stroke="var(--wave-in)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="q">“머리로 소리를 띄우세요”</span></div>
+          <div class="ioc-mid"><span class="l"></span><span class="chip mono">설명 기준</span><span class="l2"></span></div>
+          <div class="ioc-out"><span class="wvout"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow"><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="8.0" stroke-linecap="round" opacity="0.16"/><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="a">연구개 모양 · 혀의 위치 · 턱의 위치를 정확한 기준(<b>cm·mm</b> 단위 감각)으로 하나하나 잡습니다.</span></div>
+        </div>
+        <div class="ioc">
+          <div class="ioc-in"><span class="wvin"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow slow"><path d="M0.0,10.0 L0.9,9.7 L1.8,9.5 L2.7,9.2 L3.6,9.0 L4.5,8.7 L5.4,8.5 L6.2,8.3 L7.1,8.1 L8.0,8.0 L8.9,7.8 L9.8,7.7 L10.7,7.7 L11.6,7.6 L12.5,7.6 L13.4,7.6 L14.3,7.7 L15.2,7.7 L16.1,7.8 L17.0,8.0 L17.9,8.1 L18.8,8.3 L19.6,8.5 L20.5,8.7 L21.4,9.0 L22.3,9.2 L23.2,9.5 L24.1,9.7 L25.0,10.0 L25.9,10.3 L26.8,10.5 L27.7,10.8 L28.6,11.0 L29.5,11.3 L30.4,11.5 L31.2,11.7 L32.1,11.9 L33.0,12.0 L33.9,12.2 L34.8,12.3 L35.7,12.3 L36.6,12.4 L37.5,12.4 L38.4,12.4 L39.3,12.3 L40.2,12.3 L41.1,12.2 L42.0,12.0 L42.9,11.9 L43.8,11.7 L44.6,11.5 L45.5,11.3 L46.4,11.0 L47.3,10.8 L48.2,10.5 L49.1,10.3 L50.0,10.0 L50.9,9.7 L51.8,9.5 L52.7,9.2 L53.6,9.0 L54.5,8.7 L55.4,8.5 L56.2,8.3 L57.1,8.1 L58.0,8.0 L58.9,7.8 L59.8,7.7 L60.7,7.7 L61.6,7.6 L62.5,7.6 L63.4,7.6 L64.3,7.7 L65.2,7.7 L66.1,7.8 L67.0,8.0 L67.9,8.1 L68.8,8.3 L69.6,8.5 L70.5,8.7 L71.4,9.0 L72.3,9.2 L73.2,9.5 L74.1,9.7 L75.0,10.0 L75.9,10.3 L76.8,10.5 L77.7,10.8 L78.6,11.0 L79.5,11.3 L80.4,11.5 L81.2,11.7 L82.1,11.9 L83.0,12.0 L83.9,12.2 L84.8,12.3 L85.7,12.3 L86.6,12.4 L87.5,12.4 L88.4,12.4 L89.3,12.3 L90.2,12.3 L91.1,12.2 L92.0,12.0 L92.9,11.9 L93.8,11.7 L94.6,11.5 L95.5,11.3 L96.4,11.0 L97.3,10.8 L98.2,10.5 L99.1,10.3 L100.0,10.0 L100.9,9.7 L101.8,9.5 L102.7,9.2 L103.6,9.0 L104.5,8.7 L105.4,8.5 L106.2,8.3 L107.1,8.1 L108.0,8.0 L108.9,7.8 L109.8,7.7 L110.7,7.7 L111.6,7.6 L112.5,7.6 L113.4,7.6 L114.3,7.7 L115.2,7.7 L116.1,7.8 L117.0,8.0 L117.9,8.1 L118.8,8.3 L119.6,8.5 L120.5,8.7 L121.4,9.0 L122.3,9.2 L123.2,9.5 L124.1,9.7 L125.0,10.0 L125.9,10.3 L126.8,10.5 L127.7,10.8 L128.6,11.0 L129.5,11.3 L130.4,11.5 L131.2,11.7 L132.1,11.9 L133.0,12.0 L133.9,12.2 L134.8,12.3 L135.7,12.3 L136.6,12.4 L137.5,12.4 L138.4,12.4 L139.3,12.3 L140.2,12.3 L141.1,12.2 L142.0,12.0 L142.9,11.9 L143.8,11.7 L144.6,11.5 L145.5,11.3 L146.4,11.0 L147.3,10.8 L148.2,10.5 L149.1,10.3 L150.0,10.0 L150.9,9.7 L151.8,9.5 L152.7,9.2 L153.6,9.0 L154.5,8.7 L155.4,8.5 L156.2,8.3 L157.1,8.1 L158.0,8.0 L158.9,7.8 L159.8,7.7 L160.7,7.7 L161.6,7.6 L162.5,7.6 L163.4,7.6 L164.3,7.7 L165.2,7.7 L166.1,7.8 L167.0,8.0 L167.9,8.1 L168.8,8.3 L169.6,8.5 L170.5,8.7 L171.4,9.0 L172.3,9.2 L173.2,9.5 L174.1,9.7 L175.0,10.0 L175.9,10.3 L176.8,10.5 L177.7,10.8 L178.6,11.0 L179.5,11.3 L180.4,11.5 L181.2,11.7 L182.1,11.9 L183.0,12.0 L183.9,12.2 L184.8,12.3 L185.7,12.3 L186.6,12.4 L187.5,12.4 L188.4,12.4 L189.3,12.3 L190.2,12.3 L191.1,12.2 L192.0,12.0 L192.9,11.9 L193.8,11.7 L194.6,11.5 L195.5,11.3 L196.4,11.0 L197.3,10.8 L198.2,10.5 L199.1,10.3 L200.0,10.0" fill="none" stroke="var(--wave-in)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="q">“배에 힘 주세요”</span></div>
+          <div class="ioc-mid"><span class="l"></span><span class="chip mono">호흡</span><span class="l2"></span></div>
+          <div class="ioc-out"><span class="wvout"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow"><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="8.0" stroke-linecap="round" opacity="0.16"/><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="a">호흡을 마실 때 배 근육을 어떻게 써야 하는지 <b>눈으로 보고 따라 할 수 있게</b> 시범을 보입니다.</span></div>
+        </div>
+        <div class="ioc">
+          <div class="ioc-in"><span class="wvin"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow slow"><path d="M0.0,10.0 L0.9,9.7 L1.8,9.5 L2.7,9.2 L3.6,9.0 L4.5,8.7 L5.4,8.5 L6.2,8.3 L7.1,8.1 L8.0,8.0 L8.9,7.8 L9.8,7.7 L10.7,7.7 L11.6,7.6 L12.5,7.6 L13.4,7.6 L14.3,7.7 L15.2,7.7 L16.1,7.8 L17.0,8.0 L17.9,8.1 L18.8,8.3 L19.6,8.5 L20.5,8.7 L21.4,9.0 L22.3,9.2 L23.2,9.5 L24.1,9.7 L25.0,10.0 L25.9,10.3 L26.8,10.5 L27.7,10.8 L28.6,11.0 L29.5,11.3 L30.4,11.5 L31.2,11.7 L32.1,11.9 L33.0,12.0 L33.9,12.2 L34.8,12.3 L35.7,12.3 L36.6,12.4 L37.5,12.4 L38.4,12.4 L39.3,12.3 L40.2,12.3 L41.1,12.2 L42.0,12.0 L42.9,11.9 L43.8,11.7 L44.6,11.5 L45.5,11.3 L46.4,11.0 L47.3,10.8 L48.2,10.5 L49.1,10.3 L50.0,10.0 L50.9,9.7 L51.8,9.5 L52.7,9.2 L53.6,9.0 L54.5,8.7 L55.4,8.5 L56.2,8.3 L57.1,8.1 L58.0,8.0 L58.9,7.8 L59.8,7.7 L60.7,7.7 L61.6,7.6 L62.5,7.6 L63.4,7.6 L64.3,7.7 L65.2,7.7 L66.1,7.8 L67.0,8.0 L67.9,8.1 L68.8,8.3 L69.6,8.5 L70.5,8.7 L71.4,9.0 L72.3,9.2 L73.2,9.5 L74.1,9.7 L75.0,10.0 L75.9,10.3 L76.8,10.5 L77.7,10.8 L78.6,11.0 L79.5,11.3 L80.4,11.5 L81.2,11.7 L82.1,11.9 L83.0,12.0 L83.9,12.2 L84.8,12.3 L85.7,12.3 L86.6,12.4 L87.5,12.4 L88.4,12.4 L89.3,12.3 L90.2,12.3 L91.1,12.2 L92.0,12.0 L92.9,11.9 L93.8,11.7 L94.6,11.5 L95.5,11.3 L96.4,11.0 L97.3,10.8 L98.2,10.5 L99.1,10.3 L100.0,10.0 L100.9,9.7 L101.8,9.5 L102.7,9.2 L103.6,9.0 L104.5,8.7 L105.4,8.5 L106.2,8.3 L107.1,8.1 L108.0,8.0 L108.9,7.8 L109.8,7.7 L110.7,7.7 L111.6,7.6 L112.5,7.6 L113.4,7.6 L114.3,7.7 L115.2,7.7 L116.1,7.8 L117.0,8.0 L117.9,8.1 L118.8,8.3 L119.6,8.5 L120.5,8.7 L121.4,9.0 L122.3,9.2 L123.2,9.5 L124.1,9.7 L125.0,10.0 L125.9,10.3 L126.8,10.5 L127.7,10.8 L128.6,11.0 L129.5,11.3 L130.4,11.5 L131.2,11.7 L132.1,11.9 L133.0,12.0 L133.9,12.2 L134.8,12.3 L135.7,12.3 L136.6,12.4 L137.5,12.4 L138.4,12.4 L139.3,12.3 L140.2,12.3 L141.1,12.2 L142.0,12.0 L142.9,11.9 L143.8,11.7 L144.6,11.5 L145.5,11.3 L146.4,11.0 L147.3,10.8 L148.2,10.5 L149.1,10.3 L150.0,10.0 L150.9,9.7 L151.8,9.5 L152.7,9.2 L153.6,9.0 L154.5,8.7 L155.4,8.5 L156.2,8.3 L157.1,8.1 L158.0,8.0 L158.9,7.8 L159.8,7.7 L160.7,7.7 L161.6,7.6 L162.5,7.6 L163.4,7.6 L164.3,7.7 L165.2,7.7 L166.1,7.8 L167.0,8.0 L167.9,8.1 L168.8,8.3 L169.6,8.5 L170.5,8.7 L171.4,9.0 L172.3,9.2 L173.2,9.5 L174.1,9.7 L175.0,10.0 L175.9,10.3 L176.8,10.5 L177.7,10.8 L178.6,11.0 L179.5,11.3 L180.4,11.5 L181.2,11.7 L182.1,11.9 L183.0,12.0 L183.9,12.2 L184.8,12.3 L185.7,12.3 L186.6,12.4 L187.5,12.4 L188.4,12.4 L189.3,12.3 L190.2,12.3 L191.1,12.2 L192.0,12.0 L192.9,11.9 L193.8,11.7 L194.6,11.5 L195.5,11.3 L196.4,11.0 L197.3,10.8 L198.2,10.5 L199.1,10.3 L200.0,10.0" fill="none" stroke="var(--wave-in)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="q">“힘을 빼세요”</span></div>
+          <div class="ioc-mid"><span class="l"></span><span class="chip mono">지도 방식</span><span class="l2"></span></div>
+          <div class="ioc-out"><span class="wvout"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow"><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="8.0" stroke-linecap="round" opacity="0.16"/><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="a">말로만 지시하지 않고 <b>직접 시범을 보여 주고 함께 맞춰 가며</b>, 같은 자리에서 소리가 나는 원리를 확인합니다.</span></div>
+        </div>
+        <div class="ioc">
+          <div class="ioc-in"><span class="wvin"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow slow"><path d="M0.0,10.0 L0.9,9.7 L1.8,9.5 L2.7,9.2 L3.6,9.0 L4.5,8.7 L5.4,8.5 L6.2,8.3 L7.1,8.1 L8.0,8.0 L8.9,7.8 L9.8,7.7 L10.7,7.7 L11.6,7.6 L12.5,7.6 L13.4,7.6 L14.3,7.7 L15.2,7.7 L16.1,7.8 L17.0,8.0 L17.9,8.1 L18.8,8.3 L19.6,8.5 L20.5,8.7 L21.4,9.0 L22.3,9.2 L23.2,9.5 L24.1,9.7 L25.0,10.0 L25.9,10.3 L26.8,10.5 L27.7,10.8 L28.6,11.0 L29.5,11.3 L30.4,11.5 L31.2,11.7 L32.1,11.9 L33.0,12.0 L33.9,12.2 L34.8,12.3 L35.7,12.3 L36.6,12.4 L37.5,12.4 L38.4,12.4 L39.3,12.3 L40.2,12.3 L41.1,12.2 L42.0,12.0 L42.9,11.9 L43.8,11.7 L44.6,11.5 L45.5,11.3 L46.4,11.0 L47.3,10.8 L48.2,10.5 L49.1,10.3 L50.0,10.0 L50.9,9.7 L51.8,9.5 L52.7,9.2 L53.6,9.0 L54.5,8.7 L55.4,8.5 L56.2,8.3 L57.1,8.1 L58.0,8.0 L58.9,7.8 L59.8,7.7 L60.7,7.7 L61.6,7.6 L62.5,7.6 L63.4,7.6 L64.3,7.7 L65.2,7.7 L66.1,7.8 L67.0,8.0 L67.9,8.1 L68.8,8.3 L69.6,8.5 L70.5,8.7 L71.4,9.0 L72.3,9.2 L73.2,9.5 L74.1,9.7 L75.0,10.0 L75.9,10.3 L76.8,10.5 L77.7,10.8 L78.6,11.0 L79.5,11.3 L80.4,11.5 L81.2,11.7 L82.1,11.9 L83.0,12.0 L83.9,12.2 L84.8,12.3 L85.7,12.3 L86.6,12.4 L87.5,12.4 L88.4,12.4 L89.3,12.3 L90.2,12.3 L91.1,12.2 L92.0,12.0 L92.9,11.9 L93.8,11.7 L94.6,11.5 L95.5,11.3 L96.4,11.0 L97.3,10.8 L98.2,10.5 L99.1,10.3 L100.0,10.0 L100.9,9.7 L101.8,9.5 L102.7,9.2 L103.6,9.0 L104.5,8.7 L105.4,8.5 L106.2,8.3 L107.1,8.1 L108.0,8.0 L108.9,7.8 L109.8,7.7 L110.7,7.7 L111.6,7.6 L112.5,7.6 L113.4,7.6 L114.3,7.7 L115.2,7.7 L116.1,7.8 L117.0,8.0 L117.9,8.1 L118.8,8.3 L119.6,8.5 L120.5,8.7 L121.4,9.0 L122.3,9.2 L123.2,9.5 L124.1,9.7 L125.0,10.0 L125.9,10.3 L126.8,10.5 L127.7,10.8 L128.6,11.0 L129.5,11.3 L130.4,11.5 L131.2,11.7 L132.1,11.9 L133.0,12.0 L133.9,12.2 L134.8,12.3 L135.7,12.3 L136.6,12.4 L137.5,12.4 L138.4,12.4 L139.3,12.3 L140.2,12.3 L141.1,12.2 L142.0,12.0 L142.9,11.9 L143.8,11.7 L144.6,11.5 L145.5,11.3 L146.4,11.0 L147.3,10.8 L148.2,10.5 L149.1,10.3 L150.0,10.0 L150.9,9.7 L151.8,9.5 L152.7,9.2 L153.6,9.0 L154.5,8.7 L155.4,8.5 L156.2,8.3 L157.1,8.1 L158.0,8.0 L158.9,7.8 L159.8,7.7 L160.7,7.7 L161.6,7.6 L162.5,7.6 L163.4,7.6 L164.3,7.7 L165.2,7.7 L166.1,7.8 L167.0,8.0 L167.9,8.1 L168.8,8.3 L169.6,8.5 L170.5,8.7 L171.4,9.0 L172.3,9.2 L173.2,9.5 L174.1,9.7 L175.0,10.0 L175.9,10.3 L176.8,10.5 L177.7,10.8 L178.6,11.0 L179.5,11.3 L180.4,11.5 L181.2,11.7 L182.1,11.9 L183.0,12.0 L183.9,12.2 L184.8,12.3 L185.7,12.3 L186.6,12.4 L187.5,12.4 L188.4,12.4 L189.3,12.3 L190.2,12.3 L191.1,12.2 L192.0,12.0 L192.9,11.9 L193.8,11.7 L194.6,11.5 L195.5,11.3 L196.4,11.0 L197.3,10.8 L198.2,10.5 L199.1,10.3 L200.0,10.0" fill="none" stroke="var(--wave-in)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="q">“느낌으로 부르세요”</span></div>
+          <div class="ioc-mid"><span class="l"></span><span class="chip mono">공기량 · 성량</span><span class="l2"></span></div>
+          <div class="ioc-out"><span class="wvout"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow"><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="8.0" stroke-linecap="round" opacity="0.16"/><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="a">입에서 나오는 공기량과 성량(<b>dB·데시벨</b>)을 체크해 <b>구체적 수치로</b> 피드백합니다.</span></div>
+        </div>
+      </div>
+    </div>
+
     <p class="note" style="margin-top:22px">자세한 레슨 방식은 <b>1:1 무료 원포인트 교정(30분 + 질의응답 · 총 40~50분)</b>과 <b>수강생 전용 앱</b>에서 직접 확인하세요.</p>
     <div class="sec-cta">
       <a class="cta" href="https://talk.naver.com/ct/w5zpvo?frm=mnmb&amp;frm=nmb_detail#nafullscreen" target="_blank" rel="noopener noreferrer">네이버 톡톡으로 무료 원포인트 교정 문의</a>
@@ -1391,16 +2052,9 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
 
     <div class="priceband">
       <div>
-        <p class="price-kicker">1:1 집중 맞춤 레슨</p>
+        <p class="price-kicker">1:1 집중 맞춤 레슨 · CH.07 수강 안내</p>
         <p class="pricebig"><em>4회 25만 원</em><br><span class="small">1회 7만 원</span></p>
-        <p class="pdesc">한 사람의 목소리·습관·목표에 맞춰 커리큘럼을 짭니다. 50분 수업을 가창 및 녹음과 발성 연습에 25분씩 나눠 씁니다.</p>
-        <div class="splitbar" role="img" aria-label="50분 수업 구성: 가창 및 녹음 25분 + 맞춤 발성 25분">
-          <div class="splitbar-head"><span>50분 수업 구성</span><span>25′ + 25′</span></div>
-          <div class="splitbar-track">
-            <span class="sb-seg sb-a"><b>가창 및 녹음</b><i>25′</i></span>
-            <span class="sb-seg sb-b"><b>맞춤 발성</b><i>25′</i></span>
-          </div>
-        </div>
+        <p class="pdesc">한 사람의 목소리·습관·목표에 맞춰 커리큘럼을 짭니다. 50분 수업을 <b>가창 및 녹음</b>과 <b>맞춤 발성</b>에 25분씩 나눠 씁니다.</p>
         <p class="pricefoot">레슨별 <b>소리 피드백 &amp; 다음 단계 연습 가이드 녹음</b>도 함께 드립니다.</p>
       </div>
       <ul class="benefits">
@@ -1410,10 +2064,73 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
       </ul>
     </div>
 
+    <!-- 0 · 25 · 50 min 수업 눈금 + TIMELINE 4 STEP -->
+    <div class="duo">
+      <div class="panel classpanel">
+        <div class="ph">
+          <div>
+            <div class="k mono">CH.07 · 수업 안내 — 50분 수업 구성</div>
+            <div class="t">25분 가창 및 녹음 <span class="plus">+</span> 25분 맞춤 발성</div>
+          </div>
+          <div class="right mono">4회 25만 원</div>
+        </div>
+        <div class="class-ruler"><svg viewBox="0 0 600 44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="0 · 25 · 50 min 수업 눈금 바"><line x1="6.0" y1="32" x2="6.0" y2="19" stroke="var(--inst-accent)" stroke-width="1.8" opacity="1"/><line x1="35.4" y1="32" x2="35.4" y2="28" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="64.8" y1="32" x2="64.8" y2="24" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="94.2" y1="32" x2="94.2" y2="28" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="123.6" y1="32" x2="123.6" y2="24" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="153.0" y1="32" x2="153.0" y2="28" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="182.4" y1="32" x2="182.4" y2="24" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="211.8" y1="32" x2="211.8" y2="28" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="241.2" y1="32" x2="241.2" y2="24" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="270.6" y1="32" x2="270.6" y2="28" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="300.0" y1="32" x2="300.0" y2="19" stroke="var(--inst-accent)" stroke-width="1.8" opacity="1"/><line x1="329.4" y1="32" x2="329.4" y2="28" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="358.8" y1="32" x2="358.8" y2="24" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="388.2" y1="32" x2="388.2" y2="28" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="417.6" y1="32" x2="417.6" y2="24" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="447.0" y1="32" x2="447.0" y2="28" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="476.4" y1="32" x2="476.4" y2="24" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="505.8" y1="32" x2="505.8" y2="28" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="535.2" y1="32" x2="535.2" y2="24" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="564.6" y1="32" x2="564.6" y2="28" stroke="var(--inst-muted)" stroke-width="1" opacity="0.55"/><line x1="594.0" y1="32" x2="594.0" y2="19" stroke="var(--inst-accent)" stroke-width="1.8" opacity="1"/><line x1="6" y1="32" x2="594" y2="32" stroke="var(--inst-line)" stroke-width="1"/><text x="6" y="11" font-size="11.5" fill="var(--inst-ink)" font-family="ui-monospace,Menlo,Consolas,monospace">0</text><text x="300.0" y="11" font-size="11.5" fill="var(--inst-accent)" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace">25</text><text x="594" y="11" font-size="11.5" fill="var(--inst-ink)" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace">50 min</text><g class="ruler-scan"><line x1="8" y1="6" x2="8" y2="37" stroke="var(--inst-accent)" stroke-width="1.8" opacity="0.85"/><circle cx="8" cy="6" r="3" fill="var(--inst-accent)"/></g></svg></div>
+        <div class="chgrid">
+          <div class="chcard">
+            <div class="ch-top"><span class="cha mono">CH A</span><span class="dur mono">0 – 25 min</span></div>
+            <div class="ch-t">가창 및 녹음</div>
+            <div class="ch-v">25<span>분</span></div>
+            <div class="ch-p">음정·박자·리듬·쉼표, 원곡 가수의 창법과 기교까지</div>
+            <div class="ticks" aria-hidden="true"><svg viewBox="0 0 250 22" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><line x1="3.0" y1="2.0" x2="3.0" y2="20.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.81"/><line x1="12.8" y1="5.5" x2="12.8" y2="16.5" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.72"/><line x1="22.5" y1="8.3" x2="22.5" y2="13.7" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.86"/><line x1="32.3" y1="3.9" x2="32.3" y2="18.1" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.73"/><line x1="42.0" y1="6.5" x2="42.0" y2="15.5" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.61"/><line x1="51.8" y1="9.0" x2="51.8" y2="13.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.67"/><line x1="61.6" y1="2.0" x2="61.6" y2="20.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.53"/><line x1="71.3" y1="4.0" x2="71.3" y2="18.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.60"/><line x1="81.1" y1="8.2" x2="81.1" y2="13.8" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.52"/><line x1="90.8" y1="2.0" x2="90.8" y2="20.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.83"/><line x1="100.6" y1="3.3" x2="100.6" y2="18.7" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.78"/><line x1="110.4" y1="9.0" x2="110.4" y2="13.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.65"/><line x1="120.1" y1="2.0" x2="120.1" y2="20.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.55"/><line x1="129.9" y1="2.5" x2="129.9" y2="19.5" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.67"/><line x1="139.6" y1="8.6" x2="139.6" y2="13.4" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.87"/><line x1="149.4" y1="8.7" x2="149.4" y2="13.3" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.92"/><line x1="159.2" y1="6.9" x2="159.2" y2="15.1" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.75"/><line x1="168.9" y1="7.6" x2="168.9" y2="14.4" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.72"/><line x1="178.7" y1="2.0" x2="178.7" y2="20.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.52"/><line x1="188.4" y1="3.4" x2="188.4" y2="18.6" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.61"/><line x1="198.2" y1="4.2" x2="198.2" y2="17.8" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.59"/><line x1="208.0" y1="2.3" x2="208.0" y2="19.7" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.90"/><line x1="217.7" y1="4.4" x2="217.7" y2="17.6" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.84"/><line x1="227.5" y1="5.9" x2="227.5" y2="16.1" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.83"/><line x1="237.2" y1="2.0" x2="237.2" y2="20.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.71"/><line x1="247.0" y1="3.7" x2="247.0" y2="18.3" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.59"/></svg></div>
+          </div>
+          <div class="chcard">
+            <div class="ch-top"><span class="cha mono">CH B</span><span class="dur mono">25 – 50 min</span></div>
+            <div class="ch-t">맞춤 발성</div>
+            <div class="ch-v">25<span>분</span></div>
+            <div class="ch-p">공명강을 하나하나 익히고 믹스드 보이스로 연결</div>
+            <div class="ticks" aria-hidden="true"><svg viewBox="0 0 250 22" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><line x1="3.0" y1="2.0" x2="3.0" y2="20.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.93"/><line x1="12.8" y1="8.7" x2="12.8" y2="13.3" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.82"/><line x1="22.5" y1="8.8" x2="22.5" y2="13.2" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.61"/><line x1="32.3" y1="2.0" x2="32.3" y2="20.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.59"/><line x1="42.0" y1="5.4" x2="42.0" y2="16.6" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.71"/><line x1="51.8" y1="6.9" x2="51.8" y2="15.1" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.72"/><line x1="61.6" y1="2.0" x2="61.6" y2="20.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.87"/><line x1="71.3" y1="8.8" x2="71.3" y2="13.2" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.61"/><line x1="81.1" y1="9.0" x2="81.1" y2="13.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.62"/><line x1="90.8" y1="7.2" x2="90.8" y2="14.8" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.91"/><line x1="100.6" y1="7.4" x2="100.6" y2="14.6" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.55"/><line x1="110.4" y1="8.1" x2="110.4" y2="13.9" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.95"/><line x1="120.1" y1="2.0" x2="120.1" y2="20.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.78"/><line x1="129.9" y1="7.4" x2="129.9" y2="14.6" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.80"/><line x1="139.6" y1="7.6" x2="139.6" y2="14.4" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.81"/><line x1="149.4" y1="6.5" x2="149.4" y2="15.5" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.79"/><line x1="159.2" y1="3.0" x2="159.2" y2="19.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.76"/><line x1="168.9" y1="8.6" x2="168.9" y2="13.4" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.53"/><line x1="178.7" y1="2.0" x2="178.7" y2="20.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.72"/><line x1="188.4" y1="8.4" x2="188.4" y2="13.6" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.93"/><line x1="198.2" y1="5.9" x2="198.2" y2="16.1" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.83"/><line x1="208.0" y1="3.2" x2="208.0" y2="18.8" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.63"/><line x1="217.7" y1="7.5" x2="217.7" y2="14.5" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.90"/><line x1="227.5" y1="8.7" x2="227.5" y2="13.3" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.84"/><line x1="237.2" y1="2.0" x2="237.2" y2="20.0" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.81"/><line x1="247.0" y1="4.9" x2="247.0" y2="17.1" stroke="var(--inst-muted)" stroke-width="2" stroke-linecap="round" opacity="0.93"/></svg></div>
+          </div>
+        </div>
+        <p class="cfoot"><b>수업 후 복습 지원</b> — 레슨별 소리 피드백 &amp; 다음 단계 연습 가이드 녹음 · 365일 연습실 무료 · 전용 연습 앱(운영 중) 무료</p>
+      </div>
+      <div class="panel tlpanel">
+        <div class="ph">
+          <div class="tl-left"><span class="tl-dot" aria-hidden="true"></span><span class="k mono">TIMELINE</span><span class="tl-sub">단계별 성장 로드맵 · 4 STEP</span></div>
+          <div class="right mono">01 · 공명 &amp; 믹스드 보이스</div>
+        </div>
+        <ol class="steps">
+          <li class="step cur">
+            <span class="step-k mono">STEP 01 <span class="step-now">현재 단계</span></span>
+            <div class="step-t">공명 &amp; 믹스드 보이스</div>
+            <div class="step-p">원하는 음역대까지 선명하고 풍성한 소리를 스스로 컨트롤</div>
+            <span class="step-bars" aria-hidden="true"><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.53)"></i><i style="transform:scaleY(0.91)"></i><i style="transform:scaleY(0.44)"></i><i style="transform:scaleY(0.48)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.23)"></i><i style="transform:scaleY(0.48)"></i><i style="transform:scaleY(0.60)"></i><i style="transform:scaleY(0.76)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.31)"></i><i style="transform:scaleY(0.18)"></i><i style="transform:scaleY(0.78)"></i><i style="transform:scaleY(0.66)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.98)"></i><i style="transform:scaleY(0.96)"></i><i style="transform:scaleY(0.62)"></i><i style="transform:scaleY(0.58)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.15)"></i><i style="transform:scaleY(0.50)"></i><i style="transform:scaleY(0.17)"></i></span>
+          </li>
+          <li class="step">
+            <span class="step-k mono">STEP 02</span>
+            <div class="step-t">다이내믹 &amp; 리듬</div>
+            <div class="step-p">여린 소리·중간 소리·강한 소리를 자유자재로 섞어 세련된 리듬감 구현</div>
+            <span class="step-bars" aria-hidden="true"><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.63)"></i><i style="transform:scaleY(0.33)"></i><i style="transform:scaleY(0.24)"></i><i style="transform:scaleY(0.46)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.45)"></i><i style="transform:scaleY(0.44)"></i><i style="transform:scaleY(0.28)"></i><i style="transform:scaleY(0.27)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.33)"></i><i style="transform:scaleY(0.64)"></i><i style="transform:scaleY(0.76)"></i><i style="transform:scaleY(0.84)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.26)"></i><i style="transform:scaleY(0.26)"></i><i style="transform:scaleY(0.70)"></i><i style="transform:scaleY(0.54)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.64)"></i><i style="transform:scaleY(0.85)"></i><i style="transform:scaleY(0.81)"></i></span>
+          </li>
+          <li class="step">
+            <span class="step-k mono">STEP 03</span>
+            <div class="step-t">창법 &amp; 보컬 기교</div>
+            <div class="step-p">다듬어진 발성을 바탕으로 다양한 기교와 표현력 완성</div>
+            <span class="step-bars" aria-hidden="true"><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.91)"></i><i style="transform:scaleY(0.82)"></i><i style="transform:scaleY(0.25)"></i><i style="transform:scaleY(0.85)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.16)"></i><i style="transform:scaleY(0.94)"></i><i style="transform:scaleY(0.28)"></i><i style="transform:scaleY(0.31)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.55)"></i><i style="transform:scaleY(0.20)"></i><i style="transform:scaleY(0.65)"></i><i style="transform:scaleY(0.81)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.77)"></i><i style="transform:scaleY(0.59)"></i><i style="transform:scaleY(0.80)"></i><i style="transform:scaleY(0.23)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.44)"></i><i style="transform:scaleY(0.19)"></i><i style="transform:scaleY(0.97)"></i></span>
+          </li>
+          <li class="step">
+            <span class="step-k mono">STEP 04</span>
+            <div class="step-t">실전 무대 &amp; 앨범 디렉팅</div>
+            <div class="step-p">음원 발매·버스킹·축가 등 목표에 맞춘 디테일한 연출과 실전 대비</div>
+            <span class="step-bars" aria-hidden="true"><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.25)"></i><i style="transform:scaleY(0.31)"></i><i style="transform:scaleY(0.88)"></i><i style="transform:scaleY(0.47)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.18)"></i><i style="transform:scaleY(0.48)"></i><i style="transform:scaleY(0.82)"></i><i style="transform:scaleY(0.49)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.86)"></i><i style="transform:scaleY(0.36)"></i><i style="transform:scaleY(0.15)"></i><i style="transform:scaleY(0.72)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.15)"></i><i style="transform:scaleY(0.70)"></i><i style="transform:scaleY(0.82)"></i><i style="transform:scaleY(0.81)"></i><i style="transform:scaleY(1.00)"></i><i style="transform:scaleY(0.24)"></i><i style="transform:scaleY(0.18)"></i><i style="transform:scaleY(0.19)"></i></span>
+          </li>
+        </ol>
+      </div>
+    </div>
+
     <div class="studio" id="studio">
       <div class="studio-head">
         <div>
-          <p class="slabel">STUDIO — 연남동 3층 · YEONHO STUDIO</p>
+          <p class="slabel mono">STUDIO — 연남동 3층 · FIG.01 ~ FIG.04</p>
           <h3>연남동 3층,<br>365일 열려 있는 연습실</h3>
         </div>
         <div>
@@ -1423,20 +2140,32 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
       </div>
       <div class="sgallery">
         <figure>
-          <img src="assets/studio-desk-front.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="연호 스튜디오 레슨 데스크 정면 — 모니터에 연호스튜디오 홈페이지, 노이만(Neumann) 콘덴서 마이크, 태블릿 DAW, 키보드, TANNOY 모니터 스피커와 팩맨 조명·피규어 소품">
-          <figcaption><span>01</span>데스크 정면 — 연호스튜디오 홈페이지와 장비</figcaption>
+          <div class="pimg">
+            <img src="assets/studio-desk-front.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="연호 스튜디오 레슨 데스크 정면 — 모니터에 연호스튜디오 홈페이지, 노이만(Neumann) 콘덴서 마이크, 태블릿 DAW, 키보드, TANNOY 모니터 스피커와 팩맨 조명·피규어 소품">
+            <span class="vf vf-tl" aria-hidden="true"></span><span class="vf vf-tr" aria-hidden="true"></span><span class="vf vf-bl" aria-hidden="true"></span><span class="vf vf-br" aria-hidden="true"></span>
+          </div>
+          <figcaption><span class="mono">FIG.01</span> 데스크 정면 — 홈페이지와 장비</figcaption>
         </figure>
         <figure>
-          <img src="assets/studio-desk-side.jpg" width="1152" height="864" loading="lazy" decoding="async" alt="연호 스튜디오 레슨 데스크 측면 — TANNOY 모니터 스피커와 연호스튜디오 홈페이지가 띄워진 모니터, 태블릿 DAW, 키보드와 마우스">
-          <figcaption><span>02</span>데스크 측면 — TANNOY 모니터 스피커</figcaption>
+          <div class="pimg">
+            <img src="assets/studio-desk-side.jpg" width="1152" height="864" loading="lazy" decoding="async" alt="연호 스튜디오 레슨 데스크 측면 — TANNOY 모니터 스피커와 연호스튜디오 홈페이지가 띄워진 모니터, 태블릿 DAW, 키보드와 마우스">
+            <span class="vf vf-tl" aria-hidden="true"></span><span class="vf vf-tr" aria-hidden="true"></span><span class="vf vf-bl" aria-hidden="true"></span><span class="vf vf-br" aria-hidden="true"></span>
+          </div>
+          <figcaption><span class="mono">FIG.02</span> 데스크 측면 — TANNOY 모니터 스피커</figcaption>
         </figure>
         <figure>
-          <img src="assets/studio-guitar.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="연호 스튜디오 벽면에 걸린 어쿠스틱 기타 — 분홍빛 조명이 비치는 방음 패널 벽">
-          <figcaption><span>03</span>기타 영역 — 벽면에 걸린 어쿠스틱 기타</figcaption>
+          <div class="pimg">
+            <img src="assets/studio-guitar.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="연호 스튜디오 벽면에 걸린 어쿠스틱 기타 — 분홍빛 조명이 비치는 방음 패널 벽">
+            <span class="vf vf-tl" aria-hidden="true"></span><span class="vf vf-tr" aria-hidden="true"></span><span class="vf vf-bl" aria-hidden="true"></span><span class="vf vf-br" aria-hidden="true"></span>
+          </div>
+          <figcaption><span class="mono">FIG.03</span> 기타 영역 — 어쿠스틱 기타</figcaption>
         </figure>
         <figure>
-          <img src="assets/studio-practice.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="수강생 개인 연습실 — 흰 책상과 모니터 스피커, 태블릿·키보드, 사무용 의자">
-          <figcaption><span>04</span>수강생 개인 연습실</figcaption>
+          <div class="pimg">
+            <img src="assets/studio-practice.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="수강생 개인 연습실 — 흰 책상과 모니터 스피커, 태블릿·키보드, 사무용 의자">
+            <span class="vf vf-tl" aria-hidden="true"></span><span class="vf vf-tr" aria-hidden="true"></span><span class="vf vf-bl" aria-hidden="true"></span><span class="vf vf-br" aria-hidden="true"></span>
+          </div>
+          <figcaption><span class="mono">FIG.04</span> 수강생 개인 연습실</figcaption>
         </figure>
       </div>
     </div>
@@ -1518,13 +2247,6 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
             <ul class="curcheck"><li>레슨별 소리 피드백 녹음</li><li>다음 단계 연습 가이드 녹음</li></ul>
           </article>
         </div>
-        <h4 class="roadmap-title">단계별 성장 로드맵 <span>4 STEP</span></h4>
-        <ol class="stepline">
-          <li class="stepitem"><span class="sno">STEP 1</span><h4>공명 &amp; 믹스드 보이스</h4><p>원하는 음역대까지 선명하고 풍성한 소리를 스스로 컨트롤</p></li>
-          <li class="stepitem"><span class="sno">STEP 2</span><h4>다이내믹 &amp; 리듬</h4><p>여린 소리·중간 소리·강한 소리를 자유자재로 섞어 세련된 리듬감 구현</p></li>
-          <li class="stepitem"><span class="sno">STEP 3</span><h4>창법 &amp; 보컬 기교</h4><p>다듬어진 발성을 바탕으로 다양한 기교와 표현력 완성</p></li>
-          <li class="stepitem"><span class="sno">STEP 4</span><h4>실전 무대 &amp; 앨범 디렉팅</h4><p>음원 발매·버스킹·축가 등 목표에 맞춘 디테일한 연출과 실전 대비</p></li>
-        </ol>
       </div>
     </div>
   </section>
@@ -1533,24 +2255,32 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
   <section class="journal band-paper" id="demo" aria-labelledby="demo-title">
     <div class="chapter">
       <div>
-        <em>Technique</em>
+        <em>CH.09 · Technique</em>
         <h2 id="demo-title">말 대신, <span class="hl">직접 보여 드립니다.</span></h2>
       </div>
       <p>얼굴 근육과 입안 혀의 위치, 소리를 내는 순간을 직접 움직여 보여 드립니다. 눈으로 보고, 같은 자리에서 같이 해 봅니다.</p>
     </div>
     <div class="demogrid">
       <article class="democard">
-        <figure><img src="assets/demo-face.gif?v=20261222" width="400" height="528" decoding="async" alt="얼굴 근육의 움직임으로 발성 원리를 시범 보이는 장면"></figure>
-        <div>
-          <span class="kicker">DEMO 01 — 얼굴 근육</span>
+        <div class="dimg">
+          <img src="assets/demo-face.gif?v=20261222" width="400" height="528" decoding="async" alt="얼굴 근육의 움직임으로 발성 원리를 시범 보이는 장면">
+          <span class="vf vf-tl" aria-hidden="true"></span><span class="vf vf-tr" aria-hidden="true"></span><span class="vf vf-bl" aria-hidden="true"></span><span class="vf vf-br" aria-hidden="true"></span>
+          <span class="play mono">▶ DEMO</span>
+        </div>
+        <div class="dbody">
+          <span class="kicker mono">DEMO 01 — 얼굴 근육</span>
           <h3>얼굴 근육을, 직접 움직여 보여 드립니다.</h3>
           <p>소리를 크게 내도 목이 아프지 않은 턱 모양 — 막힌 곳을 손가락으로 짚어 드리듯, 같은 자리에서 같이 해 봅니다.</p>
         </div>
       </article>
       <article class="democard">
-        <figure><img src="assets/demo-tongue.gif?v=20261222" width="400" height="528" decoding="async" alt="입안 혀의 위치와 목 안쪽 공간을 컨트롤해 목 조임을 방지하는 연습을 시범 보이는 장면"></figure>
-        <div>
-          <span class="kicker">DEMO 02 — 혀의 위치</span>
+        <div class="dimg">
+          <img src="assets/demo-tongue.gif?v=20261222" width="400" height="528" decoding="async" alt="입안 혀의 위치와 목 안쪽 공간을 컨트롤해 목 조임을 방지하는 연습을 시범 보이는 장면">
+          <span class="vf vf-tl" aria-hidden="true"></span><span class="vf vf-tr" aria-hidden="true"></span><span class="vf vf-bl" aria-hidden="true"></span><span class="vf vf-br" aria-hidden="true"></span>
+          <span class="play mono">▶ DEMO</span>
+        </div>
+        <div class="dbody">
+          <span class="kicker mono">DEMO 02 — 혀의 위치</span>
           <h3>목 조임 방지 연습</h3>
           <p>바깥 근육뿐 아니라 입안 혀의 위치와 목 안쪽 공간을 컨트롤해 고음에서도 목이 조이지 않도록 잡는 시범입니다.</p>
         </div>
@@ -1853,8 +2583,11 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
 
       <div class="endbelow">
         <figure class="endfig">
-          <img src="assets/studio-corridor.jpg" width="1400" height="1589" loading="lazy" decoding="async" alt="연남동 연호 스튜디오의 어두운 복도와 무드등">
-          <figcaption><b>STUDIO · YEONNAM</b> — 연남동 3층, 복도 끝까지 이어지는 1:1 레슨룸과 개인 연습실</figcaption>
+          <div class="pimg">
+            <img src="assets/studio-corridor.jpg" width="1400" height="1589" loading="lazy" decoding="async" alt="연남동 연호 스튜디오의 어두운 복도와 무드등">
+            <span class="vf vf-tl" aria-hidden="true"></span><span class="vf vf-tr" aria-hidden="true"></span><span class="vf vf-bl" aria-hidden="true"></span><span class="vf vf-br" aria-hidden="true"></span>
+          </div>
+          <figcaption><b class="figk mono">FIG.06</b><b>STUDIO · YEONNAM</b> — 연남동 3층, 복도 끝까지 이어지는 1:1 레슨룸과 개인 연습실</figcaption>
         </figure>
         <div class="endextras">
           <p class="endnote">가장 간편한 상담 — <b>네이버 톡톡 1:1 문의</b>로 레슨 문의·무료 원포인트 교정 예약·궁금한 점을 편하게 남겨 주세요. 전화로는 레슨 문의와 무료 원포인트 교정 예약을 스튜디오 대표번호로 바로 받고, 카카오톡 오픈채팅으로도 1:1 상담을 받습니다.</p>
@@ -1864,6 +2597,7 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
       </div>
     </div>
   </section>
+
 
 </main>
 
@@ -1911,7 +2645,7 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
 (function(){
   var root=document.documentElement;
   var KEY='yh_site_theme';
-  var META={atelier:'#F3F0E7',violet:'#f3f0ff','dark-gold':'#0F0D12'};
+  var META={atelier:'#F3F0E7',violet:'#131218','dark-gold':'#0F0D12'};
   var buttons=Array.prototype.slice.call(document.querySelectorAll('.theme-opt'));
   var meta=document.querySelector('meta[name="theme-color"]');
   function apply(t,persist){
@@ -1955,5 +2689,83 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
   },true);
 })();
 </script>
+
+<!-- Hybrid 계기판 모션 — 스크롤 진행바 · dB 미터 · L R 볼륨 · (레코드·이퀄라이저·파형·눈금은 CSS) -->
+<script>
+(function(){
+  var reduce=false;
+  try{ reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
+  var docEl=document.documentElement;
+
+  /* 1) 상단 진행바 — 스크롤 위치 실시간 연동 (transform: scaleX) */
+  var prog=document.getElementById('scrollprogress');
+  var pfill=prog?prog.querySelector('i'):null;
+  var ticking=false;
+  function setProgress(){
+    ticking=false;
+    var max=Math.max(1, docEl.scrollHeight-window.innerHeight);
+    var y=window.pageYOffset||docEl.scrollTop||0;
+    var p=Math.max(0,Math.min(1,y/max));
+    if(pfill) pfill.style.transform='scaleX('+p.toFixed(4)+')';
+    if(prog) prog.setAttribute('aria-valuenow', String(Math.round(p*100)));
+    window.__yhMotion=window.__yhMotion||{}; window.__yhMotion.progress=p;
+  }
+  function onScroll(){ if(!ticking){ ticking=true; window.requestAnimationFrame(setProgress); } }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  setProgress();
+
+  /* 2) dB 미터 — 공기량·성량 막대 실시간 변동 */
+  var dbRows=[].slice.call(document.querySelectorAll('.dbrow'));
+  var dbState=dbRows.map(function(row){
+    return { el:row, fill:row.querySelector('.dbfill'), num:row.querySelector('.dbnum'),
+             base:parseFloat(row.getAttribute('data-base'))||70, amp:parseFloat(row.getAttribute('data-amp'))||5,
+             level:parseFloat(row.getAttribute('data-level'))||0.7, cur:parseFloat(row.getAttribute('data-level'))||0.7,
+             ph:Math.random()*Math.PI*2, sp:0.5+Math.random()*0.4 };
+  });
+  window.__yhMotion=window.__yhMotion||{}; window.__yhMotion.db=dbState.length;
+
+  /* 3) L R 볼륨 — 두 채널 레벨 */
+  var vols=[].slice.call(document.querySelectorAll('.vol-fill')).map(function(el,i){
+    return { el:el, base:i===0?0.72:0.63, cur:i===0?0.72:0.63, ph:i*1.7+0.4, sp:i===0?1.0:0.86 };
+  });
+
+  function clamp(v,a,b){ return Math.max(a,Math.min(b,v)); }
+  var running=false, last=0;
+  function frame(ts){
+    if(!running) return;
+    if(ts-last>=90){
+      var dt=Math.min(0.2,(ts-last)/1000); last=ts; var t=ts/1000;
+      for(var i=0;i<dbState.length;i++){
+        var d=dbState[i];
+        var n=Math.sin(t*d.sp*2.1+d.ph)*0.55 + Math.sin(t*d.sp*4.7+d.ph*1.9)*0.3 + Math.sin(t*d.sp*9.3+d.ph*0.7)*0.15;
+        var target=clamp(d.level + n*0.055, 0.08, 0.97);
+        d.cur+= (target-d.cur)*0.45;
+        var pct=Math.round(d.cur*100);
+        if(d.fill) d.fill.style.width=pct+'%';
+        if(d.num) d.num.textContent=String(Math.round(d.base + n*d.amp));
+      }
+      for(var k=0;k<vols.length;k++){
+        var v=vols[k];
+        var nv=Math.sin(t*v.sp*1.9+v.ph)*0.5 + Math.sin(t*v.sp*5.3+v.ph*2.3)*0.3 + Math.sin(t*v.sp*11.1+v.ph)*0.2;
+        var tv=clamp(v.base + nv*0.14, 0.16, 0.94);
+        v.cur+=(tv-v.cur)*0.4;
+        v.el.style.height=(v.cur*100).toFixed(1)+'%';
+      }
+    }
+    window.requestAnimationFrame(frame);
+  }
+  if(reduce){
+    dbState.forEach(function(d){ d.fill.style.width=Math.round(d.level*100)+'%'; d.num.textContent=String(d.base); });
+  } else {
+    running=true; window.requestAnimationFrame(frame);
+    document.addEventListener('visibilitychange',function(){
+      if(document.hidden){ running=false; }
+      else if(!running){ running=true; last=0; window.requestAnimationFrame(frame); }
+    });
+  }
+})();
+</script>
+
 </body>
 </html>
