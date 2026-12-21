@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7XZ3SWW7FK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-7XZ3SWW7FK');
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
@@ -16,5 +24,32 @@
 <a href="https://jsoulpa-source.github.io/soul/dance/?from=yeonhostudio">바로 이동하기</a>
 </div>
 <script>location.replace("https://jsoulpa-source.github.io/soul/dance/?from=yeonhostudio");</script>
+<!-- GA4 상담·유입 버튼 클릭 추적 (contact_click) -->
+<script>
+(function(){
+  function yhMethod(href){
+    if(/^tel:/i.test(href)) return 'phone';
+    try{
+      var h=new URL(href,location.href).hostname.toLowerCase();
+      if(/(^|\.)open\.kakao\.com$/.test(h)) return 'kakao';
+      if(/(^|\.)talk\.naver\.com$/.test(h)) return 'naver_talktalk';
+      if(/(^|\.)booking\.naver\.com$/.test(h)) return 'naver_booking';
+      if(/(^|\.)map\.naver\.com$/.test(h)||/(^|\.)naver\.me$/.test(h)) return 'naver_map';
+      if(/(^|\.)soomgo\.com$/.test(h)) return 'soomgo';
+      if(/(^|\.)kmong\.com$/.test(h)) return 'kmong';
+    }catch(e){}
+    return '';
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;
+    if(!a) return;
+    var href=a.getAttribute('href')||'';
+    var method=yhMethod(href);
+    if(!method||typeof gtag!=='function') return;
+    var text=(a.textContent||a.getAttribute('aria-label')||'').replace(/\s+/g,' ').trim().slice(0,100);
+    gtag('event','contact_click',{method:method,link_url:a.href||href,link_text:text,page_path:location.pathname});
+  },true);
+})();
+</script>
 </body>
 </html>
