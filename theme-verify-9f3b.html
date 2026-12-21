@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>컬러 모드 검증 뷰</title>
+<style>
+html,body{margin:0;padding:0;background:#1c1c1c}
+iframe{display:block;border:0;background:#fff}
+</style>
+</head>
+<body>
+<iframe id="stage" width="1280" height="900" src="/?v=20261221b" title="연호 스튜디오 홈페이지 검증 뷰"></iframe>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var w=parseInt(q.get('w')||'1280',10), h=parseInt(q.get('h')||'900',10);
+  var f=document.getElementById('stage');
+  if(w>0 && h>0){ f.width=w; f.height=h; }
+})();
+</script>
+</body>
+</html>
