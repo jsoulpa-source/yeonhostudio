@@ -611,12 +611,14 @@ h1 em{font-style:normal;color:var(--accent-text)}
 .trust-item.hot strong em{color:var(--hot-accent)}
 .trust-item.hot span b{color:var(--hot-ink)}
 .trust-item span b{color:var(--ink);font-weight:760}
-/* 신뢰 카드 2번 '등록·출원 특허' — 실제 등록특허증을 우측 하단에 은은한 워터마크로 녹임 */
+.trust-item.trust-career{justify-content:center;gap:10px}
+.trust-item.trust-free strong{font-size:clamp(19px,1.72vw,25px);letter-spacing:-.045em;line-height:1.3}
+/* 신뢰 카드 2번 '특허 등록·출원' — 실제 등록특허증을 우측에 은은하지만 또렷이 알아볼 수 있는 워터마크로 녹임 */
 .trust-item.trust-patent{position:relative;overflow:hidden;isolation:isolate}
-.trust-item.trust-patent::before{content:"";position:absolute;z-index:0;right:-6%;bottom:-8%;width:48%;height:118%;background:url("assets/patent-certificate.jpg") right bottom/auto 100% no-repeat;opacity:.15;transform:rotate(-6deg);transform-origin:100% 100%;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.35) 34%,rgba(0,0,0,.85) 70%,#000 100%);mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.35) 34%,rgba(0,0,0,.85) 70%,#000 100%)}
+.trust-item.trust-patent::before{content:"";position:absolute;z-index:0;right:-5%;top:-2%;width:56%;height:118%;background:url("assets/patent-certificate.jpg") right top/auto 100% no-repeat;opacity:.44;filter:contrast(1.12) saturate(1.02);transform:rotate(-5deg);transform-origin:100% 0%;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.14) 18%,rgba(0,0,0,.7) 44%,#000 78%);mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.14) 18%,rgba(0,0,0,.7) 44%,#000 78%)}
 .trust-item.trust-patent>strong,.trust-item.trust-patent>span{position:relative;z-index:1}
-html[data-theme="atelier"] .trust-item.trust-patent::before{opacity:.22;mix-blend-mode:multiply}
-html[data-theme="dark-gold"] .trust-item.trust-patent::before{opacity:.11}
+html[data-theme="atelier"] .trust-item.trust-patent::before{opacity:.58;mix-blend-mode:multiply}
+html[data-theme="dark-gold"] .trust-item.trust-patent::before{opacity:.34;filter:contrast(1.1) brightness(1.08)}
 /* 상담 섹션: 이미지가 아닌 텍스트·버튼 패널 상단으로 스크롤 앵커 */
 #contact-panel{scroll-margin-top:12px}
 
@@ -789,7 +791,7 @@ details[open]>summary{color:var(--accent-text)}
 .panelwide .kicker{margin-bottom:4px}
 .panelwide h3{font-size:clamp(26px,2.4vw,36px);font-weight:790;letter-spacing:-.05em;line-height:1.2}
 .panelwide .psub{color:var(--muted);margin-top:8px;font-size:16px}
-.curgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.curgrid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:22px}
 .curcard{background:var(--surface-2);border-radius:16px;padding:22px 24px}
 .curcard .ck{font-size:14px;font-weight:720;color:var(--accent-text)}
 .curcard h4{font-size:19px;font-weight:760;line-height:1.35;margin:4px 0 10px}
@@ -827,6 +829,7 @@ details[open]>summary{color:var(--accent-text)}
 .devtag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--mint-deep)}
 .appcard .adesc{color:var(--ink-soft);font-size:16.5px;line-height:1.7;margin-top:12px;max-width:60em}
 .appcard .adesc b{color:var(--ink)}
+.appcard .adesc .adesc-hl{font-weight:820;color:var(--ink);background:linear-gradient(transparent 58%,var(--highlight) 58%);padding:0 3px;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .appfoot{margin-top:16px;display:flex;align-items:center;gap:10px;font-weight:680;font-size:15.5px}
 
 /* ---------- reviews ---------- */
@@ -842,6 +845,15 @@ details[open]>summary{color:var(--accent-text)}
 .rating.hot .rk{color:var(--hot-accent)}
 .rating.hot .rv-num em{color:var(--hot-accent)}
 .rating.hot span.rs{color:var(--hot-sub)}
+.rating .rhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:3px}
+.rating .rgo{display:inline-flex;align-items:center;gap:3px;border:1.5px solid var(--accent-soft-border);background:var(--surface);color:var(--accent-text);border-radius:20px;padding:4px 10px;font-size:12.5px;font-weight:740;letter-spacing:-.02em;line-height:1.2;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
+.rating .rgo:hover{background:var(--accent-soft-hover);border-color:var(--accent-text);color:var(--accent-text)}
+.rating .rgo:focus-visible{outline:2.5px solid var(--focus-ring);outline-offset:2px}
+/* 누적 리뷰 820+ 가로 하이라이트 바 */
+.revtotal{display:flex;align-items:center;justify-content:space-between;gap:6px 24px;flex-wrap:wrap;background:var(--highlight);border-radius:16px;padding:16px 24px;margin-bottom:16px;color:var(--ink)}
+.revtotal strong{font-size:clamp(22px,2.3vw,30px);font-weight:850;letter-spacing:-.05em;line-height:1.15}
+.revtotal strong em{font-style:normal;color:var(--accent-text)}
+.revtotal span{font-size:14px;font-weight:620;color:var(--ink-soft);line-height:1.45}
 .revgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .rev{background:var(--surface);border:1px solid var(--line-soft);border-radius:18px;padding:22px 24px 20px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .rev.wide{grid-column:1/-1}
@@ -852,6 +864,7 @@ details[open]>summary{color:var(--accent-text)}
 .rev blockquote{font-size:16px;line-height:1.68;color:var(--ink-soft)}
 .rev blockquote p+p{margin-top:10px}
 .rev blockquote .pull{font-weight:650;color:var(--ink)}
+.rev blockquote strong{font-weight:760;color:var(--ink);background:linear-gradient(transparent 60%,var(--highlight) 60%);padding:0 2px;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .rev .who{font-size:14px;color:var(--muted);line-height:1.45}
 .rev .who b{color:var(--ink);font-size:15px;margin-right:6px}
 .rev .tags{display:flex;flex-wrap:wrap;gap:6px}
@@ -1017,9 +1030,10 @@ footer a:hover{color:var(--foot-link-hover)}
   .trust-item strong{font-size:clamp(24px,7.4vw,32px)}
   .trust-item span{font-size:12.5px}
   .trust-item.hot{box-shadow:4px 5px 0 var(--hot-shadow)}
-  .trust-item.trust-patent::before{right:-8%;bottom:-6%;width:42%;height:106%;opacity:.12}
-  html[data-theme="atelier"] .trust-item.trust-patent::before{opacity:.2}
-  html[data-theme="dark-gold"] .trust-item.trust-patent::before{opacity:.1}
+  .trust-item.trust-patent::before{right:-8%;bottom:-6%;width:46%;height:114%;opacity:.36}
+  html[data-theme="atelier"] .trust-item.trust-patent::before{opacity:.46}
+  html[data-theme="dark-gold"] .trust-item.trust-patent::before{opacity:.27}
+  .trust-item.trust-free strong{font-size:clamp(15px,4.3vw,18px);line-height:1.3}
   #contact-panel{scroll-margin-top:16px}
   .firstnote{margin-top:22px;padding:18px 16px 18px;border-radius:18px;box-shadow:5px 6px 0 var(--card-shadow)}
   .fn-title{font-size:22px;gap:7px}
@@ -1051,6 +1065,13 @@ footer a:hover{color:var(--foot-link-hover)}
   .curgrid{grid-template-columns:1fr}
   .cursplit{grid-template-columns:1fr}
   .ratings{grid-template-columns:1fr 1fr;gap:10px}
+  .rating{padding:14px 14px 13px;border-radius:14px}
+  .rating .rgo{padding:3px 8px;font-size:11.5px}
+  .rating .rv-num{font-size:clamp(24px,7.2vw,30px)}
+  .rating span.rs{font-size:12px}
+  .revtotal{padding:13px 16px;border-radius:14px;gap:4px 14px;margin-bottom:12px}
+  .revtotal strong{font-size:22px}
+  .revtotal span{font-size:12.5px}
   .rev{padding:18px 18px 16px}
   .end{padding:48px var(--space)}
   .end h2{font-size:30px}
@@ -1223,21 +1244,21 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
 
     <!-- 신뢰 팩트 배지 -->
     <div class="trust" role="list" aria-label="연호 스튜디오 신뢰 지표">
-      <div class="trust-item" role="listitem">
+      <div class="trust-item trust-career" role="listitem">
         <strong>17년<em>+</em></strong>
-        <span>경력 · 17년 이상 발성·소리 연구<br>17년 이상 보컬 레슨</span>
+        <span>보컬 레슨, 아티스트 매니지먼트</span>
       </div>
       <div class="trust-item trust-patent" role="listitem">
-        <strong>등록·출원 <em>특허</em></strong>
+        <strong>특허 <em class="nb">등록·출원</em></strong>
         <span>발성 훈련 보조 기구 등록특허 <span class="nb">제10-2519216호</span><br>발성 음향 분석 앱 특허 출원 <span class="nb">제10-2026-0263892호</span> (등록 전)</span>
       </div>
       <div class="trust-item hot" role="listitem">
         <strong>전국 1위<br><em>리뷰 수</em></strong>
         <span><b>숨고 보컬 레슨 리뷰 수 기준</b> <span class="nb">(2026.12 기준)</span><br><b>숨고 518+ · 네이버 210+ · 구글 51+ · 당근 43+</b><br>누적 820+ · 5.0</span>
       </div>
-      <div class="trust-item" role="listitem">
-        <strong>365일 <em>24시간</em></strong>
-        <span>연습실 무료 개방 · 수강생 전용<br>전용 연습 앱 운영 중</span>
+      <div class="trust-item trust-free" role="listitem">
+        <strong>연습실 무료 개방 및 전용 연습 앱 운영</strong>
+        <span>수강생 전용</span>
       </div>
     </div>
 
@@ -1246,7 +1267,7 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
       <div class="fn-head">
         <div class="fn-intro">
           <p class="fn-kicker">FREE · ONE-POINT CORRECTION</p>
-          <h2 class="fn-title"><span class="heart" aria-hidden="true">♥</span> <span class="big">무료 원포인트 교정</span> <small>30분 + 질의응답 (총 40~50분) · 등록 전 1회 무료</small></h2>
+          <h2 class="fn-title"><span class="heart" aria-hidden="true">♥</span> <span class="big">무료 원포인트 레슨은 어떻게?</span> <small>30분 + 질의응답 (총 40~50분) · 등록 전 1회 무료</small></h2>
           <p class="fn-lead">수강료를 내기 전에, 지금 목소리가 어디서 막히는지 직접 진단하고 해결 방법(솔루션)까지 받아 가세요.</p>
         </div>
         <a class="cta" href="#contact-panel">무료 원포인트 교정 신청 ↗</a>
@@ -1371,11 +1392,11 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
       <div>
         <p class="price-kicker">1:1 집중 맞춤 레슨</p>
         <p class="pricebig"><em>4회 25만 원</em><br><span class="small">1회 7만 원</span></p>
-        <p class="pdesc">한 사람의 목소리·습관·목표에 맞춰 커리큘럼을 짭니다. 50분 수업을 실전 노래와 발성 연습에 25분씩 나눠 씁니다.</p>
-        <div class="splitbar" role="img" aria-label="50분 수업 구성: 실전 노래 25분 + 맞춤 발성 25분">
+        <p class="pdesc">한 사람의 목소리·습관·목표에 맞춰 커리큘럼을 짭니다. 50분 수업을 가창 및 녹음과 발성 연습에 25분씩 나눠 씁니다.</p>
+        <div class="splitbar" role="img" aria-label="50분 수업 구성: 가창 및 녹음 25분 + 맞춤 발성 25분">
           <div class="splitbar-head"><span>50분 수업 구성</span><span>25′ + 25′</span></div>
           <div class="splitbar-track">
-            <span class="sb-seg sb-a"><b>실전 노래</b><i>25′</i></span>
+            <span class="sb-seg sb-a"><b>가창 및 녹음</b><i>25′</i></span>
             <span class="sb-seg sb-b"><b>맞춤 발성</b><i>25′</i></span>
           </div>
         </div>
@@ -1429,25 +1450,27 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
           <span class="kicker">COACHING</span>
           <h3>1:1 보컬 레슨</h3>
           <strong class="strong">1회 <em>7만 원</em> · 4회 <em>25만 원</em></strong>
-          <p class="desc">50분 수업을 실전 노래와 발성 연습에 25분씩 나눠 씁니다.</p>
+          <p class="desc">50분 수업을 가창 및 녹음과 발성 연습에 25분씩 나눠 씁니다.</p>
         </div>
         <details open>
           <summary><span>수업 구성과 수강 혜택 보기</span><i class="plus" aria-hidden="true"></i></summary>
           <div class="thread">
-            <h4>25분 실전 노래 + 25분 맞춤 발성</h4>
+            <h4>25분 가창 및 녹음 + 25분 맞춤 발성</h4>
             <ul class="dots">
-              <li><b>실전 노래 25분</b> — 음정·박자·강약부터 원곡 가수의 창법과 기교까지 집중 레슨</li>
+              <li><b>가창 및 녹음 25분</b> — 음정, 박자, 리듬, 쉼표, 원곡 가수의 창법과 기교까지 집중 레슨</li>
               <li><b>맞춤 발성 25분</b> — 그 노래를 편안하고 힘 있게 부르기 위해 필요한 공명강을 하나하나 익히고 믹스드 보이스로 연결</li>
               <li><b>수업 후 복습</b> — 레슨별 소리 피드백과 다음 단계 연습 가이드 녹음 제공, 수강생 전용 연습 앱(운영 중) 무료, 365일 연습실 무료 이용</li>
             </ul>
             <h4>이런 분이 오십니다</h4>
             <ul class="dots">
+              <li><b>프로 지향</b> — 가수 · 유튜버 · 개인 방송인 · 성우 · 입시·오디션 프로그램 지망생</li>
+              <li><b>취미로 제대로 배우고 싶은 직장인 및 학생</b></li>
+              <li><b>직업 특성상 목소리를 많이 쓰셔야 하는 분</b></li>
               <li><b>목이 금방 쉬는 분</b> · 고음이 안 올라가거나 저음이 안 나오는 분</li>
               <li><b>성대결절 · 성대 폴립</b>으로 소리가 힘든 분 — 발성 습관 점검</li>
               <li><b>음치 · 박치</b> 교정이 필요한 완전 초보</li>
-              <li>목 안 쉬고 완곡하게 부르고 싶은 분 · 입시·오디션·프로 지망생</li>
+              <li>목 안 쉬고 완곡하게 부르고 싶은 분</li>
               <li><b>결혼식 축가</b>를 준비하는 예비 신랑·신부 — 단기 속성</li>
-              <li>취미로 제대로 배우고 싶은 직장인</li>
             </ul>
             <p class="fine">※ 성대 질환이 의심되거나 진단을 받으셨다면 <b>이비인후과 진료와 치료가 먼저</b>입니다. 레슨은 진료·회복에 지장이 없는 범위에서 성대에 무리를 주던 발성 습관을 점검하고, 공명과 호흡을 쓰는 건강한 음성 사용을 훈련합니다.</p>
             <a class="cta" href="#contact-panel">수강 상담 신청 ↗</a>
@@ -1485,16 +1508,8 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
       <div class="panelwide" id="curriculum">
         <span class="kicker">LESSON STYLE</span>
         <h3>레슨 스타일 &amp; 수업 커리큘럼</h3>
-        <p class="psub">매 수업은 노래와 발성, 절반씩 진행합니다. 지금 필요한 소리를 바로 잡고, 단계별 로드맵을 따라 다음 목표까지 함께 갑니다.</p>
+        <p class="psub">매 수업은 가창 및 녹음과 발성, 절반씩 진행합니다. 지금 필요한 소리를 바로 잡고, 단계별 로드맵을 따라 다음 목표까지 함께 갑니다.</p>
         <div class="curgrid">
-          <article class="curcard">
-            <p class="ck">50분 수업 구성</p>
-            <h4>25분 실전 노래 + 25분 맞춤 발성</h4>
-            <div class="cursplit">
-              <div class="curhalf"><b>실전 노래 <span>25분</span></b><p>음정·박자·강약부터 원곡 가수의 창법과 기교까지 집중 레슨</p></div>
-              <div class="curhalf"><b>맞춤 발성 <span>25분</span></b><p>그 노래를 편안하고 힘 있게 부르기 위해 필요한 공명강을 하나하나 익히고 믹스드 보이스로 연결</p></div>
-            </div>
-          </article>
           <article class="curcard">
             <p class="ck">수업 후 복습 지원</p>
             <h4>레슨별 소리 피드백 &amp; 다음 단계 연습 가이드 직접 녹음 제공</h4>
@@ -1559,7 +1574,7 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
       <img class="appicon" src="assets/icon-512.png" width="118" height="118" loading="lazy" alt="연호 스튜디오 연습 앱 아이콘">
       <div>
         <h3>연호 스튜디오 <span class="devtag">운영 중</span></h3>
-        <p class="adesc">리듬과 박자를 잡는 훈련부터 음정·화음, 발성 연습까지 한 화면에서 이어집니다. 수업에서 배운 것을 집에서 그대로 반복할 수 있게 만든 <b>수강생 전용 훈련 도구</b>입니다. 소리의 공명 대역을 분석해 무엇을 얼마나 바꿀지 수치로 안내하는 이 분석·교정 방식은 <b>특허 출원(<span class="nb">제10-2026-0263892호</span>, 등록 전)</b>을 마쳤습니다.</p>
+        <p class="adesc">리듬과 박자를 잡는 훈련부터 음정·화음, 발성 연습까지 한 화면에서 이어집니다. <strong class="adesc-hl">수업에서 배운 것을 집에서 그대로 반복</strong>할 수 있게 만든 <b>수강생 전용 훈련 도구</b>입니다. 소리의 공명 대역을 분석해 무엇을 얼마나 바꿀지 수치로 안내하는 이 분석·교정 방식은 <b>특허 출원(<span class="nb">제10-2026-0263892호</span>, 등록 전)</b>을 마쳤습니다.</p>
         <div class="chips"><span>리듬·박자 훈련</span><span>음정·화음</span><span>발성 연습</span><span>매일 기록</span><span>설치 없이 브라우저</span></div>
         <p class="appfoot"><span aria-hidden="true">✓</span> 수강생 전용 연습 앱은 현재 운영 중입니다. 수강생에게 무료로 제공합니다.</p>
       </div>
@@ -1573,84 +1588,81 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
         <em>Voices</em>
         <h2 id="reviews-title">먼저 다닌 사람들이 남긴 말</h2>
       </div>
-      <p>상담 글보다 오래 남는 건, 수업을 듣고 나온 사람의 문장입니다. 숨고·당근·Google에 수강생이 직접 남긴 실제 후기와 네이버 블로그에 직접 쓴 축가 레슨 후기를 원문 그대로 옮겼습니다.</p>
+    </div>
+    <div class="revtotal" role="note" aria-label="숨고·네이버 플레이스·구글·당근·카카오맵 누적 리뷰 820+">
+      <strong>누적 리뷰 <em>820+</em></strong>
+      <span>숨고 · 네이버 플레이스 · 구글 · 당근 · 카카오맵 5개 채널 합산 (2026.12 기준)</span>
     </div>
     <div class="ratings" aria-label="플랫폼별 실제 후기 지표">
       <div class="rating">
-        <span class="rk">숨고</span>
+        <div class="rhead"><span class="rk">숨고</span><a class="rgo" href="https://soomgo.com/profile/users/2858596#reviews" target="_blank" rel="noopener noreferrer" aria-label="숨고 실제 후기 페이지로 바로 가기">바로 가기 <span aria-hidden="true">↗</span></a></div>
         <strong class="rv-num">5.0 <span class="small">· 518개+</span></strong>
         <span class="rs">숨고 보컬 레슨 리뷰 수 기준 전국 1위 (2026.12 기준)</span>
       </div>
       <div class="rating">
-        <span class="rk">당근</span>
-        <strong class="rv-num">5.0 <span class="small">· 43개</span></strong>
-        <span class="rs">당근 동네 후기 5.0 (43개)</span>
+        <div class="rhead"><span class="rk">네이버</span><a class="rgo" href="https://m.place.naver.com/place/1273551955/review/visitor" target="_blank" rel="noopener noreferrer" aria-label="네이버 플레이스 연호스튜디오 방문자(영수증) 리뷰로 바로 가기">바로 가기 <span aria-hidden="true">↗</span></a></div>
+        <strong class="rv-num">210 <span class="small">개+</span></strong>
+        <span class="rs">네이버 플레이스 방문자(영수증) 리뷰 147 · 블로그 리뷰 63 (2026.12 기준)</span>
       </div>
       <div class="rating">
-        <span class="rk">Google</span>
+        <div class="rhead"><span class="rk">Google</span><a class="rgo" href="https://share.google/PFbTiAA7LF1qyAWVW" target="_blank" rel="noopener noreferrer" aria-label="Google 실제 후기 페이지로 바로 가기">바로 가기 <span aria-hidden="true">↗</span></a></div>
         <strong class="rv-num">5.0 <span class="small">· 51개</span></strong>
         <span class="rs">구글 리뷰 5.0점 · 51개 (2026.12 기준)</span>
       </div>
-      <div class="rating hot">
-        <span class="rk">누적 리뷰</span>
-        <strong class="rv-num"><em>820+</em></strong>
-        <span class="rs">숨고·네이버 플레이스·구글·당근·카카오맵 누적 820+</span>
+      <div class="rating">
+        <div class="rhead"><span class="rk">당근</span><a class="rgo" href="https://www.daangn.com/kr/local-profile/hdx7btp5stbj/?referrer=share" target="_blank" rel="noopener noreferrer" aria-label="당근 실제 후기 페이지로 바로 가기">바로 가기 <span aria-hidden="true">↗</span></a></div>
+        <strong class="rv-num">5.0 <span class="small">· 43개</span></strong>
+        <span class="rs">당근 동네 후기 5.0 (43개)</span>
       </div>
     </div>
     <div class="revgrid">
         <article class="rev wide">
           <div class="rtop"><span class="stars" aria-hidden="true">★★★★★</span><span class="rate">5.0</span><span class="plat">네이버 블로그</span></div>
-          <blockquote><p>바탕화면 인체 구조도를 통해 소리나는 원리를 이해하기 쉽게 반복적으로 알려주시고, 보조기구 특허도 가지고 계신만큼 발성과 소리에 진심이십니다. (…) 쌤이랑 상의 끝에 [1절]은 영상 + 녹음으로 대체하고, [2절] 때 짠! 서프라이즈로 돌아서 마이크를 잡고 라이브를 하기로 했어요.</p><p class="pull">쌤도 신랑신부 축가는 못 해도 된다! 그냥 한다는 거 자체가 이미 성공이다!! 라는 마인드여서 준비하는 과정 동안 스트레스 받지 않고 즐겁게 배울 수 있었어요.</p></blockquote>
+          <blockquote><p>바탕화면 인체 구조도를 통해 <strong>소리나는 원리를 이해하기 쉽게 반복적으로 알려주시고</strong>, 보조기구 특허도 가지고 계신만큼 <strong>발성과 소리에 진심이십니다</strong>. (…) 쌤이랑 상의 끝에 [1절]은 영상 + 녹음으로 대체하고, [2절] 때 짠! 서프라이즈로 돌아서 마이크를 잡고 라이브를 하기로 했어요.</p><p class="pull">쌤도 신랑신부 축가는 못 해도 된다! 그냥 한다는 거 자체가 이미 성공이다!! 라는 마인드여서 <strong>준비하는 과정 동안 스트레스 받지 않고 즐겁게 배울 수 있었어요</strong>.</p></blockquote>
           <p class="who"><b>김** 님</b>네이버 블로그 후기 · 2026.04.01 · 신랑신부 셀프 축가</p>
           <ul class="tags" aria-label="후기 분류"><li>축가</li><li>2:1 커플 레슨</li><li>신랑신부</li></ul>
           <a class="src" href="https://m.blog.naver.com/amore0809/224236592491" target="_blank" rel="noopener noreferrer" aria-label="김** 님의 네이버 블로그 축가 레슨 후기 원문 보기">블로그 원문 보기 ↗</a>
         </article>
         <article class="rev">
           <div class="rtop"><span class="stars" aria-hidden="true">★★★★★</span><span class="rate">5.0</span><span class="plat">숨고</span></div>
-          <blockquote><p>오늘 무료 특강 받았습니다. 축가를 하게 되어서 배우려고 갔는데 선생님 인상 너무 좋으시고 계속 분위기도 재밌게 풀어주셔서 시간 가는 줄 몰랐어요. 고음이 잘 안됐는데 고음을 내기 위한 기초 발성을 후레쉬까지 켜서 직접 목 안을 보여주시며 열정적으로 가르쳐 주셔서 완전 쌩 일반인인 제가 쉽게 이해할 수 있었습니다. 앞으로 배울 나날들이 기대가 됩니다.</p></blockquote>
+          <blockquote><p>오늘 무료 특강 받았습니다. 축가를 하게 되어서 배우려고 갔는데 선생님 인상 너무 좋으시고 계속 분위기도 재밌게 풀어주셔서 시간 가는 줄 몰랐어요. <strong>고음이 잘 안됐는데 고음을 내기 위한 기초 발성을 후레쉬까지 켜서 직접 목 안을 보여주시며 열정적으로 가르쳐 주셔서</strong> 완전 쌩 일반인인 제가 <strong>쉽게 이해할 수 있었습니다</strong>. 앞으로 배울 나날들이 기대가 됩니다.</p></blockquote>
           <p class="who"><b>강**</b>보컬 레슨 · 1달 전</p>
           <ul class="tags" aria-label="후기 분류"><li>취미</li><li>20대</li><li>개인 레슨</li><li>경험과 노하우가 많아요</li><li>상담이 자세해요</li><li>실력이 향상됐어요</li><li>응대가 친절해요</li><li>포인트를 잘 짚어줘요</li></ul>
           <a class="src" href="https://soomgo.com/profile/users/2858596#reviews" target="_blank" rel="noopener noreferrer">숨고 실제 후기 확인 ↗</a>
         </article>
         <article class="rev">
           <div class="rtop"><span class="stars" aria-hidden="true">★★★★★</span><span class="rate">5.0</span><span class="plat">Google</span></div>
-          <blockquote><p>여러 보컬학원을 다녀봤지만 마냥 뜬구름잡는 소리같고 실력은 늘지않았는데 여기는 저의 발성과 호흡, 입모양 에서 문제점을 진단해주시고 그자리에서 원하는 소리를 바로 할 수 있게 해주셔서 여긴 찐이다! 하고 바로 등록하였습니다.재미와 열정가득하신데다가 시범도 바로바로 보여주시니 수업 따라가기가 너무 즐거웠습니다</p></blockquote>
+          <blockquote><p>여러 보컬학원을 다녀봤지만 마냥 뜬구름잡는 소리같고 실력은 늘지않았는데 <strong>여기는 저의 발성과 호흡, 입모양 에서 문제점을 진단해주시고 그자리에서 원하는 소리를 바로 할 수 있게 해주셔서</strong> 여긴 찐이다! 하고 <strong>바로 등록하였습니다</strong>.재미와 열정가득하신데다가 <strong>시범도 바로바로 보여주시니 수업 따라가기가 너무 즐거웠습니다</strong></p></blockquote>
           <p class="who"><b>킴**</b>Google 리뷰 · 2025.12.13</p>
           <a class="src" href="https://share.google/PFbTiAA7LF1qyAWVW" target="_blank" rel="noopener noreferrer">Google 실제 후기 확인 ↗</a>
         </article>
         <article class="rev">
           <div class="rtop"><span class="stars" aria-hidden="true">★★★★★</span><span class="rate">5.0</span><span class="plat">당근</span></div>
-          <blockquote><p>전 50대 아줌마구요~성가대생활이 5년째인데 너무너무 발성이 안되서 항상 고민이었어요~우연히 검색하다 집이 가까워서 한번 가보자했고 딱 두번 수업을 들었습니다~노래와 발성을 쌤이 따로 가르쳐 주시는데 그것도 너무 좋았고~오늘 집으로 걸어오며 유레카!!를 외쳤습니다. 콕 찝어 제게맞는 그리고 항상 뭔가 답답했던 노래를 트이게 해주셨습니다.처음으로 성악발성 비슷하게 해본것 같아요~ 저 처럼 답답한분들 꼭 가보시길 추천드립니다~♡</p></blockquote>
+          <blockquote><p>전 50대 아줌마구요~성가대생활이 5년째인데 너무너무 발성이 안되서 항상 고민이었어요~우연히 검색하다 집이 가까워서 한번 가보자했고 <strong>딱 두번 수업을 들었습니다</strong>~노래와 발성을 쌤이 따로 가르쳐 주시는데 그것도 너무 좋았고~<strong>오늘 집으로 걸어오며 유레카!!를 외쳤습니다</strong>. <strong>콕 찝어 제게맞는 그리고 항상 뭔가 답답했던 노래를 트이게 해주셨습니다</strong>.처음으로 성악발성 비슷하게 해본것 같아요~ 저 처럼 답답한분들 꼭 가보시길 추천드립니다~♡</p></blockquote>
           <p class="who"><b>레드앤***</b>당근 후기 · 연희동 · 성가대</p>
           <a class="src" href="https://www.daangn.com/kr/local-profile/hdx7btp5stbj/?referrer=share" target="_blank" rel="noopener noreferrer">당근 실제 후기 확인 ↗</a>
         </article>
         <article class="rev">
           <div class="rtop"><span class="stars" aria-hidden="true">★★★★★</span><span class="rate">5.0</span><span class="plat">숨고</span></div>
-          <blockquote><p>성대결절로 목 상태가 많이 안 좋아져서 보컬레슨을 받게 되었어요. 제 목 상태에 맞춰서 무리하지 않고 올바르게 소리 내는 방법을 꼼꼼하게 알려주셔서 좋았습니다. 혼자서는 몰랐던 잘못된 발성 습관도 알게 되었고, 목에 부담을 줄이는 방법도 배울 수 있었어요. 성대결절이나 목소리 문제로 고민하시는 분들께 추천드립니다!</p></blockquote>
+          <blockquote><p>성대결절로 목 상태가 많이 안 좋아져서 보컬레슨을 받게 되었어요. <strong>제 목 상태에 맞춰서 무리하지 않고 올바르게 소리 내는 방법을 꼼꼼하게 알려주셔서 좋았습니다</strong>. 혼자서는 몰랐던 잘못된 발성 습관도 알게 되었고, <strong>목에 부담을 줄이는 방법도 배울 수 있었어요</strong>. 성대결절이나 목소리 문제로 고민하시는 분들께 추천드립니다!</p></blockquote>
           <p class="who"><b>박**</b>보컬 레슨 · 1달 전</p>
           <ul class="tags" aria-label="후기 분류"><li>20대</li><li>개인 레슨</li><li>학원</li><li>경험과 노하우가 많아요</li><li>기초부터 가르쳐줘요</li><li>상담이 자세해요</li><li>응답이 빨라요</li><li>포인트를 잘 짚어줘요</li></ul>
           <a class="src" href="https://soomgo.com/profile/users/2858596#reviews" target="_blank" rel="noopener noreferrer">숨고 실제 후기 확인 ↗</a>
         </article>
         <article class="rev">
           <div class="rtop"><span class="stars" aria-hidden="true">★★★★★</span><span class="rate">5.0</span><span class="plat">Google</span></div>
-          <blockquote><p>선생님만의 비법과 오랜 내공이 담긴 설명이어서 이해가 잘 되고 신뢰가 가고 ,단순히 따라 하게 하는 수업이 아니라 소리가 나는 이유를 알게 해주는 방식이어서 다른 보컬 학원들과는 다르게 느껴져요. 연습할 때도 바로바로 체크하고 컨펌해 주셔서 혼자 헷갈릴 틈이 없어서 좋네요ㅠㅠ 보컬을 진짜 좋아하고 모든 걸 걸고 연습할 마음만 있다면 실력이 빠르게 오를겁니다.</p></blockquote>
+          <blockquote><p>선생님만의 비법과 오랜 내공이 담긴 설명이어서 이해가 잘 되고 신뢰가 가고 ,<strong>단순히 따라 하게 하는 수업이 아니라 소리가 나는 이유를 알게 해주는 방식이어서 다른 보컬 학원들과는 다르게 느껴져요</strong>. 연습할 때도 바로바로 체크하고 컨펌해 주셔서 혼자 헷갈릴 틈이 없어서 좋네요ㅠㅠ 보컬을 진짜 좋아하고 모든 걸 걸고 연습할 마음만 있다면 <strong>실력이 빠르게 오를겁니다</strong>.</p></blockquote>
           <p class="who"><b>결*</b>Google 리뷰</p>
           <a class="src" href="https://share.google/PFbTiAA7LF1qyAWVW" target="_blank" rel="noopener noreferrer">Google 실제 후기 확인 ↗</a>
         </article>
         <article class="rev">
           <div class="rtop"><span class="stars" aria-hidden="true">★★★★★</span><span class="rate">5.0</span><span class="plat">당근</span></div>
-          <blockquote><p>원데이클래스 신청해서 받아봤습니다. 제가 낯을 많이 가리는 성격이라 걱정했는데, 선생님이 너무 재미있으셔서 편하게 수업했네요ㅎㅎ! 이런 예체능 계열 클래스가 약간 추상적으로 설명할 거라는 막연한 생각이 있었는데, 실제 성대구조를 보여주시면서 일반인이 들어도 이해가 딱 가도록 구체적으로 설명해주셔서 너무 신기했습니다. 약간 과장보태서 소리를 평정하신 재야의 도사님 같으세요,,🧚🏼✨원데이클래스에 홀려서 정규로 등록하려고합니다🔥🔥 고민하지말고 원데이클래스 편하게 체험해보는 것 추천해요!</p></blockquote>
+          <blockquote><p>원데이클래스 신청해서 받아봤습니다. 제가 낯을 많이 가리는 성격이라 걱정했는데, 선생님이 너무 재미있으셔서 편하게 수업했네요ㅎㅎ! 이런 예체능 계열 클래스가 약간 추상적으로 설명할 거라는 막연한 생각이 있었는데, <strong>실제 성대구조를 보여주시면서 일반인이 들어도 이해가 딱 가도록 구체적으로 설명해주셔서 너무 신기했습니다</strong>. 약간 과장보태서 소리를 평정하신 재야의 도사님 같으세요,,🧚🏼✨<strong>원데이클래스에 홀려서 정규로 등록하려고합니다</strong>🔥🔥 고민하지말고 원데이클래스 편하게 체험해보는 것 추천해요!</p></blockquote>
           <p class="who"><b>꾸마**</b>당근 후기 · 연남동</p>
           <a class="src" href="https://www.daangn.com/kr/local-profile/hdx7btp5stbj/?referrer=share" target="_blank" rel="noopener noreferrer">당근 실제 후기 확인 ↗</a>
         </article>
     </div>
-    <div class="revlinks">
-      <a href="https://soomgo.com/profile/users/2858596#reviews" target="_blank" rel="noopener noreferrer">숨고 실제 후기 518개+ 보기 ↗</a>
-      <a href="https://www.daangn.com/kr/local-profile/hdx7btp5stbj/?referrer=share" target="_blank" rel="noopener noreferrer">당근 실제 후기 43개 보기 ↗</a>
-      <a href="https://share.google/PFbTiAA7LF1qyAWVW" target="_blank" rel="noopener noreferrer">Google 실제 후기 51개 보기 ↗</a>
-      <a href="https://blog.naver.com/PostList.naver?blogId=shoutleader&amp;categoryNo=11" target="_blank" rel="noopener noreferrer">네이버 블로그 후기 더 보기 →</a>
-    </div>
-    <p class="fine" style="margin-top:16px">※ 후기는 숨고·당근·Google·네이버 블로그에 수강생이 직접 남긴 원문을 가공 없이 그대로 옮겼습니다(축가 후기는 블로그 원문 일부 발췌, 가운데는 ‘(…)’로 줄임). 이름은 각 플랫폼에 표시된 공개 표기를 바탕으로 일부 글자만 남기고 별표(*)로 가렸습니다(숨고 강**·박**, Google·당근 프로필 이름, 블로그 김**). 각 후기의 ‘실제 후기 확인 / 원문 보기’를 누르면 원문 페이지로 새 창에서 이동합니다.</p>
+    <p class="fine" style="margin-top:16px">※ 후기는 숨고·당근·Google·네이버 블로그에 수강생이 직접 남긴 원문을 가공 없이 그대로 옮겼습니다(축가 후기는 블로그 원문 일부 발췌, 가운데는 ‘(…)’로 줄임). 이름은 각 플랫폼에 표시된 공개 표기를 바탕으로 일부 글자만 남기고 별표(*)로 가렸습니다(숨고 강**·박**, Google·당근 프로필 이름, 블로그 김**).</p>
   </section>
 
   <!-- ===================== COLUMN ===================== -->
@@ -1703,7 +1715,7 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
 <ol>
 <li><b>성대 대신 공명과 호흡으로 분산</b>: 연구개와 혀 앞쪽·혀 뒤쪽·턱 모양 컨트롤, 그리고 호흡 시 배 근육 사용법을 직접 시범으로 보여 드리며 성대에 쏠리던 부담을 덜어 줍니다.</li>
 <li><b>특허 기반 1:1 맞춤 교정</b>: 발성 훈련 보조 기구 등록특허(제10-2519216호)를 바탕으로, 17년 이상 소리를 연구하고 레슨해 온 노하우로 개인의 발성 습관을 원리부터 바로잡습니다.</li>
-<li><b>25분 실전 노래 + 25분 맞춤 발성 &amp; 복습 녹음</b>: 곡 안에서 막히는 지점을 바로 발성으로 풀고, 매 레슨 후 소리 피드백과 연습 가이드 녹음 파일을 보내 드려 집에서도 안전하게 복습할 수 있습니다.</li>
+<li><b>25분 가창 및 녹음 + 25분 맞춤 발성 &amp; 복습 녹음</b>: 곡 안에서 막히는 지점을 바로 발성으로 풀고, 매 레슨 후 소리 피드백과 연습 가이드 녹음 파일을 보내 드려 집에서도 안전하게 복습할 수 있습니다.</li>
 </ol>
 <p>무리한 고음이나 억지 힘 빼기가 아니라, 내 몸이 편하게 소리를 내는 구조를 찾고 싶다면 무료 원포인트 교정(30분 + 질의응답 · 총 40~50분)으로 현재 발성 상태부터 가볍게 점검해 보세요.</p>
 <p>📍 연호 스튜디오 (서울 마포구 연남동 · 홍대입구역 인근 · 주차 가능 · 온라인 레슨 가능)<br/>🌐 공식 홈페이지: https://www.yeonhostudio.com/<br/>📞 상담 문의: 02-337-1960</p>
@@ -1731,7 +1743,7 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
 <h4>■ 두 후기의 공통점</h4>
 <p>두 분 다 소리를 내는 방법을 새로 배웠다기보다, 왜 그 소리가 안 났는지를 알게 됐다고 말합니다. 상담에서 가장 먼저 하는 일도 그것입니다. 노래 한 소절을 듣고 지금 소리가 어디서 막히는지 짚은 뒤, 그 자리를 어떻게 열지 구체적으로 알려 드립니다. 두 분 모두 등록 전 무료 원포인트 교정(30분 + 질의응답 · 총 40~50분)에서 시작하셨습니다.</p>
 <p>연호 스튜디오는 17년 이상 소리와 발성을 연구해 왔고, 17년 이상 보컬 레슨을 해 왔습니다. 아티스트 매니지먼트 현장에서 쌓은 경험도 그 연구의 바탕입니다. 발성 훈련 보조 기구 등록특허(제10-2519216호)와 발성 분석 앱 특허 출원(제10-2026-0263892호)이 그 결과물입니다.</p>
-<p>레슨은 25분 실전 노래 + 25분 맞춤 발성 교정으로 진행하고, 레슨 후에는 그날의 소리 피드백과 연습 가이드 녹음 파일을 보내 드립니다. 수강생은 365일 연습실을 무료로 쓸 수 있습니다.</p>
+<p>레슨은 25분 가창 및 녹음 + 25분 맞춤 발성 교정으로 진행하고, 레슨 후에는 그날의 소리 피드백과 연습 가이드 녹음 파일을 보내 드립니다. 수강생은 365일 연습실을 무료로 쓸 수 있습니다.</p>
 <p>📍 서울 마포구 연남동(홍대입구역 3번 출구 도보 8분)<br/>🌐 https://www.yeonhostudio.com<br/>📞 02-337-1960</p>
             <a class="srclink" href="https://blog.naver.com/shoutleader/224521142282" target="_blank" rel="noopener noreferrer">네이버 블로그 원문 보기 ↗</a>
           </div>
@@ -1845,14 +1857,6 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
         </figure>
         <div class="endextras">
           <p class="endnote">가장 간편한 상담 — <b>네이버 톡톡 1:1 문의</b>로 레슨 문의·무료 원포인트 교정 예약·궁금한 점을 편하게 남겨 주세요. 전화로는 레슨 문의와 무료 원포인트 교정 예약을 스튜디오 대표번호로 바로 받고, 카카오톡 오픈채팅으로도 1:1 상담을 받습니다.</p>
-          <details class="dark" open>
-            <summary><span>등록 전 확인 — 1:1 무료 원포인트 교정</span><i class="plus" aria-hidden="true"></i></summary>
-            <div class="dbody">
-              <p><b>수강료를 내기 전에, 30분 + 질의응답(총 40~50분) 무료 원포인트 교정으로 지금 목소리가 어디서 막히는지 직접 진단하고 해결 방법(솔루션)까지 받아 가세요. 등록을 재촉하지 않습니다.</b></p>
-              <p>① 약 2분 · 고민과 목표 확인 ② 약 5분 · 현재 목소리 진단(목소리를 조금만 들어봐도 음역대·문제점·보완점 파악, 완곡 없이 한 소절만으로 충분, 공기량·성량 수치(dB) 체크 포함) ③ 약 5분 · 원포인트 솔루션 ④ 약 10분 · 가창 적용 ⑤ 약 5분 · 현장에서 변화 확인 ⑥ 약 3분 · 맞춤 연습 가이드 ⑦ 약 10~20분 · 질의응답 — 자세한 진행 순서는 페이지 위 <a href="#firstnote">‘무료 원포인트 교정’ 7단계 카드</a>에서 바로 확인하실 수 있습니다.</p>
-              <p>※ 변화의 정도와 체감 속도에는 개인차가 있습니다. 무료 원포인트 교정은 한 번의 체험 자리이며, 등록을 재촉하지 않습니다.</p>
-            </div>
-          </details>
           <p class="endnote">보조 채널 · <a href="https://naver.me/FzSE5UYm" target="_blank" rel="noopener noreferrer">네이버 플레이스</a> (위치·리뷰·길찾기)</p>
           <p class="endlinks">관련 안내 · <a href="patent.html">특허 안내(등록특허 제10-2519216호 · 특허 출원 제10-2026-0263892호)</a> | <a href="hongdae-vocal-guide.html">홍대·연남동 1:1 보컬 레슨 안내</a></p>
         </div>
