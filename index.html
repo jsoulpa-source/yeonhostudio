@@ -618,14 +618,6 @@ h1 em{font-style:normal;color:var(--accent-text)}
 .herobadge-bottom b .heart{color:var(--glass-heart)}
 .herobadge-bottom small{display:block;font-size:12px;font-weight:520;color:var(--glass-sub);letter-spacing:-.02em}
 
-/* 고민 키워드 흐름 띠 */
-.kwband{margin:28px calc(var(--space) * -1) 0;background:var(--surface);border-block:1px solid var(--line);overflow:hidden}
-.kwtrack{display:flex;width:max-content;animation:kwticker 42s linear infinite}
-.kwband:hover .kwtrack{animation-play-state:paused}
-.kwlist{display:flex;align-items:center;flex:none;margin:0;padding:0}
-.kwlist li{display:flex;align-items:center;white-space:nowrap;font-size:15.5px;font-weight:680;letter-spacing:-.03em;color:var(--ink)}
-.kwlist li::after{content:"✦";color:var(--accent-text);font-size:12px;margin:0 26px}
-@keyframes kwticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* ---------- 공통 섹션 ---------- */
 .journal{padding:84px var(--space)}
@@ -967,9 +959,6 @@ footer a:hover{color:var(--foot-link-hover)}
   .herobadge-bottom b{font-size:13px}
   .herobadge-bottom small{font-size:11px}
   .hb-bars{height:19px}
-  .kwband{margin-top:20px}
-  .kwlist li{font-size:14px}
-  .kwlist li::after{margin:0 18px}
   .journal{padding:52px var(--space)}
   .chapter{margin-bottom:24px}
   .chapter h2{font-size:30px}
@@ -1013,7 +1002,6 @@ footer a:hover{color:var(--foot-link-hover)}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .card figure img{transition:none}
-  .kwtrack{animation:none}
 }
 
 </style>
@@ -1088,18 +1076,6 @@ footer a:hover{color:var(--foot-link-hover)}
       <div class="trust-item" role="listitem">
         <strong>365일 <em>24시간</em></strong>
         <span>연습실 무료 개방 · 수강생 전용<br>전용 연습 앱 운영 중</span>
-      </div>
-    </div>
-
-    <!-- 고민 키워드 흐름 띠 -->
-    <div class="kwband" role="region" aria-label="상담에서 자주 듣는 고민 키워드">
-      <div class="kwtrack">
-        <ul class="kwlist">
-          <li>고음</li><li>저음</li><li>공명</li><li>믹스드 보이스</li><li>호흡</li><li>음치·박치 교정</li><li>건강한 음성 사용</li><li>결혼식 축가</li>
-        </ul>
-        <ul class="kwlist" aria-hidden="true">
-          <li>고음</li><li>저음</li><li>공명</li><li>믹스드 보이스</li><li>호흡</li><li>음치·박치 교정</li><li>건강한 음성 사용</li><li>결혼식 축가</li>
-        </ul>
       </div>
     </div>
 
