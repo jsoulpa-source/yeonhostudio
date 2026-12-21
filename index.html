@@ -322,7 +322,7 @@
           "name": "무료 원포인트 교정은 어떻게 진행되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "등록 전 1:1 무료 원포인트 교정은 30분 원포인트 교정 + 질의응답으로, 총 40~50분입니다. ① 약 5분 고민·목표 확인 ② 약 10분 노래 한 소절로 현재 목소리 진단(공기량·성량 수치 체크 포함) ③ 약 10분 원포인트 솔루션 — 연구개·혀·턱 위치와 호흡 쓰임을 직접 시범으로 보여 드리고 같은 자리에서 따라 해 보기 ④ 약 5분 같은 소절을 다시 불러 현장에서 변화를 직접 확인하고 연습 방향 정리 ⑤ 질의응답(약 10~20분) — 궁금한 점을 질문하고 답을 듣는 순서로 진행합니다. 변화의 정도와 체감에는 개인차가 있으며, 등록을 재촉하지 않습니다."
+            "text": "등록 전 1:1 무료 원포인트 교정은 30분 원포인트 교정 + 질의응답으로, 총 40~50분입니다. ① 약 2분 고민·목표 확인 ② 약 5분 현재 목소리 진단 — 목소리를 조금만 들어봐도 음역대와 문제점·보완점이 바로 나오기 때문에 완곡을 하실 필요가 없습니다. 부담 없이 한 소절만 들려주셔도 됩니다. 공기량·성량은 수치(dB)로도 함께 체크합니다. ③ 약 5분 원포인트 솔루션 — 연구개·혀·턱 위치와 호흡 쓰임을 직접 시범으로 보여 드리고 같은 자리에서 따라 해 보기 ④ 약 10분 가창 적용 — 방금 잡은 호흡·공명 감각을 준비해 오신 노래에 바로 입혀 보며 실제 곡 안에서 소리가 어떻게 연결되는지 맞춰 보기 ⑤ 약 5분 같은 소절을 다시 불러 현장에서 변화를 직접 확인 ⑥ 약 3분 맞춤 연습 가이드 — 본인이 목표로 하는 음역과 목소리에 맞춘 개인 연습법 제공 ⑦ 질의응답(약 10~20분) — 궁금한 점을 질문하고 답을 듣는 순서로 진행합니다. 변화의 정도와 체감에는 개인차가 있으며, 등록을 재촉하지 않습니다."
           }
         }
       ]
@@ -623,7 +623,7 @@ html[data-theme="dark-gold"] .trust-item.trust-patent::before{opacity:.11}
 /* 상담 섹션: 이미지가 아닌 텍스트·버튼 패널 상단으로 스크롤 앵커 */
 #contact-panel{scroll-margin-top:12px}
 
-/* 무료 원포인트 교정 — 5단계 카드 (기본 펼침) */
+/* 무료 원포인트 교정 — 7단계 카드 (기본 펼침) */
 .firstnote{margin-top:34px;background:var(--surface);border:1px solid var(--card-border);border-radius:22px;padding:26px 28px 24px;box-shadow:8px 10px 0 var(--card-shadow)}
 .fn-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 26px;flex-wrap:wrap}
 .fn-intro{flex:1 1 420px;min-width:0}
@@ -634,18 +634,20 @@ html[data-theme="dark-gold"] .trust-item.trust-patent::before{opacity:.11}
 .fn-title .big{color:var(--accent-text)}
 .fn-lead{margin-top:8px;font-size:15.5px;color:var(--muted);line-height:1.6;max-width:46em}
 .fn-head .cta{flex:none}
-.fn-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:20px}
-.fn-card{background:var(--surface-2);border:1px solid var(--surface-2-border);border-radius:16px;padding:16px 16px 17px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.fn-cards{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;margin-top:20px}
+.fn-card{grid-column:span 3;background:var(--surface-2);border:1px solid var(--surface-2-border);border-radius:16px;padding:16px 16px 17px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.fn-card:nth-child(n+5){grid-column:span 4}
 .fn-step{display:block;font-size:12.5px;font-weight:740;color:var(--muted);letter-spacing:-.01em;line-height:1.3}
 .fn-step b{color:var(--accent-text);font-weight:820;letter-spacing:.02em;margin-right:2px}
 .fn-card h3{font-size:17px;font-weight:780;letter-spacing:-.04em;line-height:1.3;color:var(--ink)}
 .fn-card p{font-size:14px;color:var(--muted);line-height:1.55}
 .firstnote .note{margin-top:18px;padding:13px 16px;border-radius:12px;background:var(--surface-2);border:1px solid var(--surface-2-border);color:var(--ink-soft);font-size:14.5px;line-height:1.6;font-weight:540}
 .fnflow{display:flex;gap:5px;margin-top:20px}
-.fnseg{flex:var(--g) 1 0;min-width:0;display:flex;flex-direction:column;gap:4px}
+.fnseg{flex:var(--g) 1 0;min-width:max-content;display:flex;flex-direction:column;gap:4px}
 .fnseg b{font-size:12px;font-weight:820;letter-spacing:.02em;line-height:1.1;color:var(--accent-text)}
 .fnseg i{font-style:normal;font-size:11.5px;font-weight:640;line-height:1.15;color:var(--muted);white-space:nowrap}
 .fnseg::after{content:"";display:block;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--flow-a),var(--flow-b))}
+.fnbreak{display:none}
 
 /* 히어로 사진 배지 */
 .herobadge{position:absolute;z-index:2;display:inline-flex;align-items:center;line-height:1.25;letter-spacing:-.02em}
@@ -979,7 +981,8 @@ footer a:hover{color:var(--foot-link-hover)}
 @media(max-width:1180px){
   .stgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .fn-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .fn-card:last-child:nth-child(odd){grid-column:auto}
+  .fn-card,.fn-card:nth-child(n+5){grid-column:auto}
+  .fn-card:last-child:nth-child(odd){grid-column:1/-1}
 }
 @media(max-width:980px){
   .hero{grid-template-columns:1fr;gap:30px}
@@ -1008,6 +1011,7 @@ footer a:hover{color:var(--foot-link-hover)}
   .end .infogrid{grid-template-columns:1fr 1fr}
   .appcard{grid-template-columns:1fr;padding:26px 22px}
   .fn-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fn-card,.fn-card:nth-child(n+5){grid-column:auto}
   .fn-card:last-child:nth-child(odd){grid-column:1/-1}
 }
 @media(max-width:700px){
@@ -1074,7 +1078,8 @@ footer a:hover{color:var(--foot-link-hover)}
   .sb-seg{min-height:50px;padding:10px 12px;border-radius:12px}
   .sb-seg b{font-size:14.5px}
   .sb-seg i{font-size:19px}
-  .fnflow{gap:3px;margin-top:16px}
+  .fnflow{flex-wrap:wrap;gap:0 3px;margin-top:16px}
+  .fnbreak{display:block;flex:0 0 100%;height:10px}
   .fnseg b{font-size:11px}
   .fnseg i{font-size:10.5px}
   .fnseg::after{height:6px}
@@ -1250,7 +1255,7 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
       </div>
     </div>
 
-    <!-- 무료 원포인트 교정 — 5단계 카드 (기본 펼침) -->
+    <!-- 무료 원포인트 교정 — 7단계 카드 (기본 펼침) -->
     <div class="firstnote" id="firstnote">
       <div class="fn-head">
         <div class="fn-intro">
@@ -1260,19 +1265,24 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
         </div>
         <a class="cta" href="#contact-panel">무료 원포인트 교정 신청 ↗</a>
       </div>
-      <div class="fnflow" role="img" aria-label="진행 흐름: 01 약 5분 → 02 약 10분 → 03 약 10분 → 04 약 5분 → 05 약 10~20분 (총 40~50분)">
-        <span class="fnseg" style="--g:5"><b>01</b><i>약 5분</i></span>
-        <span class="fnseg" style="--g:10"><b>02</b><i>약 10분</i></span>
-        <span class="fnseg" style="--g:10"><b>03</b><i>약 10분</i></span>
-        <span class="fnseg" style="--g:5"><b>04</b><i>약 5분</i></span>
-        <span class="fnseg" style="--g:15"><b>05</b><i>약 10~20분</i></span>
+      <div class="fnflow" role="img" aria-label="진행 흐름: 01 약 2분 → 02 약 5분 → 03 약 5분 → 04 약 10분 → 05 약 5분 → 06 약 3분 → 07 약 10~20분 (총 40~50분)">
+        <span class="fnseg" style="--g:2"><b>01</b><i>약 2분</i></span>
+        <span class="fnseg" style="--g:5"><b>02</b><i>약 5분</i></span>
+        <span class="fnseg" style="--g:5"><b>03</b><i>약 5분</i></span>
+        <span class="fnseg" style="--g:10"><b>04</b><i>약 10분</i></span>
+        <span class="fnbreak" aria-hidden="true"></span>
+        <span class="fnseg" style="--g:5"><b>05</b><i>약 5분</i></span>
+        <span class="fnseg" style="--g:3"><b>06</b><i>약 3분</i></span>
+        <span class="fnseg" style="--g:15"><b>07</b><i>약 10~20분</i></span>
       </div>
-      <ol class="fn-cards" aria-label="무료 원포인트 교정 진행 순서 5단계">
-        <li class="fn-card"><span class="fn-step"><b>01</b> · 약 5분</span><h3>고민과 목표 확인</h3><p>좋아하는 노래, 부르다 막히는 지점, 평소 목소리 고민을 먼저 여쭙습니다.</p></li>
-        <li class="fn-card"><span class="fn-step"><b>02</b> · 약 10분</span><h3>현재 목소리 진단</h3><p>노래 한 소절을 불러 보시면 호흡·공명·발성 습관이 어디서 막히는지 확인합니다. 공기량·성량은 수치(dB)로도 체크합니다.</p></li>
-        <li class="fn-card"><span class="fn-step"><b>03</b> · 약 10분</span><h3>원포인트 솔루션</h3><p>연구개·혀·턱의 위치와 호흡 쓰임을 직접 시범으로 보여 드리고, 같은 자리에서 따라 해 보며 막힌 지점을 하나 짚어 드립니다.</p></li>
-        <li class="fn-card"><span class="fn-step"><b>04</b> · 약 5분</span><h3>현장에서 변화 확인</h3><p>같은 소절을 다시 불러 보며, 목에 들리던 힘이 줄고 소리가 앞에서 울리는 등 달라진 점을 직접 듣고 비교해 보시게 됩니다. 앞으로의 연습 방향도 정리해 드립니다.</p></li>
-        <li class="fn-card"><span class="fn-step"><b>05</b> · 약 10~20분</span><h3>질의응답</h3><p>30분 원포인트 교정이 끝난 뒤, 궁금한 점을 자유롭게 질문하시면 하나씩 답해 드립니다. 교정에 질의응답을 더해 총 40~50분으로 진행합니다.</p></li>
+      <ol class="fn-cards" aria-label="무료 원포인트 교정 진행 순서 7단계">
+        <li class="fn-card"><span class="fn-step"><b>01</b> · 약 2분</span><h3>고민과 목표 확인</h3><p>좋아하는 노래, 부르다 막히는 지점, 평소 목소리 고민을 먼저 여쭙습니다.</p></li>
+        <li class="fn-card"><span class="fn-step"><b>02</b> · 약 5분</span><h3>현재 목소리 진단</h3><p>목소리를 조금만 들어봐도 음역대와 문제점·보완점이 바로 나오기 때문에 완곡을 하실 필요가 없습니다. 부담 없이 한 소절만 들려주셔도 됩니다. 공기량·성량은 수치(dB)로도 함께 체크합니다.</p></li>
+        <li class="fn-card"><span class="fn-step"><b>03</b> · 약 5분</span><h3>원포인트 솔루션</h3><p>연구개·혀·턱의 위치와 호흡 쓰임을 직접 시범으로 보여 드리고, 같은 자리에서 따라 해 보며 막힌 지점을 하나 짚어 드립니다.</p></li>
+        <li class="fn-card"><span class="fn-step"><b>04</b> · 약 10분</span><h3>가창 적용</h3><p>방금 잡은 호흡·공명 감각을 준비해 오신 노래에 바로 입혀 보며, 실제 곡 안에서 소리가 어떻게 연결되는지 맞춰 봅니다.</p></li>
+        <li class="fn-card"><span class="fn-step"><b>05</b> · 약 5분</span><h3>현장에서 변화 확인</h3><p>같은 소절을 다시 불러 보며, 목에 들리던 힘이 줄고 소리가 앞에서 울리는 등 달라진 점을 직접 듣고 비교해 보시게 됩니다.</p></li>
+        <li class="fn-card"><span class="fn-step"><b>06</b> · 약 3분</span><h3>맞춤 연습 가이드</h3><p>본인이 목표로 하는 음역과 목소리에 맞춘 개인 연습법을 제공해 드립니다.</p></li>
+        <li class="fn-card"><span class="fn-step"><b>07</b> · 약 10~20분</span><h3>질의응답</h3><p>30분 원포인트 교정이 끝난 뒤, 궁금한 점을 자유롭게 질문하시면 하나씩 답해 드립니다. 교정에 질의응답을 더해 총 40~50분으로 진행합니다.</p></li>
       </ol>
       <p class="note">※ 변화의 정도와 체감 속도에는 개인차가 있습니다. 무료 원포인트 교정은 한 번의 체험 자리이며, 등록을 재촉하지 않습니다.</p>
     </div>
@@ -1807,7 +1817,7 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
       </details>
       <details open>
         <summary><span><span class="q" aria-hidden="true">Q</span>무료 원포인트 교정은 어떻게 진행되나요?</span><i class="plus" aria-hidden="true"></i></summary>
-        <div class="ans">등록 전 1:1 무료 원포인트 교정은 <b>30분 원포인트 교정 + 질의응답(총 40~50분)</b>입니다. ① <b>약 5분 · 고민과 목표 확인</b> ② <b>약 10분 · 노래 한 소절로 현재 목소리 진단</b>(공기량·성량 등 수치 체크 포함) ③ <b>약 10분 · 원포인트 솔루션</b> — 연구개·혀·턱 위치와 호흡 쓰임을 직접 시범으로 보여 드리고 같은 자리에서 따라 해 보기 ④ <b>약 5분 · 현장에서 변화 확인</b> — 같은 소절을 다시 불러 달라진 점을 직접 듣고 비교해 보며 연습 방향 정리 ⑤ <b>질의응답(약 10~20분)</b> — 궁금한 점을 질문하고 답을 듣는 순서로 진행합니다. <b>변화의 정도와 체감에는 개인차가 있습니다.</b> 등록을 재촉하지 않습니다.</div>
+        <div class="ans">등록 전 1:1 무료 원포인트 교정은 <b>30분 원포인트 교정 + 질의응답(총 40~50분)</b>입니다. ① <b>약 2분 · 고민과 목표 확인</b> ② <b>약 5분 · 현재 목소리 진단</b> — 목소리를 조금만 들어봐도 음역대와 문제점·보완점이 바로 나오기 때문에 완곡을 하실 필요가 없습니다. 부담 없이 한 소절만 들려주셔도 됩니다. 공기량·성량은 수치(dB)로도 함께 체크합니다. ③ <b>약 5분 · 원포인트 솔루션</b> — 연구개·혀·턱 위치와 호흡 쓰임을 직접 시범으로 보여 드리고 같은 자리에서 따라 해 보기 ④ <b>약 10분 · 가창 적용</b> — 방금 잡은 호흡·공명 감각을 준비해 오신 노래에 바로 입혀 보며 실제 곡 안에서 소리가 어떻게 연결되는지 맞춰 보기 ⑤ <b>약 5분 · 현장에서 변화 확인</b> — 같은 소절을 다시 불러 달라진 점을 직접 듣고 비교해 보기 ⑥ <b>약 3분 · 맞춤 연습 가이드</b> — 본인이 목표로 하는 음역과 목소리에 맞춘 개인 연습법 제공 ⑦ <b>질의응답(약 10~20분)</b> — 궁금한 점을 질문하고 답을 듣는 순서로 진행합니다. <b>변화의 정도와 체감에는 개인차가 있습니다.</b> 등록을 재촉하지 않습니다.</div>
       </details>
     </div>
     <p class="related">관련 안내 · <a href="patent.html">특허 안내(등록특허 제10-2519216호 · 특허 출원 제10-2026-0263892호)</a> | <a href="hongdae-vocal-guide.html">홍대·연남동 1:1 보컬 레슨 안내</a></p>
@@ -1863,7 +1873,7 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
             <summary><span>등록 전 확인 — 1:1 무료 원포인트 교정</span><i class="plus" aria-hidden="true"></i></summary>
             <div class="dbody">
               <p><b>수강료를 내기 전에, 30분 + 질의응답(총 40~50분) 무료 원포인트 교정으로 지금 목소리가 어디서 막히는지 직접 진단하고 해결 방법(솔루션)까지 받아 가세요. 등록을 재촉하지 않습니다.</b></p>
-              <p>① 약 5분 · 고민과 목표 확인 ② 약 10분 · 현재 목소리 진단(공기량·성량 수치 체크 포함) ③ 약 10분 · 원포인트 솔루션 ④ 약 5분 · 현장에서 변화 확인 ⑤ 약 10~20분 · 질의응답 — 자세한 진행 순서는 페이지 위 <a href="#firstnote">‘무료 원포인트 교정’ 5단계 카드</a>에서 바로 확인하실 수 있습니다.</p>
+              <p>① 약 2분 · 고민과 목표 확인 ② 약 5분 · 현재 목소리 진단(목소리를 조금만 들어봐도 음역대·문제점·보완점 파악, 완곡 없이 한 소절만으로 충분, 공기량·성량 수치(dB) 체크 포함) ③ 약 5분 · 원포인트 솔루션 ④ 약 10분 · 가창 적용 ⑤ 약 5분 · 현장에서 변화 확인 ⑥ 약 3분 · 맞춤 연습 가이드 ⑦ 약 10~20분 · 질의응답 — 자세한 진행 순서는 페이지 위 <a href="#firstnote">‘무료 원포인트 교정’ 7단계 카드</a>에서 바로 확인하실 수 있습니다.</p>
               <p>※ 변화의 정도와 체감 속도에는 개인차가 있습니다. 무료 원포인트 교정은 한 번의 체험 자리이며, 등록을 재촉하지 않습니다.</p>
             </div>
           </details>
