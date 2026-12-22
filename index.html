@@ -314,7 +314,7 @@
           "name": "온라인(화상) 레슨도 가능한가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "네, 가능합니다. 서울을 벗어난 지방이나 해외에 계신 분도 1:1 실시간 화상(온라인) 레슨으로 연호 스튜디오의 커리큘럼을 그대로 받으실 수 있습니다. 25분 가창 및 녹음 + 25분 맞춤 발성의 수업 구성과 레슨별 소리 피드백·다음 단계 연습 가이드 녹음, 수강생 전용 연습 앱까지 오프라인 레슨과 같은 내용으로 진행합니다. 상담과 일정은 대표 전화 02-337-1960 또는 네이버 톡톡·카카오톡으로 문의해 주세요."
+            "text": "네, 지방·해외에서도 1:1 실시간 화상(온라인) 레슨으로 연호 스튜디오의 커리큘럼을 그대로 수강하고 있습니다. 25분 가창 및 녹음 + 25분 맞춤 발성의 수업 구성과 레슨별 소리 피드백·다음 단계 연습 가이드 녹음, 수강생 전용 연습 앱까지 오프라인 레슨과 같은 내용으로 진행합니다. 상담과 일정은 대표 전화 02-337-1960 또는 네이버 톡톡·카카오톡으로 문의해 주세요."
           }
         },
         {
@@ -659,7 +659,8 @@ li{list-style:none}
 .bar{display:flex;align-items:center;gap:14px;height:76px;padding-inline:var(--space)}
 .logo{display:inline-flex;align-items:center;font-size:27px;font-weight:820;letter-spacing:-1.4px;line-height:1;color:var(--ink);white-space:nowrap;margin-right:auto}
 .logo .logo-mark{width:42px;height:42px;margin-right:9px;flex:none;display:block;border-radius:11px;box-shadow:0 2px 6px rgba(24,20,60,.16)}
-.logo span{font-weight:480;margin-left:5px}
+.logo .logo-txt{display:inline-block;transform:translateY(-.085em)}
+.logo .logo-txt span{font-weight:480;margin-left:5px}
 .site-header nav{display:flex;align-items:center;gap:clamp(11px,1.35vw,24px);font-weight:570;font-size:15.5px;white-space:nowrap}
 .site-header nav a{padding:6px 0}
 .tel{font-weight:720;font-size:15px;letter-spacing:-.02em;white-space:nowrap}
@@ -733,12 +734,20 @@ h1 em{font-style:normal;color:var(--accent-text)}
 .trust-item span b{color:var(--ink);font-weight:760}
 .trust-item.trust-career{justify-content:center;gap:10px}
 .trust-item.trust-free strong{font-size:clamp(19px,1.72vw,25px);letter-spacing:-.045em;line-height:1.3}
-/* 신뢰 카드 1번 '특허 등록·출원' — 실제 등록특허증을 우측에 은은하지만 또렷이 알아볼 수 있는 워터마크로 녹임 */
-.trust-item.trust-patent{position:relative;overflow:hidden;isolation:isolate}
-.trust-item.trust-patent::before{content:"";position:absolute;z-index:0;right:-5%;top:-2%;width:56%;height:118%;background:url("assets/patent-certificate.jpg") right top/auto 100% no-repeat;opacity:.5;filter:contrast(1.4) saturate(1) brightness(1.06);mix-blend-mode:luminosity;transform:rotate(-5deg);transform-origin:100% 0%;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.14) 18%,rgba(0,0,0,.7) 44%,#000 78%);mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.14) 18%,rgba(0,0,0,.7) 44%,#000 78%)}
-.trust-item.trust-patent>strong,.trust-item.trust-patent>span{position:relative;z-index:1}
-html[data-theme="atelier"] .trust-item.trust-patent::before{opacity:.46;mix-blend-mode:luminosity}
-html[data-theme="dark-gold"] .trust-item.trust-patent::before{opacity:.32;mix-blend-mode:multiply;filter:contrast(1.1) brightness(1.02)}
+/* 신뢰 카드 1번 '특허 등록·출원' — 등록특허증의 상징(파란 리본 3줄기 · 금빛 원형 인장)만 남긴 미니멀 그래픽 */
+.trust-item.trust-patent{position:relative;overflow:hidden;isolation:isolate;--tp-rib-1:#365fd0;--tp-rib-2:#5a86f0;--tp-rib-3:#a6c2ff;--tp-seal-hi:#fff3c8;--tp-seal-mid:#efc868;--tp-seal-lo:#b5832d;--tp-seal-deep:#7c5a1e;--tp-seal-edge:#8a6524;--tp-seal-shadow:rgba(8,6,20,.45)}
+html[data-theme="atelier"] .trust-item.trust-patent{--tp-rib-1:#8fb3e2;--tp-rib-2:#b6d0f1;--tp-rib-3:#e4effc;--tp-seal-hi:#fff0bd;--tp-seal-mid:#eec86b;--tp-seal-lo:#b07f2c;--tp-seal-deep:#6e4a16;--tp-seal-edge:#6e4a16;--tp-seal-shadow:rgba(58,38,22,.42)}
+html[data-theme="dark-gold"] .trust-item.trust-patent{--tp-rib-1:#1f3c8c;--tp-rib-2:#3057b8;--tp-rib-3:#5d83d6;--tp-seal-hi:#fff6d9;--tp-seal-mid:#e3b045;--tp-seal-lo:#95610f;--tp-seal-deep:#5c390a;--tp-seal-edge:#5c390a;--tp-seal-shadow:rgba(70,42,6,.5)}
+.tp-art{position:absolute;inset:0;z-index:0;pointer-events:none}
+.tp-ribbon{position:absolute;top:0;right:0;width:98px;height:98px;display:block}
+.tp-ribbon polygon{fill:var(--tp-rib-1)}
+.tp-ribbon polygon:nth-child(2){fill:var(--tp-rib-2)}
+.tp-ribbon polygon:nth-child(3){fill:var(--tp-rib-3)}
+.tp-seal{position:absolute;right:9px;top:50%;transform:translateY(-50%);width:74px;height:74px;display:block;filter:drop-shadow(0 2px 5px var(--tp-seal-shadow))}
+.tp-seal .sg-hi{stop-color:var(--tp-seal-hi)}
+.tp-seal .sg-mid{stop-color:var(--tp-seal-mid)}
+.tp-seal .sg-lo{stop-color:var(--tp-seal-lo)}
+.trust-item.trust-patent>.tk,.trust-item.trust-patent>strong,.trust-item.trust-patent>span{position:relative;z-index:1}
 /* 상담 섹션: 이미지가 아닌 텍스트·버튼 패널 상단으로 스크롤 앵커 */
 #contact-panel{scroll-margin-top:12px}
 
@@ -754,7 +763,7 @@ html[data-theme="dark-gold"] .trust-item.trust-patent::before{opacity:.32;mix-bl
 .fn-lead{margin-top:8px;font-size:15.5px;color:var(--muted);line-height:1.6;max-width:46em}
 .fn-head .cta{flex:none}
 .fn-cards{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;margin-top:20px}
-.fn-card{grid-column:span 3;background:var(--surface-2);border:1px solid var(--surface-2-border);border-radius:16px;padding:16px 16px 17px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.fn-card{grid-column:span 3;background:var(--surface-2);border:1px solid var(--surface-2-border);border-radius:16px;padding:16px 16px 17px;min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:6px}
 .fn-card:nth-child(n+5){grid-column:span 4}
 .fn-step{display:block;font-size:12.5px;font-weight:740;color:var(--muted);letter-spacing:-.01em;line-height:1.3}
 .fn-step b{color:var(--accent-text);font-weight:820;letter-spacing:.02em;margin-right:2px}
@@ -1099,7 +1108,8 @@ footer{background:var(--foot);color:var(--foot-ink)}
 .fbar{display:flex;align-items:center;gap:22px 26px;flex-wrap:wrap;padding:30px var(--space);font-size:14.5px}
 .logo-foot{display:inline-flex;align-items:center;font-size:24px;font-weight:820;letter-spacing:-1.3px;line-height:1;color:var(--foot-ink);margin-right:auto}
 .logo-foot .logo-mark{width:36px;height:36px;margin-right:8px;flex:none;display:block;border-radius:10px}
-.logo-foot span{font-weight:480;margin-left:5px}
+.logo-foot .logo-txt{display:inline-block;transform:translateY(-.085em)}
+.logo-foot .logo-txt span{font-weight:480;margin-left:5px}
 footer a:hover{color:var(--foot-link-hover)}
 .fmeta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:0 var(--space) 22px;font-size:14px;color:var(--foot-muted);line-height:1.5}
 .fmeta p{margin:0}
@@ -1109,6 +1119,10 @@ footer a:hover{color:var(--foot-link-hover)}
 .flinks a{color:var(--foot-link)}
 
 /* ---------- responsive ---------- */
+@media(max-width:1239px){
+  .tp-ribbon{width:82px;height:82px}
+  .tp-seal{top:auto;bottom:4px;right:4px;transform:none;width:34px;height:34px}
+}
 @media(max-width:1180px){
   .stgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .fn-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -1118,6 +1132,8 @@ footer a:hover{color:var(--foot-link-hover)}
 @media(max-width:980px){
   .hero{grid-template-columns:1fr}
   .herofig img{aspect-ratio:1.44;object-position:50% 44%}
+  .tp-ribbon{width:98px;height:98px}
+  .tp-seal{top:50%;bottom:auto;right:9px;transform:translateY(-50%);width:74px;height:74px}
   .hero-figure-cap{display:none}
   .trust{grid-template-columns:repeat(2,minmax(0,1fr))}
   .chapter{display:block}
@@ -1154,9 +1170,8 @@ footer a:hover{color:var(--foot-link-hover)}
   .trust-item{padding:15px 15px 14px;min-height:112px;border-radius:14px}
   .trust-item strong{font-size:clamp(24px,7.4vw,32px)}
   .trust-item span{font-size:12.5px}
-  .trust-item.trust-patent::before{right:-8%;bottom:-6%;width:46%;height:114%;opacity:.42}
-  html[data-theme="atelier"] .trust-item.trust-patent::before{opacity:.36}
-  html[data-theme="dark-gold"] .trust-item.trust-patent::before{opacity:.24}
+  .tp-ribbon{width:66px;height:66px}
+  .tp-seal{top:auto;bottom:2px;right:2px;transform:none;width:32px;height:32px}
   .trust-item.trust-free strong{font-size:clamp(15px,4.3vw,18px);line-height:1.3}
   #contact-panel{scroll-margin-top:16px}
   .firstnote{margin-top:22px;padding:18px 16px 18px;border-radius:18px;box-shadow:5px 6px 0 var(--card-shadow)}
@@ -1221,6 +1236,8 @@ footer a:hover{color:var(--foot-link-hover)}
 @media(max-width:380px){
   .trust{grid-template-columns:1fr}
   .trust-item{min-height:0}
+  .tp-ribbon{width:86px;height:86px}
+  .tp-seal{width:48px;height:48px;bottom:6px;right:6px}
   .heroactions{gap:10px}
   .heroactions .cta{padding:14px 16px;font-size:15px}
   .heroactions .textlink{font-size:14.5px}
@@ -1715,7 +1732,7 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
 
 <header class="site-header" id="top">
   <div class="bar">
-    <a class="logo" href="#home" aria-label="연호 스튜디오 홈"><img class="logo-mark" src="assets/logo-mark.png?v=20261222" width="42" height="42" alt="" aria-hidden="true" decoding="async">yeonho<span>studio</span></a>
+    <a class="logo" href="#home" aria-label="연호 스튜디오 홈"><img class="logo-mark" src="assets/logo-mark.png?v=20261222b" width="42" height="42" alt="" aria-hidden="true" decoding="async"><span class="logo-txt">yeonho<span>studio</span></span></a>
     <nav id="site-nav" aria-label="주요 메뉴">
       <a href="#why">1위 이유</a>
       <a href="#strengths">강점</a>
@@ -1748,7 +1765,7 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
           </div>
         </div>
         <h1 id="hero-title">노래는 예술이며,<br><em>소리는 과학입니다.<svg class="h1wave" viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 10 C 40 2, 86 2, 120 8 S 190 14, 217 6"/></svg></em></h1>
-        <p class="hero-lead"><span class="kw-dream">마음속에 꿈꿔 오던,</span> 하지만 도전하기 힘들었던 곡을 골라 오세요. 정현호 트레이너가 <span class="kw">해부학·진동학</span>으로 연구한 소리 원리를 직접 시범으로 보여 드리고, 처음과 어떻게 달라졌는지 함께 들어 봅니다. 두루뭉술한 설명 대신, 얼굴 근육을 직접 움직여 보여 드립니다.</p>
+        <p class="hero-lead"><span class="kw-dream">마음속에 꿈꿔 오던,</span> 하지만 도전하기 힘들었던 곡을 골라 오세요. 정현호 트레이너가 <span class="kw">해부학 · 진동학</span>으로 연구한 소리 원리를 직접 시범으로 보여 드리고, 처음과 어떻게 달라졌는지 함께 들어 봅니다. 두루뭉술한 설명 대신, 얼굴 근육을 직접 움직여 보여 드립니다.</p>
         <div class="heroactions">
           <a class="cta" href="#contact-panel">무료 원포인트 교정 신청 ↗</a>
           <a class="textlink" href="#lessons">수강료 보기 ↓</a>
@@ -1797,6 +1814,10 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
     <!-- 신뢰 팩트 리드아웃 -->
     <div class="trust" role="list" aria-label="연호 스튜디오 신뢰 지표">
       <div class="trust-item trust-patent" role="listitem">
+        <div class="tp-art" aria-hidden="true">
+          <svg class="tp-ribbon" viewBox="0 0 120 120" preserveAspectRatio="xMaxYMin meet" focusable="false"><polygon points="96,0 110,0 120,10 120,24"/><polygon points="76,0 90,0 120,30 120,44"/><polygon points="56,0 70,0 120,50 120,64"/></svg>
+          <svg class="tp-seal" viewBox="0 0 100 100" focusable="false"><defs><radialGradient id="tpSealGold" cx="36%" cy="30%" r="78%"><stop offset="0" class="sg-hi"/><stop offset=".52" class="sg-mid"/><stop offset="1" class="sg-lo"/></radialGradient></defs><polygon points="50.00,2.00 54.21,7.21 59.36,2.92 62.48,8.85 68.37,5.65 70.27,12.08 76.67,10.09 77.28,16.76 83.94,16.06 83.24,22.72 89.91,23.33 87.92,29.73 94.35,31.63 91.15,37.52 97.08,40.64 92.79,45.79 98.00,50.00 92.79,54.21 97.08,59.36 91.15,62.48 94.35,68.37 87.92,70.27 89.91,76.67 83.24,77.28 83.94,83.94 77.28,83.24 76.67,89.91 70.27,87.92 68.37,94.35 62.48,91.15 59.36,97.08 54.21,92.79 50.00,98.00 45.79,92.79 40.64,97.08 37.52,91.15 31.63,94.35 29.73,87.92 23.33,89.91 22.72,83.24 16.06,83.94 16.76,77.28 10.09,76.67 12.08,70.27 5.65,68.37 8.85,62.48 2.92,59.36 7.21,54.21 2.00,50.00 7.21,45.79 2.92,40.64 8.85,37.52 5.65,31.63 12.08,29.73 10.09,23.33 16.76,22.72 16.06,16.06 22.72,16.76 23.33,10.09 29.73,12.08 31.63,5.65 37.52,8.85 40.64,2.92 45.79,7.21" fill="url(#tpSealGold)" stroke="var(--tp-seal-edge)" stroke-width="1.2" stroke-linejoin="round"/><circle cx="50" cy="50" r="37.5" fill="none" stroke="var(--tp-seal-edge)" stroke-width="1.5" opacity=".75"/><circle cx="50" cy="50" r="32" fill="none" stroke="var(--tp-seal-hi)" stroke-width="1.4" stroke-dasharray="1.1 3.9" opacity=".9"/><g fill="var(--tp-seal-deep)" opacity=".82"><ellipse cx="50" cy="38.5" rx="5.2" ry="9.6"/><ellipse cx="50" cy="38.5" rx="5.2" ry="9.6" transform="rotate(72 50 50)"/><ellipse cx="50" cy="38.5" rx="5.2" ry="9.6" transform="rotate(144 50 50)"/><ellipse cx="50" cy="38.5" rx="5.2" ry="9.6" transform="rotate(216 50 50)"/><ellipse cx="50" cy="38.5" rx="5.2" ry="9.6" transform="rotate(288 50 50)"/></g><circle cx="50" cy="50" r="5.2" fill="var(--tp-seal-hi)" stroke="var(--tp-seal-deep)" stroke-width="1"/></svg>
+        </div>
         <span class="tk mono">PATENT</span>
         <strong>특허 <em class="nb">등록·출원</em></strong>
         <span>발성 훈련 보조 기구 등록특허 <span class="nb">제10-2519216호</span><br>발성 음향 분석 앱 특허 출원 <span class="nb">제10-2026-0263892호</span> (등록 전)</span>
@@ -2004,7 +2025,7 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
         <li class="benefit"><b>등록 전 1:1 무료 원포인트 교정</b><span>30분 + 질의응답 (총 40~50분) · 수강료를 내기 전에 지금 목소리가 막힌 곳을 먼저 진단합니다.</span></li>
         <li class="benefit"><b>365일 연습실 무료 이용</b><span>레슨이 없는 날에도 개인 연습실을 마음껏 씁니다.</span></li>
         <li class="benefit"><b>전용 연습 앱 무료 제공 <span class="tag">운영 중</span></b><span>집에서 리듬·음정·화음·박자를 매일 훈련하는 「연호 스튜디오」.</span></li>
-        <li class="benefit"><b>1:1 실시간 화상(온라인) 레슨 가능 <span class="tag">전국·해외</span></b><span>지방·해외에서도 연호 스튜디오 그대로 수강할 수 있습니다.</span></li>
+        <li class="benefit"><b>1:1 실시간 화상(온라인) 레슨 운영 중 <span class="tag">전국·해외</span></b><span>지방·해외에서도 연호 스튜디오 그대로 수강하고 있습니다.</span></li>
       </ul>
     </div>
 
@@ -2467,7 +2488,7 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
       </details>
       <details>
         <summary><span><span class="q" aria-hidden="true">Q</span>온라인(화상) 레슨도 가능한가요?</span><i class="plus" aria-hidden="true"></i></summary>
-        <div class="ans">네, 가능합니다. 서울을 벗어난 지방이나 해외에 계신 분도 <b>1:1 실시간 화상(온라인) 레슨</b>으로 연호 스튜디오의 커리큘럼을 그대로 받으실 수 있습니다. 25분 가창 및 녹음 + 25분 맞춤 발성의 수업 구성과 <b>레슨별 소리 피드백·다음 단계 연습 가이드 녹음</b>, <b>수강생 전용 연습 앱</b>까지 오프라인 레슨과 같은 내용으로 진행합니다. 상담과 일정은 대표 전화 <a href="tel:02-337-1960">02-337-1960</a> 또는 네이버 톡톡·카카오톡으로 문의해 주세요.</div>
+        <div class="ans">네, 지방·해외에서도 <b>1:1 실시간 화상(온라인) 레슨</b>으로 연호 스튜디오의 커리큘럼을 그대로 수강하고 있습니다. 25분 가창 및 녹음 + 25분 맞춤 발성의 수업 구성과 <b>레슨별 소리 피드백·다음 단계 연습 가이드 녹음</b>, <b>수강생 전용 연습 앱</b>까지 오프라인 레슨과 같은 내용으로 진행합니다. 상담과 일정은 대표 전화 <a href="tel:02-337-1960">02-337-1960</a> 또는 네이버 톡톡·카카오톡으로 문의해 주세요.</div>
       </details>
       <details>
         <summary><span><span class="q" aria-hidden="true">Q</span>집에서도 연습할 수 있는 커리큘럼이나 도구가 있나요?</span><i class="plus" aria-hidden="true"></i></summary>
@@ -2554,7 +2575,7 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
 
 <footer>
   <div class="fbar">
-    <a class="logo-foot" href="#home" aria-label="연호 스튜디오 홈"><img class="logo-mark" src="assets/logo-mark.png?v=20261222" width="36" height="36" alt="" aria-hidden="true" decoding="async">yeonho<span>studio</span></a>
+    <a class="logo-foot" href="#home" aria-label="연호 스튜디오 홈"><img class="logo-mark" src="assets/logo-mark.png?v=20261222b" width="36" height="36" alt="" aria-hidden="true" decoding="async"><span class="logo-txt">yeonho<span>studio</span></span></a>
     <a href="tel:02-337-1960">대표 전화 02-337-1960</a>
     <a href="patent.html">특허 안내</a>
     <a href="#home">맨 위로 ↑</a>
