@@ -1683,6 +1683,14 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
   .steps{grid-template-columns:1fr}
 }
 
+/* 수강 안내 카드 → CH.09 발성 시범 경계: 이중 섹션 패딩으로 생기는 빈 여백을 줄임 */
+#lessons.journal{padding-bottom:36px}
+#demo.journal{padding-top:36px}
+@media(max-width:700px){
+  #lessons.journal{padding-bottom:22px}
+  #demo.journal{padding-top:22px}
+}
+
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .np-bars i,.ruler-marker,.ruler-scan,.eyebrow::before,.tl-dot{animation:none !important}
@@ -2225,7 +2233,7 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
         <em>Practice App</em>
         <h2 id="app-title">학원에 없는 날에도, 소리는 늘어납니다</h2>
       </div>
-      <p>수강생 전용으로 직접 만든 웹앱이라, 일반 노래방이나 연습 앱과 훈련의 목적이 다릅니다. <b>수강생 전용 연습 앱은 현재 운영 중입니다.</b></p>
+      <p>수강생 전용으로 직접 만든 앱이라, 단순히 따라 부르는 데 그치지 않고 실제 발성·박자·리듬 습관을 교정하는 데 집중합니다. <b>수강생 전용 연습 앱은 현재 운영 중입니다.</b></p>
     </div>
     <div class="appcard">
       <img class="appicon" src="assets/app-icon-navy.png?v=20261222" width="118" height="118" alt="연호 스튜디오 연습 앱 아이콘 — 딥 네이비 YH" decoding="async" fetchpriority="high">
