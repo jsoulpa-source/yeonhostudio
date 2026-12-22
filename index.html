@@ -23,7 +23,7 @@
 <link rel="canonical" href="https://www.yeonhostudio.com/">
 <link rel="sitemap" type="application/xml" href="https://www.yeonhostudio.com/sitemap.xml">
 <link rel="alternate" type="text/plain" href="https://www.yeonhostudio.com/llms.txt" title="llms.txt — AI용 사이트 요약">
-<meta name="theme-color" content="#131218">
+<meta name="theme-color" content="#F3F0FF">
 <meta name="format-detection" content="telephone=no">
 <meta name="geo.region" content="KR-11">
 <meta name="geo.placename" content="서울특별시 마포구 연남동">
@@ -393,78 +393,74 @@
    아뜰리에 = 밝은 갤러리 팔레트 · 다크 골드 = 차콜 × 샴페인 골드
    ============================================================ */
 :root{
-  /* 바이올렛 — Hybrid 퍼플 (다크 그레이 계기판) */
-  --violet:#7c4dfa; --violet-dark:#6338e0; --violet-soft:#1d1a2b; --violet-soft2:#262239;
-  --ink:#f2f1f8; --muted:#a7a4ba; --line:#2c2a38; --pink:#f28cb3; --paper:#131218;
-  --mint:#a5f3d4; --mint-deep:#35c79b; --night:#0e0d14; --foot:#0b0a10;
+  --violet:#5a38cf; --violet-dark:#4526ae; --violet-soft:#f3f0ff; --violet-soft2:#ebe4ff;
+  --ink:#201c35; --muted:#5d596f; --line:#dfdce8; --pink:#df395f; --paper:#fcfbf9;
+  --mint:#a9f0d2; --mint-deep:#1f7a58; --night:#242035; --foot:#181526;
   --space:max(6vw,(100vw - 1160px)/2);
   /* 의미 토큰 — 기본(바이올렛) */
-  --accent-text:#c4a9ff; --on-accent:#ffffff;
-  --ink-soft:#d3d0e2; --rule-strong:#c4a9ff;
-  --line-soft:#2e2b3c;
-  --surface:#1a1922; --surface-2:#211f2b; --surface-2-border:#343143;
-  --band:#17161e; --band-paper:#101017;
-  --hero-gradient:radial-gradient(900px 560px at 86% -2%, rgba(124,77,250,.30), transparent 62%), radial-gradient(700px 480px at 0% 46%, rgba(124,77,250,.08), transparent 60%), #131218;
-  --header-bg:#131218f0; --header-solid:#131218; --header-line:#262432; --header-shadow:0 16px 30px #00000066;
-  --focus-ring:#b79bff;
-  --highlight:#43317f; --highlight-strong:#5a44a8;
-  --card-border:#343143; --card-shadow:#07060c;
-  --img-bg:#1e1c28; --img-bg-2:#232130;
-  --chip-bg:#251f3d; --chip-ink:#d4c6ff; --chip-soft:#2a2348;
-  --tag-bg:#221e35; --tag-ink:#c9b8ff;
-  --mint-ink:#0c3b2c;
-  --solid-bg:#7c4dfa; --solid-ink:#ffffff; --solid-hover-bg:#6a3ef0; --solid-hover-ink:#ffffff;
-  --cta-bg:linear-gradient(180deg,#8e63ff 0%,#7c4dfa 46%,#6a3ef0 100%); --cta-hover:linear-gradient(180deg,#7c4dfa 0%,#6338e0 100%); --cta-shadow:0 12px 28px rgba(124,77,250,.34),inset 0 1px 0 rgba(255,255,255,.28);
-  --accent-soft-border:#5a44a8; --accent-soft-hover:#2f2850; --ghost-border:#4a4564;
-  --glass-bg:#0f0e17d9; --glass-ink:#ffffff; --glass-bar:#c4a9ff; --glass-heart:#ff9dbf; --glass-sub:#d9d4ee;
-  --why-shadow:#3c2f76; --star:#f4c152; --accent-dot:#a98cff; --logo-stroke:#c4a9ff;
-  --hot-bg:linear-gradient(135deg,#7a4ff0 0%,#6338e0 55%,#4b27c4 100%); --hot-border:#8f6bff; --hot-ink:#ffffff; --hot-accent:#ffe6a8; --hot-sub:#e6dcff; --hot-shadow:#2a1c66;
-  --night-ink:#f6f4ff; --night-body:#d8d3ee; --night-muted:#b9b3d6; --night-sub:#9a94ba;
-  --night-accent:#c9b2ff; --night-accent-2:#b79bff; --night-line:#ffffff2b; --night-line-2:#ffffff1f;
-  --night-figcap:#b7b1d4; --night-linkline:#c9b2ff66;
-  --ch-bg:#262138; --ch-ink:#e9e2ff; --ch-hover-bg:#f1edff; --ch-hover-ink:#1b1530; --ch-first-bg:#8b63ff; --ch-first-ink:#ffffff;
-  --foot-ink:#f2f1f8; --foot-muted:#a7a4ba; --foot-dim:#7e7a97; --foot-link:#d6d1ee; --foot-link-hover:#c4a9ff; --foot-logo:#c4a9ff;
-  --price-bg:linear-gradient(140deg,#2a2058 0%,#1e1938 55%,#1a1729 100%); --price-border:#4a3b8f; --price-shadow:#07060c;
-  --price-ink:#f6f4ff; --price-muted:#c9c3e6; --price-kicker:#c4a9ff;
-  --price-em:#ffffff; --price-em-bg:linear-gradient(transparent 68%,#7c4dfa 68%);
-  --price-benefit-line:#8b63ff; --price-tag-bg:#8b63ff; --price-tag-ink:#ffffff;
-  --price-ribbon:linear-gradient(90deg,#6f46e8 0%,#a78bff 50%,#6f46e8 100%);
-  --patent-bg:#1a1822; --patent-glow:#33295f; --patent-frame:#8b63ff; --patent-frame-bg:#1f1b33;
-  --switch-bg:#1a1922cc; --switch-border:#3a3550; --switch-ink:#c4a9ff; --switch-active-bg:#7c4dfa; --switch-active-ink:#ffffff; --switch-hover:#221e35;
-  --pb-a-bg:#7c4dfa; --pb-a-ink:#ffffff; --pb-b-bg:#e9dcff; --pb-b-ink:#2a1c6b;
-  --cb-bg:linear-gradient(135deg,#2b2160 0%,#1c1840 100%); --cb-ink:#ffffff; --cb-body:#d5cef2; --cb-label:#c9b2ff; --cb-em:#ffe6a8; --cb-line:#ffffff3d;
-  --cb-btn1-bg:#ffffff; --cb-btn1-ink:#221a4a; --cb-btn2-bg:#7c4dfa; --cb-btn2-ink:#ffffff; --cb-btn3-ink:#ffffff; --cb-btn3-border:#ffffff66;
-  --cb-hover1:#ece5ff; --cb-hover2:#9366ff; --cb-hover3:#ffffff1f; --cb-shadow:#05040c;
-
-  /* Hybrid 계기판(오디오 인스트루먼트) 토큰 — 바이올렛 */
-  --inst-panel:#1a1922;
-  --inst-panel-2:#21202b;
-  --inst-well:#121119;
-  --inst-well-dot:#ffffff14;
-  --inst-line:#2f2c3d;
-  --inst-ink:#f1f3f8;
-  --inst-muted:#a29fb8;
-  --inst-dim:#57546d;
-  --inst-accent:#a98cff;
-  --inst-accent-strong:#7c4dfa;
-  --inst-accent-ink:#ffffff;
-  --inst-accent-soft:rgba(124,77,250,.18);
-  --inst-warm:#e7d4ff;
-  --db-on:#e9e6f5;
-  --db-dim:#2b2938;
-  --eq-1:#a98cff; --eq-2:#8a6bf0; --eq-3:#7c6ba8;
-  --wave-in:#6d6a86; --wave-out:#a98cff;
-  --vinyl-1:#d8c9ff; --vinyl-2:#8d66f5; --vinyl-3:#4a2fb0; --vinyl-4:#241552; --vinyl-edge:#b9a0ff; --vinyl-glow:rgba(124,77,250,.35);
-  --label-bg-1:#fbf7ee; --label-bg-2:#efe3cf; --label-bg-3:#d9c4a2; --label-ink:#2a1c52;
-  --arm-1:#f2eff8; --arm-2:#a9a2c2; --arm-3:#4f4a66;
-  --scroll-track:#ffffff12; --scroll-fill:linear-gradient(90deg,#5b34d6,#a98cff); --scroll-glow:#7c4dfa;
-  --h1-grad:linear-gradient(100deg,#d9c9ff 0%,#a98cff 45%,#7c4dfa 100%);
+  --accent-text:#5a38cf; --on-accent:#fff;
+  --ink-soft:#403c55; --rule-strong:#201c35;
+  --line-soft:#ded6f4;
+  --surface:#fff; --surface-2:#f7f4ff; --surface-2-border:#e1d9f6;
+  --band:#f6f3ff; --band-paper:#fbfaf6;
+  --hero-gradient:linear-gradient(#f3f0ff,#f1eeff);
+  --header-bg:#f3f0fffa; --header-solid:#f3f0ff; --header-line:#e6e0f7; --header-shadow:0 16px 30px #1c154618;
+  --focus-ring:#b196ff;
+  --highlight:#d9ccff; --highlight-strong:#c9b9f5;
+  --card-border:#d6cdec; --card-shadow:#e7e0fb;
+  --img-bg:#e9e5fa; --img-bg-2:#ece8fb;
+  --chip-bg:#f1eefe; --chip-ink:#4a3a94; --chip-soft:#efeaff;
+  --tag-bg:#f5f2ff; --tag-ink:#57479a;
+  --mint-ink:#0f4d38;
+  --solid-bg:#201c35; --solid-ink:#fff; --solid-hover-bg:#4526ae; --solid-hover-ink:#fff;
+  --accent-soft-border:#c3b2f4; --accent-soft-hover:#e2d7ff; --ghost-border:#cfc6ea;
+  --glass-bg:#201c35d9; --glass-ink:#fff; --glass-bar:#c9b8ff; --glass-heart:#ff8fac; --glass-sub:#e4def6;
+  --why-shadow:#d9ccff; --star:#f0a400; --accent-dot:#8e75df; --logo-stroke:#6844ed;
+  --hot-bg:#201c35; --hot-border:#201c35; --hot-ink:#fff; --hot-accent:#a9f0d2; --hot-sub:#d5cfe8; --hot-shadow:#d3c5ff;
+  --night-ink:#fff; --night-body:#e0dcec; --night-muted:#d5cfe8; --night-sub:#bdb6d8;
+  --night-accent:#b9f6df; --night-accent-2:#a9f0d2; --night-line:#ffffff40; --night-line-2:#ffffff2e;
+  --night-figcap:#c9c2e4; --night-linkline:#b9f6df66;
+  --ch-bg:#e6ddff; --ch-ink:#201c35; --ch-hover-bg:#fff; --ch-hover-ink:#201c35; --ch-first-bg:#a9f0d2; --ch-first-ink:#201c35;
+  --foot-ink:#fff; --foot-muted:#bdb6d8; --foot-dim:#9d95be; --foot-link:#d9d2f2; --foot-link-hover:#cfc3fc; --foot-logo:#8d74f2;
+  --price-bg:#fff; --price-border:#d6cdec; --price-shadow:#e7e0fb;
+  --price-ink:#201c35; --price-muted:#5d596f; --price-kicker:#5a38cf;
+  --price-em:#5a38cf; --price-em-bg:linear-gradient(transparent 62%,#FFE49A 62%);
+  --price-benefit-line:#5a38cf; --price-tag-bg:#a9f0d2; --price-tag-ink:#0f4d38;
+  --price-ribbon:linear-gradient(90deg,#5a38cf 0%,#8a6ae8 48%,#E2B42E 100%);
+  --patent-bg:#fff; --patent-glow:#e7e0fb; --patent-frame:#5a38cf; --patent-frame-bg:#f3f0ff;
+  --switch-bg:#ffffffcc; --switch-border:#d6cdec; --switch-ink:#5d596f; --switch-active-bg:#5a38cf; --switch-active-ink:#fff; --switch-hover:#f3f0ff;
+  --pb-a-bg:#5a38cf; --pb-a-ink:#ffffff; --pb-b-bg:#a9f0d2; --pb-b-ink:#0f4d38;
+  --cb-bg:linear-gradient(135deg,#5a38cf 0%,#4526ae 100%); --cb-ink:#ffffff; --cb-body:#ebe4ff; --cb-label:#efeaff; --cb-em:#a9f0d2; --cb-line:#ffffff4a;
+  --cb-btn1-bg:#ffffff; --cb-btn1-ink:#201c35; --cb-btn2-bg:#201c35; --cb-btn2-ink:#ffffff; --cb-btn3-ink:#ffffff; --cb-btn3-border:#ffffff80;
+  --cb-hover1:#ebe4ff; --cb-hover2:#120f2a; --cb-hover3:#ffffff1f; --cb-shadow:#120c2e66;
+  /* Hybrid 계기판 토큰 — 바이올렛 & 화이트 (라이트) */
+  --cta-bg:linear-gradient(180deg,#7b5be8 0%,#5a38cf 48%,#4526ae 100%); --cta-hover:linear-gradient(180deg,#5a38cf 0%,#4526ae 100%); --cta-shadow:0 12px 26px rgba(90,56,207,.26),inset 0 1px 0 rgba(255,255,255,.24);
+  --inst-panel:#FFFFFF;
+  --inst-panel-2:#F7F5FC;
+  --inst-well:#F1EDFA;
+  --inst-well-dot:rgba(90,56,207,.12);
+  --inst-line:#DED6F4;
+  --inst-ink:#181523;
+  --inst-muted:#524B68;
+  --inst-dim:#B8B0D0;
+  --inst-accent:#5A38CF;
+  --inst-accent-strong:#6236E8;
+  --inst-accent-ink:#FFFFFF;
+  --inst-accent-soft:rgba(98,54,232,.10);
+  --inst-warm:#2B2250;
+  --db-on:#5A38CF;
+  --db-dim:#E4DDF5;
+  --eq-1:#5A38CF; --eq-2:#7C5CE6; --eq-3:#A99BE8;
+  --vol-low:#5A38CF; --vol-high:#9B7DF5; --vol-off:#E4DDF5; --eq-off:#ECE7F7; --eq-cap:#181523;
+  --wave-in:#938CAE;
+  --scroll-track:#E4DDF5; --scroll-fill:linear-gradient(90deg,#4B2BC7,#8E6DF0); --scroll-glow:rgba(90,56,207,.35);
+  --chap-fill:linear-gradient(90deg,#5A38CF,#8E6DF0); --chap-track:rgba(90,56,207,.18);
+  --h1-grad:linear-gradient(100deg,#3F2596 0%,#5A38CF 48%,#7C5CE6 100%);
   --vf-color:rgba(255,255,255,.94);
-  --play-bg:#7c4dfa; --play-ink:#ffffff;
+  --play-bg:#5A38CF; --play-ink:#ffffff;
   --play-lime:#c5f25b; --play-lime-ink:#14210a;
-  --np-bg:#0f0e17d9; --np-ink:#ffffff; --np-sub:#d9d4ee; --np-k:#c4a9ff; --np-bar-1:#a98cff; --np-bar-2:#7c4dfa;
-  --shadow-soft:0 24px 56px rgba(0,0,0,.42);
-  --shadow-tight:0 14px 30px rgba(0,0,0,.34);
+  --shadow-soft:0 18px 44px rgba(45,30,110,.12);
+
 }
 html[data-theme="atelier"]{
   /* 아뜰리에 — 원본 갤러리 그림 스포이드 실측 팔레트 */
@@ -529,17 +525,14 @@ html[data-theme="atelier"]{
   --db-on:#4E3B2A;
   --db-dim:#E3D9C6;
   --eq-1:#AF6444; --eq-2:#BC9359; --eq-3:#C4B49A;
-  --wave-in:#A69E86; --wave-out:#AF6444;
-  --vinyl-1:#FFC38A; --vinyl-2:#E07A3A; --vinyl-3:#B24F20; --vinyl-4:#5C240C; --vinyl-edge:#FFD9B0; --vinyl-glow:rgba(217,106,43,.26);
-  --label-bg-1:#FFFBF2; --label-bg-2:#F5EAD6; --label-bg-3:#E2CFAE; --label-ink:#3A2616;
-  --arm-1:#F5F2EC; --arm-2:#B6AD9E; --arm-3:#6A5F4F;
+  --vol-low:#AF6444; --vol-high:#D5BC48; --vol-off:#E3D9C6; --eq-off:#E7DECE; --eq-cap:#4E3B2A;
+  --wave-in:#A69E86;
   --scroll-track:#D6CEBB; --scroll-fill:linear-gradient(90deg,#AF6444,#D5BC48); --scroll-glow:#AF6444;
+  --chap-fill:linear-gradient(90deg,#AF6444,#D5BC48); --chap-track:rgba(175,100,68,.22);
   --h1-grad:linear-gradient(100deg,#C2551C 0%,#A9481A 45%,#8A3A12 100%);
   --vf-color:rgba(255,255,255,.95);
   --play-bg:#D5BC48; --play-ink:#2A1F07;
-  --np-bg:#3A2616eb; --np-ink:#FFF9F1; --np-sub:#EFE2D0; --np-k:#E8CF74; --np-bar-1:#E8CF74; --np-bar-2:#D5BC48;
   --shadow-soft:0 20px 44px rgba(74,50,31,.14);
-  --shadow-tight:0 12px 26px rgba(74,50,31,.12);
 }
 html[data-theme="dark-gold"]{
   --violet:#E5C882; --violet-dark:#D4AF63; --violet-soft:#18151C; --violet-soft2:#231E16;
@@ -599,17 +592,14 @@ html[data-theme="dark-gold"]{
   --db-on:#EFE6D2;
   --db-dim:#2A251E;
   --eq-1:#E5C882; --eq-2:#C9A968; --eq-3:#8B7649;
-  --wave-in:#8C8474; --wave-out:#E5C882;
-  --vinyl-1:#FFF0C4; --vinyl-2:#D9B261; --vinyl-3:#8F6C2E; --vinyl-4:#3D2C0E; --vinyl-edge:#F3DCA2; --vinyl-glow:rgba(229,200,130,.22);
-  --label-bg-1:#FBF6E8; --label-bg-2:#EFE2C6; --label-bg-3:#D8C391; --label-ink:#2A2210;
-  --arm-1:#F7F2E4; --arm-2:#C3B38C; --arm-3:#6A5A36;
+  --vol-low:#C9A968; --vol-high:#F7E7B9; --vol-off:#2A251E; --eq-off:#221E18; --eq-cap:#FFF6DC;
+  --wave-in:#8C8474;
   --scroll-track:#ffffff10; --scroll-fill:linear-gradient(90deg,#B8923F,#F7E7B9); --scroll-glow:#E5C882;
+  --chap-fill:linear-gradient(90deg,#B8923F,#F7E7B9); --chap-track:rgba(229,200,130,.16);
   --h1-grad:linear-gradient(100deg,#F7E7B9 0%,#E5C882 45%,#D4AF63 100%);
   --vf-color:rgba(255,255,255,.92);
   --play-bg:#E5C882; --play-ink:#17130E;
-  --np-bg:#0B0910d9; --np-ink:#F7F2E8; --np-sub:#CFC4AE; --np-k:#E5C882; --np-bar-1:#E5C882; --np-bar-2:#D4AF63;
   --shadow-soft:0 24px 56px rgba(0,0,0,.5);
-  --shadow-tight:0 14px 30px rgba(0,0,0,.4);
 }
 
 *{box-sizing:border-box}
@@ -657,12 +647,12 @@ li{list-style:none}
   .talk{padding:10px 14px;font-size:14px}
   .tel{display:none}
   .site-header nav{grid-template-columns:repeat(2,minmax(0,1fr))}
-  html{scroll-padding-top:74px}
+  html{scroll-padding-top:82px}
 }
 
 /* ---------- hero / lead ---------- */
 .lead{background:var(--hero-gradient);padding:44px var(--space) 40px}
-.hero{display:grid;grid-template-columns:1.02fr 1fr;align-items:center;gap:5%}
+.hero{display:grid;grid-template-columns:1fr;justify-items:center}
 .eyebrow{color:var(--accent-text);font-weight:700;font-size:16px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .hero-top{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
 .themeswitch{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:var(--switch-bg);border:1px solid var(--switch-border);max-width:100%;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 8px #0000000f}
@@ -686,7 +676,6 @@ h1 em{font-style:normal;color:var(--accent-text)}
 .ghost:hover{border-color:var(--accent-text);color:var(--accent-text)}
 .textlink{display:inline-flex;align-items:center;gap:4px;font-weight:650;border-bottom:1.5px solid transparent}
 .textlink:hover{border-color:var(--accent-text)}
-.heroside{display:flex;flex-direction:column;align-items:center;gap:14px}
 .whybtn{display:inline-flex;align-items:center;justify-content:center;gap:5px;line-height:1.3;padding:11px 22px;border-radius:30px;background:var(--violet-soft2);border:1.5px solid var(--accent-soft-border);color:var(--violet-dark);font-weight:700;font-size:15.5px;letter-spacing:-.02em;box-shadow:3px 4px 0 var(--why-shadow)}
 .whybtn:hover{background:var(--accent-soft-hover);border-color:var(--accent-text);color:var(--accent-text);box-shadow:3px 4px 0 var(--highlight-strong)}
 .herofig{position:relative}
@@ -750,6 +739,14 @@ html[data-theme="dark-gold"] .trust-item.trust-patent::before{opacity:.34;filter
 .herobadge-bottom b .heart{color:var(--glass-heart)}
 .herobadge-bottom small{display:block;font-size:12px;font-weight:520;color:var(--glass-sub);letter-spacing:-.02em}
 
+
+/* 04번 전용 앱 카드 — 딥 네이비 앱 아이콘 */
+.stitem.st-app .stapp-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.stitem.st-app .stapp-copy{display:flex;flex-direction:column;gap:8px;min-width:0}
+.stitem.st-app .stapp-icon{flex:none;display:block;width:84px;height:84px;border-radius:20px;object-fit:contain;filter:drop-shadow(0 10px 18px rgba(16,30,56,.24))}
+@media(max-width:700px){
+  .stitem.st-app .stapp-icon{width:72px;height:72px;border-radius:17px}
+}
 
 /* ---------- 공통 섹션 ---------- */
 .journal{padding:84px var(--space)}
@@ -917,7 +914,7 @@ details[open]>summary{color:var(--accent-text)}
 
 /* ---------- app ---------- */
 .appcard{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:start;background:var(--surface);border:1.5px solid var(--card-border);border-radius:22px;padding:34px 36px}
-.appicon{width:118px;height:118px;border-radius:26px;border:1px solid var(--card-border)}
+.appicon{width:118px;height:118px;border-radius:26px;border:0;background:transparent;filter:drop-shadow(0 10px 18px rgba(16,30,56,.22))}
 .appcard h3{font-size:clamp(26px,2.4vw,36px);font-weight:790;letter-spacing:-.05em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .devtag{display:inline-flex;align-items:center;gap:6px;background:var(--mint);color:var(--mint-ink);font-size:13.5px;font-weight:780;border-radius:24px;padding:4px 12px}
 .devtag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--mint-deep)}
@@ -1082,8 +1079,7 @@ footer a:hover{color:var(--foot-link-hover)}
   .fn-card:last-child:nth-child(odd){grid-column:1/-1}
 }
 @media(max-width:980px){
-  .hero{grid-template-columns:1fr;gap:30px}
-  .heroside{order:2}
+  .hero{grid-template-columns:1fr}
   .herofig img{aspect-ratio:1.44;object-position:50% 44%}
   .hero-figure-cap{display:none}
   .trust{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -1116,7 +1112,6 @@ footer a:hover{color:var(--foot-link-hover)}
   h1{font-size:clamp(34px,10vw,50px);margin:14px 0 16px}
   .hero-lead{font-size:16px;line-height:1.58}
   .heroactions{margin-top:20px;gap:16px}
-  .heroside{gap:12px}
   .whybtn{font-size:15px;padding:11px 16px;box-shadow:2px 3px 0 var(--why-shadow)}
   .trust{margin-top:24px;gap:10px}
   .trust-item{padding:15px 15px 14px;min-height:112px;border-radius:14px}
@@ -1288,29 +1283,33 @@ html[data-theme="atelier"] .revlinks a:hover{border-color:#5C9CA4;color:#2E6B73}
 .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;letter-spacing:.08em}
 
 /* ---------- 상단 스크롤 진행바 ---------- */
-.scrollprogress{position:fixed;left:0;right:0;top:0;height:4px;z-index:60;background:var(--scroll-track);pointer-events:none}
-.scrollprogress i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--scroll-fill);box-shadow:0 0 14px var(--scroll-glow);will-change:transform}
-.scrollprogress::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 15px,rgba(0,0,0,.35) 15px 16px);opacity:.35;pointer-events:none}
+.scrollprogress{position:fixed;left:0;right:0;top:0;height:4px;z-index:60;background:var(--scroll-track);pointer-events:none;overflow:hidden}
+.scrollprogress i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--scroll-fill);will-change:transform}
+/* 헤더 하단 8px 세그먼트 진행바 — 레퍼런스(16px 칸 · 8px 간격) */
+.chapterbar{position:relative;width:100%;height:8px;background:var(--chap-track);overflow:hidden;-webkit-mask-image:repeating-linear-gradient(90deg,#000 0 16px,transparent 16px 24px);mask-image:repeating-linear-gradient(90deg,#000 0 16px,transparent 16px 24px)}
+.chapterbar i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--chap-fill);will-change:transform}
 
 /* ---------- 헤더 보정 ---------- */
 .site-header{box-shadow:0 1px 0 var(--header-line)}
-.logo .logo-mark{box-shadow:0 2px 8px rgba(0,0,0,.28)}
+.logo .logo-mark{box-shadow:0 2px 8px rgba(24,20,60,.16)}
 .tel{color:var(--ink)}
 .site-header nav a{transition:color .15s}
 
 /* ---------- 히어로 ---------- */
-.lead{padding:34px var(--space) 44px}
-.hero{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);align-items:start;gap:34px 4.5%}
-.hero .opening{min-width:0}
+/* 히어로 — 계기판 제거 후 1열 센터 정렬 */
+.lead{padding:38px var(--space) 48px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:0}
+.hero .opening{width:100%;min-width:0;text-align:center}
+.hero .hero-top{width:100%;text-align:left}
 .eyebrow{font-size:13px;letter-spacing:.1em;text-transform:none;font-weight:700;color:var(--inst-accent)}
 .eyebrow::before{width:7px;height:7px;box-shadow:0 0 12px var(--inst-accent);background:var(--inst-accent);animation:livePulse 2s ease-in-out infinite}
-h1{font-size:clamp(42px,4.55vw,68px);letter-spacing:-.055em;margin:16px 0 18px;font-weight:820;line-height:1.1}
+h1{font-size:clamp(44px,5vw,74px);letter-spacing:-.055em;margin:26px auto 20px;font-weight:820;line-height:1.1}
 h1 em{font-style:normal;display:inline-block;position:relative;padding-bottom:12px;background:var(--h1-grad);-webkit-background-clip:text;background-clip:text;color:var(--accent-text);-webkit-text-fill-color:transparent}
 h1 .h1wave{position:absolute;left:2px;right:0;bottom:0;width:100%;height:13px;overflow:visible}
 h1 .h1wave path{fill:none;stroke:var(--inst-accent-strong);stroke-width:5;stroke-linecap:round;opacity:.9}
-.hero-lead{max-width:31em;font-size:clamp(16px,1.22vw,18.5px);line-height:1.72;color:var(--muted)}
+.hero-lead{max-width:38em;margin:0 auto;font-size:clamp(16px,1.22vw,18.5px);line-height:1.72;color:var(--muted)}
 .hero-lead strong,.hero-lead b{color:var(--ink)}
-.heroactions{margin-top:26px;gap:20px}
+.heroactions{margin-top:28px;gap:20px;justify-content:center}
 .cta{background:var(--cta-bg);box-shadow:var(--cta-shadow);font-weight:740;letter-spacing:-.02em;transition:background .18s,transform .18s,box-shadow .18s}
 .cta:hover{background:var(--cta-hover)}
 .cta:active{transform:translateY(1px)}
@@ -1318,61 +1317,10 @@ h1 .h1wave path{fill:none;stroke:var(--inst-accent-strong);stroke-width:5;stroke
 .textlink{padding-bottom:2px;border-bottom:1.5px solid transparent}
 .micronote{margin-top:14px;font-size:12.5px;letter-spacing:-.01em;color:var(--inst-muted);line-height:1.5}
 .micronote b{color:var(--inst-accent);font-weight:650}
+.hero .micronote{text-align:center}
+.hero .hero-lead .kw{white-space:nowrap}
 
-/* ---------- 바이닐 스테이지 ---------- */
-.heroside{display:flex;flex-direction:column;align-items:center;gap:16px;min-width:0}
-.vinylstage{position:relative;width:100%;max-width:470px;height:480px;flex:none}
-.vinylstage .rpm{position:absolute;left:6px;top:4px;z-index:3;font-size:11px;letter-spacing:.24em;color:var(--inst-accent);opacity:.95}
-.vinyl{position:absolute;left:50%;top:30px;width:404px;height:404px;margin-left:-202px;border-radius:50%;
-  background:radial-gradient(circle at 32% 26%,var(--vinyl-1) 0%,var(--vinyl-2) 28%,var(--vinyl-3) 62%,var(--vinyl-4) 100%);
-  box-shadow:0 30px 66px rgba(0,0,0,.48),0 0 110px var(--vinyl-glow),inset 0 0 0 2px var(--vinyl-edge),inset 0 0 0 8px rgba(10,4,30,.35)}
-.vinyl-rotor{position:absolute;inset:0;border-radius:50%;animation:vinylSpin 22s linear infinite;will-change:transform}
-.vinyl-rotor::before{content:"";position:absolute;inset:5px;border-radius:50%;
-  background:
-    repeating-radial-gradient(circle at 50% 50%,transparent 0 2.7px,rgba(8,3,24,.28) 2.7px 3.6px),
-    repeating-radial-gradient(circle at 50% 50%,transparent 0 17px,rgba(10,4,30,.24) 17px 18.4px,rgba(255,255,255,.07) 18.4px 19.4px,transparent 19.4px 36px);
-  opacity:.94}
-.vinyl-rotor::after{content:"";position:absolute;inset:0;border-radius:50%;
-  background:radial-gradient(circle at 50% 50%,transparent 0 36.5%,rgba(10,4,30,.42) 37%,transparent 38.5%,transparent 62%,rgba(255,255,255,.08) 63%,transparent 64%)}
-.vinyl-label{position:absolute;left:50%;top:50%;width:154px;height:154px;margin:-77px 0 0 -77px;border-radius:50%;overflow:hidden;
-  background:radial-gradient(circle at 38% 32%,var(--label-bg-1),var(--label-bg-2) 62%,var(--label-bg-3));
-  box-shadow:inset 0 0 0 1.5px rgba(20,10,40,.45),inset 0 0 0 6px rgba(255,255,255,.22);display:flex;flex-direction:column;align-items:center;justify-content:center}
-.vinyl-emblem{display:block;width:98px;height:auto;margin-top:9px;filter:drop-shadow(0 1px 1px rgba(20,10,40,.22))}
-.vinyl-name{display:block;margin-top:1px;font-size:10px;font-weight:820;letter-spacing:.02em;color:var(--label-ink);line-height:1}
-.labelring{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.labelring text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:9.6px;letter-spacing:2px;fill:var(--label-ink);opacity:.85}
-.vinyl-sheen{position:absolute;inset:0;border-radius:50%;pointer-events:none;mix-blend-mode:screen;
-  background:conic-gradient(from 205deg,transparent 0 7%,rgba(255,255,255,.20) 12%,transparent 20% 46%,rgba(255,255,255,.10) 53%,transparent 61% 86%,rgba(255,255,255,.17) 93%,transparent 100%)}
-.vinyl-sheen::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 22%,rgba(255,255,255,.22),transparent 42%)}
-
-.tonearm{position:absolute;right:-2px;top:-6px;width:158px;height:270px;z-index:4;pointer-events:none;transform-origin:84% 15%;animation:armSway 6.5s ease-in-out infinite alternate;filter:drop-shadow(0 10px 14px rgba(0,0,0,.4))}
-.tonearm .arm-shadow{stroke:#000;stroke-opacity:.25;stroke-width:9;stroke-linecap:round}
-.tonearm .arm-base{fill:var(--inst-panel-2);stroke:var(--inst-line);stroke-width:2}
-.tonearm .arm-base-in{fill:var(--inst-well);stroke:var(--inst-line);stroke-width:1.5}
-.tonearm .arm-pivot{fill:var(--arm-2)}
-.tonearm .arm-cw{stroke:var(--arm-3);stroke-width:13;stroke-linecap:round}
-.tonearm .arm-cw-hi{stroke:var(--arm-2);stroke-width:5;stroke-linecap:round;opacity:.65}
-.tonearm .arm-tube{stroke:var(--arm-2);stroke-width:9;stroke-linecap:round}
-.tonearm .arm-tube-hi{stroke:var(--arm-1);stroke-width:2.2;stroke-linecap:round;opacity:.75}
-.tonearm .arm-head{fill:var(--inst-panel);stroke:var(--arm-2);stroke-width:1.2}
-.tonearm .arm-head-cap{fill:var(--inst-accent-strong)}
-.tonearm .arm-stylus{stroke:var(--arm-1);stroke-width:3.2;stroke-linecap:round}
-.tonearm .arm-tip{fill:var(--inst-accent)}
-.tonearm .arm-tip-halo{fill:var(--inst-accent);opacity:.28;animation:tipPulse 1.8s ease-in-out infinite}
-
-.np{position:absolute;left:0;bottom:0;z-index:5;display:flex;align-items:center;gap:12px;max-width:100%;padding:11px 15px;border-radius:16px;border:1px solid var(--inst-line);background:var(--np-bg);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:var(--shadow-tight)}
-.np-bars{display:flex;align-items:flex-end;gap:3px;height:26px;flex:none}
-.np-bars i{display:block;width:3px;border-radius:2px;background:linear-gradient(180deg,var(--np-bar-1),var(--np-bar-2));transform-origin:50% 100%;animation:barPulse .9s ease-in-out infinite alternate}
-.np-k{font-size:9.5px;letter-spacing:.16em;color:var(--np-k)}
-.np-t{font-size:13.5px;font-weight:760;color:var(--np-ink);margin-top:2px;letter-spacing:-.02em}
-.np-s{font-size:11px;color:var(--np-sub);margin-top:1px}
-
-/* ---------- SIGNAL MONITOR · dB 미터 ---------- */
-.monitor{width:100%;max-width:470px;background:linear-gradient(180deg,var(--inst-panel-2),var(--inst-panel));border:1px solid var(--inst-line);border-radius:18px;padding:13px 16px 13px;box-shadow:var(--shadow-soft)}
-.mon-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
-.mon-head .t{font-size:10.5px;letter-spacing:.16em;color:var(--inst-muted)}
-.live{display:inline-flex;align-items:center;gap:6px;font-size:10px;letter-spacing:.16em;color:var(--inst-accent);white-space:nowrap}
-.live i{display:block;width:6px;height:6px;border-radius:50%;background:var(--inst-accent);box-shadow:0 0 10px var(--inst-accent);animation:livePulse 1.6s ease-in-out infinite}
+/* ---------- dB 미터 (WHY 카드 02) ---------- */
 .well{border-radius:12px;border:1px solid var(--inst-line);background-color:var(--inst-well);background-image:radial-gradient(var(--inst-well-dot) 1px,transparent 1.25px);background-size:14px 14px;padding:11px 13px;line-height:0}
 .well>.dbtable{line-height:1.3}
 .dbtable{display:flex;flex-direction:column;gap:11px}
@@ -1386,8 +1334,16 @@ h1 .h1wave path{fill:none;stroke:var(--inst-accent-strong);stroke-width:5;stroke
 .dbmeta b{color:var(--inst-ink);font-weight:700}
 .dbtick{display:flex;justify-content:space-between;padding:9px 2px 0 52px;font-size:9px;letter-spacing:.1em;color:var(--inst-dim);line-height:1}
 
+/* ---------- NOW PLAYING — 히어로 아래 · FIG.01 바로 위 ---------- */
+.np{display:inline-flex;align-items:center;gap:12px;max-width:100%;margin-top:26px;padding:11px 16px;border-radius:16px;border:1px solid var(--inst-line);background:linear-gradient(180deg,var(--inst-panel-2),var(--inst-panel));box-shadow:var(--shadow-soft);text-align:left}
+.np-bars{display:flex;align-items:flex-end;gap:3px;height:26px;flex:none}
+.np-bars i{display:block;width:3px;border-radius:2px;background:linear-gradient(180deg,var(--inst-accent),var(--inst-accent-strong));transform-origin:50% 100%;animation:barPulse .9s ease-in-out infinite alternate}
+.np-k{font-size:9.5px;letter-spacing:.16em;color:var(--inst-accent)}
+.np-t{font-size:13.5px;font-weight:760;color:var(--inst-ink);margin-top:2px;letter-spacing:-.02em}
+.np-s{font-size:11px;color:var(--inst-muted);margin-top:1px}
+
 /* ---------- FIG.01 FIGCARD · 뷰파인더 · L R · SPECTRUM ---------- */
-.figcard{position:relative;margin:30px 0 0;background:linear-gradient(180deg,var(--inst-panel-2),var(--inst-panel));border:1px solid var(--inst-line);border-radius:24px;padding:18px 22px 20px;box-shadow:var(--shadow-soft)}
+.figcard{position:relative;margin:18px 0 0;background:linear-gradient(180deg,var(--inst-panel-2),var(--inst-panel));border:1px solid var(--inst-line);border-radius:24px;padding:18px 22px 20px;box-shadow:var(--shadow-soft)}
 .fig-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;font-size:12px;letter-spacing:.18em;color:var(--inst-accent)}
 .fig-top .r{letter-spacing:.3em}
 .fig-body{display:flex;gap:16px;align-items:stretch}
@@ -1407,28 +1363,35 @@ h1 .h1wave path{fill:none;stroke:var(--inst-accent-strong);stroke-width:5;stroke
 .figphoto .herobadge-bottom b{font-size:13px}
 .figphoto .herobadge-bottom small{font-size:11px}
 
-/* L R 볼륨 미터 */
-.volwrap{display:flex;gap:8px;flex:none;width:50px;padding:2px 0}
-.volmeter{position:relative;flex:1;border-radius:5px;overflow:hidden;background:repeating-linear-gradient(180deg,var(--db-dim) 0 6px,transparent 6px 10px) left bottom/100% auto repeat-y}
-.vol-fill{position:absolute;left:0;right:0;bottom:0;height:70%;background:repeating-linear-gradient(180deg,var(--inst-accent-strong) 0 6px,transparent 6px 10px) left bottom/100% auto repeat-y;transition:height .16s linear;will-change:height}
-.vol-fill::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--inst-warm);opacity:.95}
+/* L R 볼륨 미터 — 고정 LED 칸(40칸) 아래부터 점등 (레퍼런스 목업 05 비율) */
+.volwrap{display:flex;align-items:stretch;justify-content:center;gap:10px;flex:none;width:56px;padding:0}
+.volcol{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0}
+.vol-lbl{display:block;width:100%;text-align:center;font-size:10.5px;line-height:1;letter-spacing:.12em;color:var(--inst-accent)}
+.volmeter{position:relative;flex:1;width:12px;display:flex;flex-direction:column-reverse;gap:3px}
+.volmeter .seg{display:block;flex:1 1 0;min-height:2px;width:100%;border-radius:1.6px;background:var(--vol-off);opacity:.9;transition:background-color .2s linear,opacity .2s linear}
+.volmeter .seg.on{opacity:.95;background:var(--vol-low)}
+.volmeter .seg.on.hi{opacity:.92;background:var(--vol-high)}
 
 /* SPECTRUM 이퀄라이저 */
 .eqblock{margin-top:16px}
 .eq-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
 .eq-head .l{font-size:10.5px;letter-spacing:.2em;color:var(--inst-accent)}
 .eq-head .r{font-size:10.5px;letter-spacing:.14em;color:var(--inst-muted)}
-.eqbars{display:flex;align-items:stretch;gap:3px;height:94px;padding:2px 1px 0}
-.eqbars i{display:block;flex:1 1 0;min-width:2px;max-width:9px;border-radius:2px 2px 1px 1px;background:linear-gradient(180deg,var(--eq-1),var(--eq-2));transform-origin:50% 100%;transform:scaleY(var(--hi,.6));animation:eqPulse var(--dur,1s) ease-in-out var(--delay,0s) infinite alternate;will-change:transform;opacity:.94}
-.eqbars i.b2{background:linear-gradient(180deg,var(--eq-2),var(--eq-3))}
-.eqbars i.b3{background:linear-gradient(180deg,var(--eq-3),var(--eq-3));opacity:.72}
+/* SPECTRUM — 레퍼런스 목업 05와 같은 72열 × 14칸 LED 이퀄라이저 */
+.eqbars{display:flex;align-items:flex-end;gap:0;padding:2px 1px 0;overflow:hidden}
+.eqcol{flex:1 1 0;min-width:0;display:flex;flex-direction:column-reverse;gap:2.6px}
+.eqcell{display:block;flex:0 0 auto;align-self:center;width:60%;height:5.2px;border-radius:1.2px;background:var(--eq-off);opacity:.55;transition:background-color .18s linear,opacity .18s linear}
+.eqcell.on{opacity:var(--o,.92);background:var(--eq-2)}
+.eqcol.z1 .eqcell.on{background:var(--eq-1)}
+.eqcol.z3 .eqcell.on{background:var(--eq-3)}
+.eqcell.cap{opacity:.88;background:var(--eq-cap)}
 .eq-labels{display:flex;justify-content:space-between;margin-top:7px;padding:0 2px;font-size:10px;letter-spacing:.24em;color:var(--inst-muted)}
 
 .whybtn{margin:18px auto 0;display:flex;width:max-content;max-width:100%}
 html[data-theme="violet"] .whybtn{color:var(--accent-text)}
 html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
 /* 바이올렛(다크) — 특허증 워터마크는 은은한 스크린 블렌드로 */
-html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:grayscale(1) contrast(1.08);mix-blend-mode:screen}
+html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.5;mix-blend-mode:multiply}
 .micronote b{color:var(--inst-accent);font-weight:650}
 
 /* ---------- 신뢰 지표 — 리드아웃 스트립 ---------- */
@@ -1474,10 +1437,7 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
 /* 계기 SVG — 눈금자 · 파형 */
 .ruler-marker{animation:rulerMove 5.2s ease-in-out infinite alternate}
 .ruler-scan{animation:rulerScan 7s ease-in-out infinite alternate}
-.waveflow{animation:wf100 2.8s linear infinite}
-.waveflow.slow{animation-duration:3.9s}
-.waveflow.rev{animation-direction:reverse}
-.waveflow.wf200{animation-name:wf200}
+.waveflow{animation:none}
 .wvlabel{font-size:11.5px;font-weight:650;fill:var(--inst-muted)}
 .wvlabel.accent{fill:var(--inst-accent)}
 .wavepair{display:flex;flex-direction:column;gap:8px;line-height:0}
@@ -1503,8 +1463,6 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
 .ioc-mid .l2{background:linear-gradient(90deg,var(--inst-line),transparent)}
 .ioc-mid .chip{font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--inst-accent);border:1px solid var(--inst-accent-soft);background:var(--inst-accent-soft);border-radius:999px;padding:4px 11px;white-space:nowrap}
 .ioc-out{display:flex;align-items:flex-start;gap:12px;background:var(--inst-panel-2);border:1px solid var(--inst-line);border-radius:12px;padding:12px 14px}
-.ioc-out .wvout{flex:none;width:100px;height:20px;line-height:0;margin-top:3px;overflow:hidden}
-.ioc-out .wvout svg{width:100%;height:100%;display:block;overflow:hidden}
 .ioc-out .a{font-size:15px;font-weight:560;color:var(--inst-ink);letter-spacing:-.015em;line-height:1.56}
 .ioc-out .a b{color:var(--inst-accent);font-weight:720}
 
@@ -1584,27 +1542,16 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
 .panelwide{border-radius:20px}
 
 /* ---------- 모션 키프레임 ---------- */
-@keyframes vinylSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-@keyframes armSway{0%{transform:rotate(-1.5deg)}100%{transform:rotate(1.1deg)}}
-@keyframes tipPulse{0%,100%{opacity:.18;r:5}50%{opacity:.5;r:8}}
 @keyframes livePulse{0%,100%{opacity:1}50%{opacity:.35}}
 @keyframes barPulse{0%{transform:scaleY(.4)}100%{transform:scaleY(1)}}
-@keyframes eqPulse{0%{transform:scaleY(var(--lo,.3))}100%{transform:scaleY(var(--hi,.9))}}
 @keyframes rulerMove{0%{transform:translateX(0)}100%{transform:translateX(122px)}}
 @keyframes rulerScan{0%{transform:translateX(0)}100%{transform:translateX(560px)}}
-@keyframes wf100{from{transform:translateX(0)}to{transform:translateX(-100px)}}
-@keyframes wf200{from{transform:translateX(0)}to{transform:translateX(-200px)}}
 
 /* ---------- 반응형 ---------- */
 @media(max-width:1180px){
-  .vinylstage{max-width:440px}
   .sgallery{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:980px){
-  .hero{grid-template-columns:1fr;gap:28px}
-  .heroside{align-items:center}
-  .vinylstage{max-width:420px;height:470px}
-  .monitor{max-width:520px}
   .trust{grid-template-columns:repeat(2,minmax(0,1fr))}
   .trust-item{padding:16px 16px 16px;border-left:1px solid var(--inst-line)}
   .trust-item:first-child{border-left:0;padding-left:0}
@@ -1624,7 +1571,6 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
 }
 @media(max-width:700px){
   .lead{padding:22px var(--space) 30px}
-  .hero{gap:22px}
   h1{font-size:clamp(33px,9.6vw,46px);margin:12px 0 14px}
   h1 em{padding-bottom:10px}
   h1 .h1wave{height:11px}
@@ -1632,34 +1578,31 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
   .heroactions{margin-top:18px;gap:14px}
   .heroactions .cta{padding:14px 20px;font-size:15.5px}
   .micronote{font-size:11px;margin-top:12px}
-  .vinylstage{max-width:340px;height:400px}
-  .vinyl{width:300px;height:300px;margin-left:-150px;top:26px;box-shadow:0 22px 48px rgba(0,0,0,.48),0 0 70px var(--vinyl-glow),inset 0 0 0 2px var(--vinyl-edge),inset 0 0 0 6px rgba(10,4,30,.35)}
-  .vinyl-rotor::before{inset:4px}
-  .vinyl-label{width:118px;height:118px;margin:-59px 0 0 -59px}
-  .vinyl-emblem{width:74px;margin-top:7px}
-  .vinyl-name{font-size:8.5px}
-  .labelring text{font-size:10.4px;letter-spacing:2px}
-  .tonearm{width:118px;height:200px;right:-4px;top:-4px}
-  .np{left:0;right:0;bottom:0;padding:9px 11px;gap:10px;border-radius:13px}
-  .np-t{font-size:12px}.np-s{font-size:10px}.np-k{font-size:8.5px}
-  .np-bars{height:20px}
-  .monitor{padding:11px 12px 12px;border-radius:15px}
-  .mon-head .t{font-size:9.5px;letter-spacing:.1em}
   .well{padding:10px 10px}
   .dblabel{font-size:11.5px}
   .dbtick{padding-left:46px}
-  .figcard{margin-top:22px;padding:12px 12px 16px;border-radius:18px}
+  .figcard{margin-top:14px;padding:12px 12px 16px;border-radius:18px}
   .fig-top{font-size:10.5px;letter-spacing:.14em;margin-bottom:9px}
   .fig-body{gap:10px}
   .figphoto{aspect-ratio:4/3}
-  .volwrap{width:32px;gap:5px}
+  .volwrap{width:42px;gap:6px}
+  .volcol{gap:5px}
+  .vol-lbl{font-size:9px;letter-spacing:.06em}
+  .volmeter{width:9px;gap:2px}
+  .volmeter .seg{border-radius:1.2px}
+  .np{padding:9px 12px;gap:10px;border-radius:13px;margin-top:20px}
+  .np-bars{height:20px}
+  .np-k{font-size:8.5px}
+  .np-t{font-size:12px}
+  .np-s{font-size:10px}
   .figphoto .herobadge-bottom{left:10px;right:10px;bottom:10px;padding:8px 10px;gap:8px;border-radius:11px}
   .figphoto .herobadge-bottom b{font-size:12px}
   .figphoto .herobadge-bottom small{font-size:10.5px}
   .vf{width:18px;height:18px}
   .vf-tl{left:9px;top:9px}.vf-tr{right:9px;top:9px}.vf-bl{left:9px;bottom:9px}.vf-br{right:9px;bottom:9px}
   .figcap{font-size:12px;margin-top:8px}
-  .eqbars{height:64px;gap:2px}
+  .eqcol{gap:1.5px}
+  .eqcell{height:3.4px;width:62%;border-radius:.9px}
   .eq-head .l,.eq-head .r{font-size:9.5px}
   .eq-labels{font-size:9px;margin-top:5px}
   .whybtn{margin-top:14px;font-size:14.5px;padding:10px 16px}
@@ -1671,7 +1614,7 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
   .trust-item span{font-size:11.5px}
   .trust-item .tk{font-size:9px;letter-spacing:.12em}
   .trust-item.hot{padding:13px 12px 14px;box-shadow:4px 5px 0 var(--hot-shadow)}
-  html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.09}
+  html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.4}
   .journal{padding:50px var(--space)}
   .chapter{margin-bottom:26px}
   .chapter em{font-size:10.5px;letter-spacing:.14em;margin-bottom:8px}
@@ -1682,7 +1625,6 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
   .ioc{padding:12px 12px 11px}
   .ioc-in .q{font-size:14.5px}
   .ioc-in .wvin{width:64px;height:16px}
-  .ioc-out .wvout{width:76px;height:18px}
   .ioc-out .a{font-size:14px}
   .ioc{padding:12px 12px 11px}
   .panel{padding:15px 14px}
@@ -1720,18 +1662,14 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
   .trust-item:first-child{border-top:0;padding-top:14px}
   .trust-item:nth-child(3){padding-left:0}
   .trust-item.hot{margin:2px 0}
-  .vinylstage{max-width:300px;height:360px}
-  .vinyl{width:264px;height:264px;margin-left:-132px}
-  .vinyl-label{width:104px;height:104px;margin:-52px 0 0 -52px}
-  .vinyl-emblem{width:64px}
   .steps{grid-template-columns:1fr}
 }
 
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .vinyl-rotor,.tonearm,.np-bars i,.eqbars i,.waveflow,.ruler-marker,.ruler-scan,.live i,.eyebrow::before,.tl-dot,.tonearm .arm-tip-halo{animation:none !important}
-  .vinyl-rotor{transform:rotate(-16deg)}
-  .dbfill,.vol-fill{transition:none}
+  .np-bars i,.ruler-marker,.ruler-scan,.eyebrow::before,.tl-dot{animation:none !important}
+  .dbfill{transition:none}
+  .volmeter .seg,.eqcell{transition:none}
 }
 
 </style>
@@ -1758,6 +1696,7 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
     <a class="talk" href="#contact-panel">상담하기 ↗</a>
     <button type="button" class="menubtn" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기"><i></i><i></i></button>
   </div>
+  <div class="chapterbar" id="chapterbar" aria-hidden="true"><i></i></div>
 </header>
 
 <main id="main">
@@ -1782,75 +1721,40 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
         </div>
         <p class="micronote">30분 + 질의응답 (총 40~50분) · 등록 전 1회 무료 · 상담 <b>02-337-1960</b></p>
       </div>
-      <div class="heroside">
-        <div class="vinylstage">
-          <span class="rpm mono" aria-hidden="true">33⅓ RPM</span>
-          <div class="vinyl" role="img" aria-label="연호 스튜디오 레코드판 — 중앙 라벨에 새 YH 엠블럼, 33⅓ RPM 회전">
-            <div class="vinyl-rotor">
-              <div class="vinyl-label">
-                <svg class="labelring" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><defs><path id="lpcircle" d="M 100,100 m -87,0 a 87,87 0 1,1 174,0 a 87,87 0 1,1 -174,0"/></defs><text><textPath href="#lpcircle" startOffset="0%">YEONHO STUDIO · SIDE A · 33⅓ RPM · STEREO ·</textPath></text></svg>
-                <img class="vinyl-emblem" src="assets/logo-emblem.png?v=20261222" width="440" height="336" alt="" decoding="async">
-                <span class="vinyl-name">연호 스튜디오</span>
-              </div>
-            </div>
-            <span class="vinyl-sheen" aria-hidden="true"></span>
-          </div>
-          <svg class="tonearm" viewBox="0 0 170 260" aria-hidden="true" focusable="false">
-  <line class="arm-shadow" x1="64" y1="172" x2="134" y2="52"/>
-  <line class="arm-cw" x1="132" y1="42" x2="166" y2="12"/>
-  <line class="arm-cw-hi" x1="132" y1="42" x2="166" y2="12" transform="translate(-1.5,-2)"/>
-  <circle class="arm-base" cx="132" cy="42" r="27"/>
-  <circle class="arm-base-in" cx="132" cy="42" r="17"/>
-  <circle class="arm-pivot" cx="132" cy="42" r="8"/>
-  <circle cx="132" cy="42" r="3" fill="var(--inst-well)"/>
-  <line class="arm-tube" x1="132" y1="42" x2="58" y2="168"/>
-  <line class="arm-tube-hi" x1="130" y1="40" x2="56" y2="166"/>
-  <g transform="translate(58,168) rotate(126)">
-    <rect class="arm-head" x="-10" y="-6" width="48" height="15" rx="5"/>
-    <rect class="arm-head-cap" x="22" y="-7" width="24" height="18" rx="4"/>
-    <line class="arm-stylus" x1="46" y1="3" x2="64" y2="3"/>
-    <circle class="arm-tip-halo" cx="65" cy="3" r="7"/>
-    <circle class="arm-tip" cx="65" cy="3" r="2.6"/>
-  </g>
-  <path d="M 66 196 q 16 4 28 18" fill="none" stroke="var(--arm-2)" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>
-</svg>
-          <div class="np">
-            <div class="np-bars" aria-hidden="true"><i style="height:9px;animation-duration:0.8s;animation-delay:-0.1s"></i><i style="height:17px;animation-duration:0.68s;animation-delay:-0.42s"></i><i style="height:23px;animation-duration:0.92s;animation-delay:-0.25s"></i><i style="height:12px;animation-duration:0.76s;animation-delay:-0.58s"></i><i style="height:20px;animation-duration:0.86s;animation-delay:-0.07s"></i><i style="height:8px;animation-duration:0.64s;animation-delay:-0.36s"></i><i style="height:15px;animation-duration:0.95s;animation-delay:-0.18s"></i><i style="height:22px;animation-duration:0.7s;animation-delay:-0.52s"></i><i style="height:11px;animation-duration:0.82s;animation-delay:-0.3s"></i><i style="height:18px;animation-duration:0.74s;animation-delay:-0.64s"></i></div>
-            <div>
-              <div class="np-k mono">NOW PLAYING — SIDE A</div>
-              <div class="np-t">1:1 보컬 레슨 · 50분 수업</div>
-              <div class="np-s">25분 가창 및 녹음 + 25분 맞춤 발성</div>
-            </div>
-          </div>
-        </div>
-        <div class="monitor">
-          <div class="mon-head"><span class="t mono">SIGNAL MONITOR — CH.03 · 1위 이유</span><span class="live mono"><i aria-hidden="true"></i>MEASURING</span></div>
-          <div class="well">
-            <div class="dbtable " data-db role="img" aria-label="공기량·성량 실시간 dB 미터"><div class="dbrow" data-base="64" data-amp="5" data-level="0.64"><span class="dblabel">공기량</span><span class="dbtrack"><i class="dbfill" style="width:64%"></i></span><span class="dbunit mono">dB</span><span class="dbmeta mono"><b class="dbnum">64</b> dB</span></div><div class="dbrow" data-base="77" data-amp="6" data-level="0.77"><span class="dblabel">성량</span><span class="dbtrack"><i class="dbfill" style="width:77%"></i></span><span class="dbunit mono">dB</span><span class="dbmeta mono"><b class="dbnum">77</b> dB</span></div></div>
-            <div class="dbtick mono" aria-hidden="true"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span><span>100 dB</span></div>
-          </div>
+      <div class="np" role="note" aria-label="NOW PLAYING — SIDE A · 1:1 보컬 레슨 50분 수업">
+        <div class="np-bars" aria-hidden="true"><i style="height:9px;animation-duration:0.8s;animation-delay:-0.1s"></i><i style="height:17px;animation-duration:0.68s;animation-delay:-0.42s"></i><i style="height:23px;animation-duration:0.92s;animation-delay:-0.25s"></i><i style="height:12px;animation-duration:0.76s;animation-delay:-0.58s"></i><i style="height:20px;animation-duration:0.86s;animation-delay:-0.07s"></i><i style="height:8px;animation-duration:0.64s;animation-delay:-0.36s"></i><i style="height:15px;animation-duration:0.95s;animation-delay:-0.18s"></i><i style="height:22px;animation-duration:0.7s;animation-delay:-0.52s"></i><i style="height:11px;animation-duration:0.82s;animation-delay:-0.3s"></i><i style="height:18px;animation-duration:0.74s;animation-delay:-0.64s"></i></div>
+        <div>
+          <div class="np-k mono">NOW PLAYING — SIDE A</div>
+          <div class="np-t">1:1 보컬 레슨 · 50분 수업</div>
+          <div class="np-s">25분 가창 및 녹음 + 25분 맞춤 발성</div>
         </div>
       </div>
     </div>
 
     <!-- FIG.01 — 레슨 데스크 (뷰파인더 · L R 볼륨바 · SPECTRUM) -->
     <figure class="figcard" id="fig01">
-      <div class="fig-top"><span class="l mono">FIG.01&nbsp;&nbsp;LESSON DESK</span><span class="r mono" aria-hidden="true">L&nbsp;&nbsp;&nbsp;R</span></div>
+      <div class="fig-top"><span class="l mono">FIG.01&nbsp;&nbsp;LESSON DESK</span></div>
       <div class="fig-body">
         <div class="figphoto">
           <img src="assets/studio-desk-front.jpg" width="1600" height="1200" alt="연호 스튜디오 레슨 데스크 정면 — 모니터에 연호스튜디오 홈페이지, 노이만(Neumann) 콘덴서 마이크, 태블릿 DAW, 키보드와 TANNOY 모니터 스피커" fetchpriority="high" decoding="async">
           <span class="vf vf-tl" aria-hidden="true"></span><span class="vf vf-tr" aria-hidden="true"></span><span class="vf vf-bl" aria-hidden="true"></span><span class="vf vf-br" aria-hidden="true"></span>
-          <p class="herobadge herobadge-bottom"><span class="hb-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="hbtext"><b><span class="heart" aria-hidden="true">♥</span> 무료 원포인트 교정</b><small>30분 + 질의응답 (총 40~50분) · 등록 전 1회 무료</small></span></p>
+          <p class="herobadge herobadge-bottom"><span class="hb-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="hbtext"><b>무료 원포인트 교정</b><small>30분 + 질의응답 (총 40~50분) · 등록 전 1회 무료</small></span></p>
         </div>
         <div class="volwrap" aria-hidden="true">
-          <div class="volmeter"><span class="vol-fill" data-vol="l"></span></div>
-          <div class="volmeter"><span class="vol-fill" data-vol="r"></span></div>
+          <div class="volcol">
+            <span class="vol-lbl mono">L</span>
+            <div class="volmeter" data-vol="l"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i></div>
+          </div>
+          <div class="volcol">
+            <span class="vol-lbl mono">R</span>
+            <div class="volmeter" data-vol="r"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg on hi"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i></div>
+          </div>
         </div>
       </div>
       <figcaption class="figcap"><b class="mono">FIG.01</b> 데스크 정면 — 연호스튜디오 홈페이지와 장비</figcaption>
       <div class="eqblock">
         <div class="eq-head"><span class="l mono">SPECTRUM · LIVE</span><span class="r mono">48 kHz · 24 bit</span></div>
-        <div class="eqbars" id="eqbars" aria-hidden="true"><i class="b1" style="--lo:0.22;--hi:0.61;--dur:1.14s;--delay:-0.85s"></i><i class="b1" style="--lo:0.22;--hi:0.57;--dur:0.92s;--delay:-1.39s"></i><i class="b1" style="--lo:0.31;--hi:0.52;--dur:0.81s;--delay:-0.99s"></i><i class="b1" style="--lo:0.28;--hi:0.48;--dur:0.90s;--delay:-0.86s"></i><i class="b1" style="--lo:0.18;--hi:0.49;--dur:0.99s;--delay:-0.94s"></i><i class="b1" style="--lo:0.28;--hi:0.57;--dur:1.30s;--delay:-0.12s"></i><i class="b1" style="--lo:0.28;--hi:0.65;--dur:1.37s;--delay:-0.82s"></i><i class="b1" style="--lo:0.29;--hi:0.64;--dur:1.02s;--delay:-1.38s"></i><i class="b1" style="--lo:0.29;--hi:0.59;--dur:0.73s;--delay:-1.12s"></i><i class="b1" style="--lo:0.24;--hi:0.55;--dur:1.05s;--delay:-0.30s"></i><i class="b1" style="--lo:0.25;--hi:0.54;--dur:0.96s;--delay:-0.12s"></i><i class="b1" style="--lo:0.31;--hi:0.61;--dur:0.80s;--delay:-1.10s"></i><i class="b1" style="--lo:0.23;--hi:0.65;--dur:1.31s;--delay:-1.13s"></i><i class="b1" style="--lo:0.27;--hi:0.56;--dur:1.25s;--delay:-0.35s"></i><i class="b1" style="--lo:0.23;--hi:0.43;--dur:1.04s;--delay:-0.32s"></i><i class="b1" style="--lo:0.22;--hi:0.37;--dur:1.02s;--delay:-0.52s"></i><i class="b1" style="--lo:0.21;--hi:0.37;--dur:1.00s;--delay:-0.93s"></i><i class="b1" style="--lo:0.16;--hi:0.42;--dur:1.35s;--delay:-0.36s"></i><i class="b1" style="--lo:0.18;--hi:0.50;--dur:1.45s;--delay:-0.24s"></i><i class="b1" style="--lo:0.31;--hi:0.53;--dur:1.46s;--delay:-0.85s"></i><i class="b2" style="--lo:0.19;--hi:0.54;--dur:0.77s;--delay:-0.29s"></i><i class="b2" style="--lo:0.26;--hi:0.58;--dur:1.18s;--delay:-1.35s"></i><i class="b2" style="--lo:0.26;--hi:0.60;--dur:0.83s;--delay:-0.79s"></i><i class="b2" style="--lo:0.21;--hi:0.53;--dur:0.78s;--delay:-0.78s"></i><i class="b2" style="--lo:0.23;--hi:0.45;--dur:0.77s;--delay:-0.63s"></i><i class="b2" style="--lo:0.21;--hi:0.39;--dur:1.29s;--delay:-0.54s"></i><i class="b2" style="--lo:0.22;--hi:0.39;--dur:0.85s;--delay:-1.00s"></i><i class="b2" style="--lo:0.25;--hi:0.46;--dur:1.38s;--delay:-0.69s"></i><i class="b2" style="--lo:0.18;--hi:0.49;--dur:0.76s;--delay:-0.74s"></i><i class="b2" style="--lo:0.17;--hi:0.44;--dur:1.19s;--delay:-0.12s"></i><i class="b2" style="--lo:0.22;--hi:0.40;--dur:0.89s;--delay:-0.02s"></i><i class="b2" style="--lo:0.17;--hi:0.43;--dur:1.06s;--delay:-0.78s"></i><i class="b2" style="--lo:0.24;--hi:0.55;--dur:0.85s;--delay:-0.67s"></i><i class="b2" style="--lo:0.42;--hi:0.71;--dur:1.12s;--delay:-1.32s"></i><i class="b2" style="--lo:0.29;--hi:0.82;--dur:1.46s;--delay:-1.24s"></i><i class="b2" style="--lo:0.38;--hi:0.78;--dur:1.11s;--delay:-0.75s"></i><i class="b2" style="--lo:0.36;--hi:0.62;--dur:0.77s;--delay:-0.90s"></i><i class="b2" style="--lo:0.24;--hi:0.50;--dur:0.95s;--delay:-1.01s"></i><i class="b2" style="--lo:0.25;--hi:0.46;--dur:0.80s;--delay:-0.98s"></i><i class="b2" style="--lo:0.22;--hi:0.47;--dur:1.09s;--delay:-0.89s"></i><i class="b3" style="--lo:0.18;--hi:0.50;--dur:1.17s;--delay:-0.52s"></i><i class="b3" style="--lo:0.32;--hi:0.55;--dur:0.89s;--delay:-1.15s"></i><i class="b3" style="--lo:0.30;--hi:0.56;--dur:1.19s;--delay:-1.23s"></i><i class="b3" style="--lo:0.20;--hi:0.55;--dur:1.17s;--delay:-0.86s"></i><i class="b3" style="--lo:0.28;--hi:0.54;--dur:1.03s;--delay:-0.10s"></i><i class="b3" style="--lo:0.22;--hi:0.55;--dur:1.18s;--delay:-0.25s"></i><i class="b3" style="--lo:0.19;--hi:0.52;--dur:0.99s;--delay:-0.66s"></i><i class="b3" style="--lo:0.20;--hi:0.41;--dur:0.74s;--delay:-1.09s"></i><i class="b3" style="--lo:0.15;--hi:0.35;--dur:1.31s;--delay:-0.01s"></i><i class="b3" style="--lo:0.20;--hi:0.35;--dur:1.16s;--delay:-1.37s"></i><i class="b3" style="--lo:0.21;--hi:0.34;--dur:1.34s;--delay:-0.15s"></i><i class="b3" style="--lo:0.15;--hi:0.35;--dur:0.89s;--delay:-1.09s"></i><i class="b3" style="--lo:0.14;--hi:0.36;--dur:0.89s;--delay:-0.15s"></i><i class="b3" style="--lo:0.15;--hi:0.40;--dur:1.42s;--delay:-1.37s"></i><i class="b3" style="--lo:0.21;--hi:0.48;--dur:1.28s;--delay:-0.65s"></i><i class="b3" style="--lo:0.29;--hi:0.60;--dur:1.00s;--delay:-0.89s"></i><i class="b3" style="--lo:0.26;--hi:0.63;--dur:0.91s;--delay:-0.72s"></i><i class="b3" style="--lo:0.22;--hi:0.56;--dur:1.05s;--delay:-1.32s"></i><i class="b3" style="--lo:0.16;--hi:0.46;--dur:0.80s;--delay:-1.12s"></i><i class="b3" style="--lo:0.15;--hi:0.41;--dur:0.91s;--delay:-1.19s"></i><i class="b3" style="--lo:0.22;--hi:0.44;--dur:0.89s;--delay:-0.08s"></i><i class="b3" style="--lo:0.24;--hi:0.56;--dur:0.95s;--delay:-1.12s"></i><i class="b3" style="--lo:0.47;--hi:0.78;--dur:1.31s;--delay:-1.26s"></i><i class="b3" style="--lo:0.58;--hi:1.00;--dur:1.38s;--delay:-1.29s"></i></div>
+        <div class="eqbars" id="eqbars" aria-hidden="true"></div>
         <div class="eq-labels mono" aria-hidden="true"><span>LOW</span><span>MID</span><span>HIGH</span></div>
       </div>
     </figure>
@@ -1951,28 +1855,28 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
           <span class="k mono">IN 흔히 듣는 말 → OUT 연호 스튜디오의 기준</span>
           <h2>같은 말도, <span class="hl">기준이 있으면</span> 다릅니다.</h2>
         </div>
-        <p class="sec-note">카드 위 사인파 — IN은 잔물결(회색), OUT은 또렷한 기준(퍼플). 두 파형 모두 천천히 흐릅니다.</p>
+        <p class="sec-note">카드 위 사인파 — IN은 잔물결(회색)의 듣던 말, OUT은 또렷한 기준의 문장으로 정리했습니다.</p>
       </div>
       <div class="iogrid">
         <div class="ioc">
           <div class="ioc-in"><span class="wvin"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow slow"><path d="M0.0,10.0 L0.9,9.7 L1.8,9.5 L2.7,9.2 L3.6,9.0 L4.5,8.7 L5.4,8.5 L6.2,8.3 L7.1,8.1 L8.0,8.0 L8.9,7.8 L9.8,7.7 L10.7,7.7 L11.6,7.6 L12.5,7.6 L13.4,7.6 L14.3,7.7 L15.2,7.7 L16.1,7.8 L17.0,8.0 L17.9,8.1 L18.8,8.3 L19.6,8.5 L20.5,8.7 L21.4,9.0 L22.3,9.2 L23.2,9.5 L24.1,9.7 L25.0,10.0 L25.9,10.3 L26.8,10.5 L27.7,10.8 L28.6,11.0 L29.5,11.3 L30.4,11.5 L31.2,11.7 L32.1,11.9 L33.0,12.0 L33.9,12.2 L34.8,12.3 L35.7,12.3 L36.6,12.4 L37.5,12.4 L38.4,12.4 L39.3,12.3 L40.2,12.3 L41.1,12.2 L42.0,12.0 L42.9,11.9 L43.8,11.7 L44.6,11.5 L45.5,11.3 L46.4,11.0 L47.3,10.8 L48.2,10.5 L49.1,10.3 L50.0,10.0 L50.9,9.7 L51.8,9.5 L52.7,9.2 L53.6,9.0 L54.5,8.7 L55.4,8.5 L56.2,8.3 L57.1,8.1 L58.0,8.0 L58.9,7.8 L59.8,7.7 L60.7,7.7 L61.6,7.6 L62.5,7.6 L63.4,7.6 L64.3,7.7 L65.2,7.7 L66.1,7.8 L67.0,8.0 L67.9,8.1 L68.8,8.3 L69.6,8.5 L70.5,8.7 L71.4,9.0 L72.3,9.2 L73.2,9.5 L74.1,9.7 L75.0,10.0 L75.9,10.3 L76.8,10.5 L77.7,10.8 L78.6,11.0 L79.5,11.3 L80.4,11.5 L81.2,11.7 L82.1,11.9 L83.0,12.0 L83.9,12.2 L84.8,12.3 L85.7,12.3 L86.6,12.4 L87.5,12.4 L88.4,12.4 L89.3,12.3 L90.2,12.3 L91.1,12.2 L92.0,12.0 L92.9,11.9 L93.8,11.7 L94.6,11.5 L95.5,11.3 L96.4,11.0 L97.3,10.8 L98.2,10.5 L99.1,10.3 L100.0,10.0 L100.9,9.7 L101.8,9.5 L102.7,9.2 L103.6,9.0 L104.5,8.7 L105.4,8.5 L106.2,8.3 L107.1,8.1 L108.0,8.0 L108.9,7.8 L109.8,7.7 L110.7,7.7 L111.6,7.6 L112.5,7.6 L113.4,7.6 L114.3,7.7 L115.2,7.7 L116.1,7.8 L117.0,8.0 L117.9,8.1 L118.8,8.3 L119.6,8.5 L120.5,8.7 L121.4,9.0 L122.3,9.2 L123.2,9.5 L124.1,9.7 L125.0,10.0 L125.9,10.3 L126.8,10.5 L127.7,10.8 L128.6,11.0 L129.5,11.3 L130.4,11.5 L131.2,11.7 L132.1,11.9 L133.0,12.0 L133.9,12.2 L134.8,12.3 L135.7,12.3 L136.6,12.4 L137.5,12.4 L138.4,12.4 L139.3,12.3 L140.2,12.3 L141.1,12.2 L142.0,12.0 L142.9,11.9 L143.8,11.7 L144.6,11.5 L145.5,11.3 L146.4,11.0 L147.3,10.8 L148.2,10.5 L149.1,10.3 L150.0,10.0 L150.9,9.7 L151.8,9.5 L152.7,9.2 L153.6,9.0 L154.5,8.7 L155.4,8.5 L156.2,8.3 L157.1,8.1 L158.0,8.0 L158.9,7.8 L159.8,7.7 L160.7,7.7 L161.6,7.6 L162.5,7.6 L163.4,7.6 L164.3,7.7 L165.2,7.7 L166.1,7.8 L167.0,8.0 L167.9,8.1 L168.8,8.3 L169.6,8.5 L170.5,8.7 L171.4,9.0 L172.3,9.2 L173.2,9.5 L174.1,9.7 L175.0,10.0 L175.9,10.3 L176.8,10.5 L177.7,10.8 L178.6,11.0 L179.5,11.3 L180.4,11.5 L181.2,11.7 L182.1,11.9 L183.0,12.0 L183.9,12.2 L184.8,12.3 L185.7,12.3 L186.6,12.4 L187.5,12.4 L188.4,12.4 L189.3,12.3 L190.2,12.3 L191.1,12.2 L192.0,12.0 L192.9,11.9 L193.8,11.7 L194.6,11.5 L195.5,11.3 L196.4,11.0 L197.3,10.8 L198.2,10.5 L199.1,10.3 L200.0,10.0" fill="none" stroke="var(--wave-in)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="q">“머리로 소리를 띄우세요”</span></div>
           <div class="ioc-mid"><span class="l"></span><span class="chip mono">설명 기준</span><span class="l2"></span></div>
-          <div class="ioc-out"><span class="wvout"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow"><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="8.0" stroke-linecap="round" opacity="0.16"/><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="a">연구개 모양 · 혀의 위치 · 턱의 위치를 정확한 기준(<b>cm·mm</b> 단위 감각)으로 하나하나 잡습니다.</span></div>
+          <div class="ioc-out"><span class="a">연구개 모양 · 혀의 위치 · 턱의 위치를 정확한 기준(<b>cm·mm</b> 단위 감각)으로 하나하나 잡습니다.</span></div>
         </div>
         <div class="ioc">
           <div class="ioc-in"><span class="wvin"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow slow"><path d="M0.0,10.0 L0.9,9.7 L1.8,9.5 L2.7,9.2 L3.6,9.0 L4.5,8.7 L5.4,8.5 L6.2,8.3 L7.1,8.1 L8.0,8.0 L8.9,7.8 L9.8,7.7 L10.7,7.7 L11.6,7.6 L12.5,7.6 L13.4,7.6 L14.3,7.7 L15.2,7.7 L16.1,7.8 L17.0,8.0 L17.9,8.1 L18.8,8.3 L19.6,8.5 L20.5,8.7 L21.4,9.0 L22.3,9.2 L23.2,9.5 L24.1,9.7 L25.0,10.0 L25.9,10.3 L26.8,10.5 L27.7,10.8 L28.6,11.0 L29.5,11.3 L30.4,11.5 L31.2,11.7 L32.1,11.9 L33.0,12.0 L33.9,12.2 L34.8,12.3 L35.7,12.3 L36.6,12.4 L37.5,12.4 L38.4,12.4 L39.3,12.3 L40.2,12.3 L41.1,12.2 L42.0,12.0 L42.9,11.9 L43.8,11.7 L44.6,11.5 L45.5,11.3 L46.4,11.0 L47.3,10.8 L48.2,10.5 L49.1,10.3 L50.0,10.0 L50.9,9.7 L51.8,9.5 L52.7,9.2 L53.6,9.0 L54.5,8.7 L55.4,8.5 L56.2,8.3 L57.1,8.1 L58.0,8.0 L58.9,7.8 L59.8,7.7 L60.7,7.7 L61.6,7.6 L62.5,7.6 L63.4,7.6 L64.3,7.7 L65.2,7.7 L66.1,7.8 L67.0,8.0 L67.9,8.1 L68.8,8.3 L69.6,8.5 L70.5,8.7 L71.4,9.0 L72.3,9.2 L73.2,9.5 L74.1,9.7 L75.0,10.0 L75.9,10.3 L76.8,10.5 L77.7,10.8 L78.6,11.0 L79.5,11.3 L80.4,11.5 L81.2,11.7 L82.1,11.9 L83.0,12.0 L83.9,12.2 L84.8,12.3 L85.7,12.3 L86.6,12.4 L87.5,12.4 L88.4,12.4 L89.3,12.3 L90.2,12.3 L91.1,12.2 L92.0,12.0 L92.9,11.9 L93.8,11.7 L94.6,11.5 L95.5,11.3 L96.4,11.0 L97.3,10.8 L98.2,10.5 L99.1,10.3 L100.0,10.0 L100.9,9.7 L101.8,9.5 L102.7,9.2 L103.6,9.0 L104.5,8.7 L105.4,8.5 L106.2,8.3 L107.1,8.1 L108.0,8.0 L108.9,7.8 L109.8,7.7 L110.7,7.7 L111.6,7.6 L112.5,7.6 L113.4,7.6 L114.3,7.7 L115.2,7.7 L116.1,7.8 L117.0,8.0 L117.9,8.1 L118.8,8.3 L119.6,8.5 L120.5,8.7 L121.4,9.0 L122.3,9.2 L123.2,9.5 L124.1,9.7 L125.0,10.0 L125.9,10.3 L126.8,10.5 L127.7,10.8 L128.6,11.0 L129.5,11.3 L130.4,11.5 L131.2,11.7 L132.1,11.9 L133.0,12.0 L133.9,12.2 L134.8,12.3 L135.7,12.3 L136.6,12.4 L137.5,12.4 L138.4,12.4 L139.3,12.3 L140.2,12.3 L141.1,12.2 L142.0,12.0 L142.9,11.9 L143.8,11.7 L144.6,11.5 L145.5,11.3 L146.4,11.0 L147.3,10.8 L148.2,10.5 L149.1,10.3 L150.0,10.0 L150.9,9.7 L151.8,9.5 L152.7,9.2 L153.6,9.0 L154.5,8.7 L155.4,8.5 L156.2,8.3 L157.1,8.1 L158.0,8.0 L158.9,7.8 L159.8,7.7 L160.7,7.7 L161.6,7.6 L162.5,7.6 L163.4,7.6 L164.3,7.7 L165.2,7.7 L166.1,7.8 L167.0,8.0 L167.9,8.1 L168.8,8.3 L169.6,8.5 L170.5,8.7 L171.4,9.0 L172.3,9.2 L173.2,9.5 L174.1,9.7 L175.0,10.0 L175.9,10.3 L176.8,10.5 L177.7,10.8 L178.6,11.0 L179.5,11.3 L180.4,11.5 L181.2,11.7 L182.1,11.9 L183.0,12.0 L183.9,12.2 L184.8,12.3 L185.7,12.3 L186.6,12.4 L187.5,12.4 L188.4,12.4 L189.3,12.3 L190.2,12.3 L191.1,12.2 L192.0,12.0 L192.9,11.9 L193.8,11.7 L194.6,11.5 L195.5,11.3 L196.4,11.0 L197.3,10.8 L198.2,10.5 L199.1,10.3 L200.0,10.0" fill="none" stroke="var(--wave-in)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="q">“배에 힘 주세요”</span></div>
           <div class="ioc-mid"><span class="l"></span><span class="chip mono">호흡</span><span class="l2"></span></div>
-          <div class="ioc-out"><span class="wvout"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow"><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="8.0" stroke-linecap="round" opacity="0.16"/><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="a">호흡을 마실 때 배 근육을 어떻게 써야 하는지 <b>눈으로 보고 따라 할 수 있게</b> 시범을 보입니다.</span></div>
+          <div class="ioc-out"><span class="a">호흡을 마실 때 배 근육을 어떻게 써야 하는지 <b>눈으로 보고 따라 할 수 있게</b> 시범을 보입니다.</span></div>
         </div>
         <div class="ioc">
           <div class="ioc-in"><span class="wvin"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow slow"><path d="M0.0,10.0 L0.9,9.7 L1.8,9.5 L2.7,9.2 L3.6,9.0 L4.5,8.7 L5.4,8.5 L6.2,8.3 L7.1,8.1 L8.0,8.0 L8.9,7.8 L9.8,7.7 L10.7,7.7 L11.6,7.6 L12.5,7.6 L13.4,7.6 L14.3,7.7 L15.2,7.7 L16.1,7.8 L17.0,8.0 L17.9,8.1 L18.8,8.3 L19.6,8.5 L20.5,8.7 L21.4,9.0 L22.3,9.2 L23.2,9.5 L24.1,9.7 L25.0,10.0 L25.9,10.3 L26.8,10.5 L27.7,10.8 L28.6,11.0 L29.5,11.3 L30.4,11.5 L31.2,11.7 L32.1,11.9 L33.0,12.0 L33.9,12.2 L34.8,12.3 L35.7,12.3 L36.6,12.4 L37.5,12.4 L38.4,12.4 L39.3,12.3 L40.2,12.3 L41.1,12.2 L42.0,12.0 L42.9,11.9 L43.8,11.7 L44.6,11.5 L45.5,11.3 L46.4,11.0 L47.3,10.8 L48.2,10.5 L49.1,10.3 L50.0,10.0 L50.9,9.7 L51.8,9.5 L52.7,9.2 L53.6,9.0 L54.5,8.7 L55.4,8.5 L56.2,8.3 L57.1,8.1 L58.0,8.0 L58.9,7.8 L59.8,7.7 L60.7,7.7 L61.6,7.6 L62.5,7.6 L63.4,7.6 L64.3,7.7 L65.2,7.7 L66.1,7.8 L67.0,8.0 L67.9,8.1 L68.8,8.3 L69.6,8.5 L70.5,8.7 L71.4,9.0 L72.3,9.2 L73.2,9.5 L74.1,9.7 L75.0,10.0 L75.9,10.3 L76.8,10.5 L77.7,10.8 L78.6,11.0 L79.5,11.3 L80.4,11.5 L81.2,11.7 L82.1,11.9 L83.0,12.0 L83.9,12.2 L84.8,12.3 L85.7,12.3 L86.6,12.4 L87.5,12.4 L88.4,12.4 L89.3,12.3 L90.2,12.3 L91.1,12.2 L92.0,12.0 L92.9,11.9 L93.8,11.7 L94.6,11.5 L95.5,11.3 L96.4,11.0 L97.3,10.8 L98.2,10.5 L99.1,10.3 L100.0,10.0 L100.9,9.7 L101.8,9.5 L102.7,9.2 L103.6,9.0 L104.5,8.7 L105.4,8.5 L106.2,8.3 L107.1,8.1 L108.0,8.0 L108.9,7.8 L109.8,7.7 L110.7,7.7 L111.6,7.6 L112.5,7.6 L113.4,7.6 L114.3,7.7 L115.2,7.7 L116.1,7.8 L117.0,8.0 L117.9,8.1 L118.8,8.3 L119.6,8.5 L120.5,8.7 L121.4,9.0 L122.3,9.2 L123.2,9.5 L124.1,9.7 L125.0,10.0 L125.9,10.3 L126.8,10.5 L127.7,10.8 L128.6,11.0 L129.5,11.3 L130.4,11.5 L131.2,11.7 L132.1,11.9 L133.0,12.0 L133.9,12.2 L134.8,12.3 L135.7,12.3 L136.6,12.4 L137.5,12.4 L138.4,12.4 L139.3,12.3 L140.2,12.3 L141.1,12.2 L142.0,12.0 L142.9,11.9 L143.8,11.7 L144.6,11.5 L145.5,11.3 L146.4,11.0 L147.3,10.8 L148.2,10.5 L149.1,10.3 L150.0,10.0 L150.9,9.7 L151.8,9.5 L152.7,9.2 L153.6,9.0 L154.5,8.7 L155.4,8.5 L156.2,8.3 L157.1,8.1 L158.0,8.0 L158.9,7.8 L159.8,7.7 L160.7,7.7 L161.6,7.6 L162.5,7.6 L163.4,7.6 L164.3,7.7 L165.2,7.7 L166.1,7.8 L167.0,8.0 L167.9,8.1 L168.8,8.3 L169.6,8.5 L170.5,8.7 L171.4,9.0 L172.3,9.2 L173.2,9.5 L174.1,9.7 L175.0,10.0 L175.9,10.3 L176.8,10.5 L177.7,10.8 L178.6,11.0 L179.5,11.3 L180.4,11.5 L181.2,11.7 L182.1,11.9 L183.0,12.0 L183.9,12.2 L184.8,12.3 L185.7,12.3 L186.6,12.4 L187.5,12.4 L188.4,12.4 L189.3,12.3 L190.2,12.3 L191.1,12.2 L192.0,12.0 L192.9,11.9 L193.8,11.7 L194.6,11.5 L195.5,11.3 L196.4,11.0 L197.3,10.8 L198.2,10.5 L199.1,10.3 L200.0,10.0" fill="none" stroke="var(--wave-in)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="q">“힘을 빼세요”</span></div>
           <div class="ioc-mid"><span class="l"></span><span class="chip mono">지도 방식</span><span class="l2"></span></div>
-          <div class="ioc-out"><span class="wvout"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow"><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="8.0" stroke-linecap="round" opacity="0.16"/><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="a">말로만 지시하지 않고 <b>직접 시범을 보여 주고 함께 맞춰 가며</b>, 같은 자리에서 소리가 나는 원리를 확인합니다.</span></div>
+          <div class="ioc-out"><span class="a">말로만 지시하지 않고 <b>직접 시범을 보여 주고 함께 맞춰 가며</b>, 같은 자리에서 소리가 나는 원리를 확인합니다.</span></div>
         </div>
         <div class="ioc">
           <div class="ioc-in"><span class="wvin"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow slow"><path d="M0.0,10.0 L0.9,9.7 L1.8,9.5 L2.7,9.2 L3.6,9.0 L4.5,8.7 L5.4,8.5 L6.2,8.3 L7.1,8.1 L8.0,8.0 L8.9,7.8 L9.8,7.7 L10.7,7.7 L11.6,7.6 L12.5,7.6 L13.4,7.6 L14.3,7.7 L15.2,7.7 L16.1,7.8 L17.0,8.0 L17.9,8.1 L18.8,8.3 L19.6,8.5 L20.5,8.7 L21.4,9.0 L22.3,9.2 L23.2,9.5 L24.1,9.7 L25.0,10.0 L25.9,10.3 L26.8,10.5 L27.7,10.8 L28.6,11.0 L29.5,11.3 L30.4,11.5 L31.2,11.7 L32.1,11.9 L33.0,12.0 L33.9,12.2 L34.8,12.3 L35.7,12.3 L36.6,12.4 L37.5,12.4 L38.4,12.4 L39.3,12.3 L40.2,12.3 L41.1,12.2 L42.0,12.0 L42.9,11.9 L43.8,11.7 L44.6,11.5 L45.5,11.3 L46.4,11.0 L47.3,10.8 L48.2,10.5 L49.1,10.3 L50.0,10.0 L50.9,9.7 L51.8,9.5 L52.7,9.2 L53.6,9.0 L54.5,8.7 L55.4,8.5 L56.2,8.3 L57.1,8.1 L58.0,8.0 L58.9,7.8 L59.8,7.7 L60.7,7.7 L61.6,7.6 L62.5,7.6 L63.4,7.6 L64.3,7.7 L65.2,7.7 L66.1,7.8 L67.0,8.0 L67.9,8.1 L68.8,8.3 L69.6,8.5 L70.5,8.7 L71.4,9.0 L72.3,9.2 L73.2,9.5 L74.1,9.7 L75.0,10.0 L75.9,10.3 L76.8,10.5 L77.7,10.8 L78.6,11.0 L79.5,11.3 L80.4,11.5 L81.2,11.7 L82.1,11.9 L83.0,12.0 L83.9,12.2 L84.8,12.3 L85.7,12.3 L86.6,12.4 L87.5,12.4 L88.4,12.4 L89.3,12.3 L90.2,12.3 L91.1,12.2 L92.0,12.0 L92.9,11.9 L93.8,11.7 L94.6,11.5 L95.5,11.3 L96.4,11.0 L97.3,10.8 L98.2,10.5 L99.1,10.3 L100.0,10.0 L100.9,9.7 L101.8,9.5 L102.7,9.2 L103.6,9.0 L104.5,8.7 L105.4,8.5 L106.2,8.3 L107.1,8.1 L108.0,8.0 L108.9,7.8 L109.8,7.7 L110.7,7.7 L111.6,7.6 L112.5,7.6 L113.4,7.6 L114.3,7.7 L115.2,7.7 L116.1,7.8 L117.0,8.0 L117.9,8.1 L118.8,8.3 L119.6,8.5 L120.5,8.7 L121.4,9.0 L122.3,9.2 L123.2,9.5 L124.1,9.7 L125.0,10.0 L125.9,10.3 L126.8,10.5 L127.7,10.8 L128.6,11.0 L129.5,11.3 L130.4,11.5 L131.2,11.7 L132.1,11.9 L133.0,12.0 L133.9,12.2 L134.8,12.3 L135.7,12.3 L136.6,12.4 L137.5,12.4 L138.4,12.4 L139.3,12.3 L140.2,12.3 L141.1,12.2 L142.0,12.0 L142.9,11.9 L143.8,11.7 L144.6,11.5 L145.5,11.3 L146.4,11.0 L147.3,10.8 L148.2,10.5 L149.1,10.3 L150.0,10.0 L150.9,9.7 L151.8,9.5 L152.7,9.2 L153.6,9.0 L154.5,8.7 L155.4,8.5 L156.2,8.3 L157.1,8.1 L158.0,8.0 L158.9,7.8 L159.8,7.7 L160.7,7.7 L161.6,7.6 L162.5,7.6 L163.4,7.6 L164.3,7.7 L165.2,7.7 L166.1,7.8 L167.0,8.0 L167.9,8.1 L168.8,8.3 L169.6,8.5 L170.5,8.7 L171.4,9.0 L172.3,9.2 L173.2,9.5 L174.1,9.7 L175.0,10.0 L175.9,10.3 L176.8,10.5 L177.7,10.8 L178.6,11.0 L179.5,11.3 L180.4,11.5 L181.2,11.7 L182.1,11.9 L183.0,12.0 L183.9,12.2 L184.8,12.3 L185.7,12.3 L186.6,12.4 L187.5,12.4 L188.4,12.4 L189.3,12.3 L190.2,12.3 L191.1,12.2 L192.0,12.0 L192.9,11.9 L193.8,11.7 L194.6,11.5 L195.5,11.3 L196.4,11.0 L197.3,10.8 L198.2,10.5 L199.1,10.3 L200.0,10.0" fill="none" stroke="var(--wave-in)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="q">“느낌으로 부르세요”</span></div>
           <div class="ioc-mid"><span class="l"></span><span class="chip mono">공기량 · 성량</span><span class="l2"></span></div>
-          <div class="ioc-out"><span class="wvout"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g class="waveflow"><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="8.0" stroke-linecap="round" opacity="0.16"/><path d="M0.0,10.0 L0.9,9.5 L1.8,9.0 L2.7,8.5 L3.6,8.1 L4.5,7.7 L5.4,7.3 L6.2,6.9 L7.1,6.6 L8.0,6.3 L8.9,6.0 L9.8,5.8 L10.7,5.7 L11.6,5.6 L12.5,5.6 L13.4,5.6 L14.3,5.7 L15.2,5.8 L16.1,6.0 L17.0,6.3 L17.9,6.6 L18.8,6.9 L19.6,7.3 L20.5,7.7 L21.4,8.1 L22.3,8.5 L23.2,9.0 L24.1,9.5 L25.0,10.0 L25.9,10.5 L26.8,11.0 L27.7,11.5 L28.6,11.9 L29.5,12.3 L30.4,12.7 L31.2,13.1 L32.1,13.4 L33.0,13.7 L33.9,14.0 L34.8,14.2 L35.7,14.3 L36.6,14.4 L37.5,14.4 L38.4,14.4 L39.3,14.3 L40.2,14.2 L41.1,14.0 L42.0,13.7 L42.9,13.4 L43.8,13.1 L44.6,12.7 L45.5,12.3 L46.4,11.9 L47.3,11.5 L48.2,11.0 L49.1,10.5 L50.0,10.0 L50.9,9.5 L51.8,9.0 L52.7,8.5 L53.6,8.1 L54.5,7.7 L55.4,7.3 L56.2,6.9 L57.1,6.6 L58.0,6.3 L58.9,6.0 L59.8,5.8 L60.7,5.7 L61.6,5.6 L62.5,5.6 L63.4,5.6 L64.3,5.7 L65.2,5.8 L66.1,6.0 L67.0,6.3 L67.9,6.6 L68.8,6.9 L69.6,7.3 L70.5,7.7 L71.4,8.1 L72.3,8.5 L73.2,9.0 L74.1,9.5 L75.0,10.0 L75.9,10.5 L76.8,11.0 L77.7,11.5 L78.6,11.9 L79.5,12.3 L80.4,12.7 L81.2,13.1 L82.1,13.4 L83.0,13.7 L83.9,14.0 L84.8,14.2 L85.7,14.3 L86.6,14.4 L87.5,14.4 L88.4,14.4 L89.3,14.3 L90.2,14.2 L91.1,14.0 L92.0,13.7 L92.9,13.4 L93.8,13.1 L94.6,12.7 L95.5,12.3 L96.4,11.9 L97.3,11.5 L98.2,11.0 L99.1,10.5 L100.0,10.0 L100.9,9.5 L101.8,9.0 L102.7,8.5 L103.6,8.1 L104.5,7.7 L105.4,7.3 L106.2,6.9 L107.1,6.6 L108.0,6.3 L108.9,6.0 L109.8,5.8 L110.7,5.7 L111.6,5.6 L112.5,5.6 L113.4,5.6 L114.3,5.7 L115.2,5.8 L116.1,6.0 L117.0,6.3 L117.9,6.6 L118.8,6.9 L119.6,7.3 L120.5,7.7 L121.4,8.1 L122.3,8.5 L123.2,9.0 L124.1,9.5 L125.0,10.0 L125.9,10.5 L126.8,11.0 L127.7,11.5 L128.6,11.9 L129.5,12.3 L130.4,12.7 L131.2,13.1 L132.1,13.4 L133.0,13.7 L133.9,14.0 L134.8,14.2 L135.7,14.3 L136.6,14.4 L137.5,14.4 L138.4,14.4 L139.3,14.3 L140.2,14.2 L141.1,14.0 L142.0,13.7 L142.9,13.4 L143.8,13.1 L144.6,12.7 L145.5,12.3 L146.4,11.9 L147.3,11.5 L148.2,11.0 L149.1,10.5 L150.0,10.0 L150.9,9.5 L151.8,9.0 L152.7,8.5 L153.6,8.1 L154.5,7.7 L155.4,7.3 L156.2,6.9 L157.1,6.6 L158.0,6.3 L158.9,6.0 L159.8,5.8 L160.7,5.7 L161.6,5.6 L162.5,5.6 L163.4,5.6 L164.3,5.7 L165.2,5.8 L166.1,6.0 L167.0,6.3 L167.9,6.6 L168.8,6.9 L169.6,7.3 L170.5,7.7 L171.4,8.1 L172.3,8.5 L173.2,9.0 L174.1,9.5 L175.0,10.0 L175.9,10.5 L176.8,11.0 L177.7,11.5 L178.6,11.9 L179.5,12.3 L180.4,12.7 L181.2,13.1 L182.1,13.4 L183.0,13.7 L183.9,14.0 L184.8,14.2 L185.7,14.3 L186.6,14.4 L187.5,14.4 L188.4,14.4 L189.3,14.3 L190.2,14.2 L191.1,14.0 L192.0,13.7 L192.9,13.4 L193.8,13.1 L194.6,12.7 L195.5,12.3 L196.4,11.9 L197.3,11.5 L198.2,11.0 L199.1,10.5 L200.0,10.0" fill="none" stroke="var(--wave-out)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><span class="a">입에서 나오는 공기량과 성량(<b>dB·데시벨</b>)을 체크해 <b>구체적 수치로</b> 피드백합니다.</span></div>
+          <div class="ioc-out"><span class="a">입에서 나오는 공기량과 성량(<b>dB·데시벨</b>)을 체크해 <b>구체적 수치로</b> 피드백합니다.</span></div>
         </div>
       </div>
     </div>
@@ -2025,10 +1929,15 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
         <p class="stsub">숨고·네이버 플레이스·구글·당근·카카오맵 누적 리뷰 820+ · 구글 리뷰 5.0점 · 51개 (2026.12 기준)</p>
         <p class="stbody">숨고·네이버 플레이스·구글이 증명하는 결과. <b>몇 년째 이어서 다니는 수강생</b>이 답입니다.</p>
       </article>
-      <article class="stitem">
-        <span class="stno">04</span>
-        <h3>전용 앱 '연호 스튜디오'</h3>
-        <p class="stsub">현재 운영 중</p>
+      <article class="stitem st-app">
+        <div class="stapp-head">
+          <div class="stapp-copy">
+            <span class="stno">04</span>
+            <h3>전용 앱 '연호 스튜디오'</h3>
+            <p class="stsub">현재 운영 중</p>
+          </div>
+          <img class="stapp-icon" src="assets/app-icon-navy.png?v=20261222" width="84" height="84" alt="연호 스튜디오 전용 연습 앱 — 딥 네이비 YH 앱 아이콘" loading="eager" decoding="async">
+        </div>
         <p class="stbody">수업이 없는 날에도 집에서 <b>리듬·음정·화음·박자</b>를 매일 훈련하는 전용 웹앱을 <b>무료로 제공</b>합니다.</p>
       </article>
       <article class="stitem">
@@ -2302,7 +2211,7 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
       <p>수강생 전용으로 직접 만든 웹앱이라, 일반 노래방이나 연습 앱과 훈련의 목적이 다릅니다. <b>수강생 전용 연습 앱은 현재 운영 중입니다.</b></p>
     </div>
     <div class="appcard">
-      <img class="appicon" src="assets/icon-512.png?v=20261222" width="118" height="118" alt="연호 스튜디오 연습 앱 아이콘" decoding="async" fetchpriority="high">
+      <img class="appicon" src="assets/app-icon-navy.png?v=20261222" width="118" height="118" alt="연호 스튜디오 연습 앱 아이콘 — 딥 네이비 YH" decoding="async" fetchpriority="high">
       <div>
         <h3>연호 스튜디오 <span class="devtag">운영 중</span></h3>
         <p class="adesc">리듬과 박자를 잡는 훈련부터 음정·화음, 발성 연습까지 한 화면에서 이어집니다. <strong class="adesc-hl">수업에서 배운 것을 집에서 그대로 반복</strong>할 수 있게 만든 <b>수강생 전용 훈련 도구</b>입니다. 소리의 공명 대역을 분석해 무엇을 얼마나 바꿀지 수치로 안내하는 이 분석·교정 방식은 <b>특허 출원(<span class="nb">제10-2026-0263892호</span>, 등록 전)</b>을 마쳤습니다.</p>
@@ -2645,7 +2554,7 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
 (function(){
   var root=document.documentElement;
   var KEY='yh_site_theme';
-  var META={atelier:'#F3F0E7',violet:'#131218','dark-gold':'#0F0D12'};
+  var META={atelier:'#F3F0E7',violet:'#F3F0FF','dark-gold':'#0F0D12'};
   var buttons=Array.prototype.slice.call(document.querySelectorAll('.theme-opt'));
   var meta=document.querySelector('meta[name="theme-color"]');
   function apply(t,persist){
@@ -2690,7 +2599,7 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
 })();
 </script>
 
-<!-- Hybrid 계기판 모션 — 스크롤 진행바 · dB 미터 · L R 볼륨 · (레코드·이퀄라이저·파형·눈금은 CSS) -->
+<!-- Hybrid 계기판 모션 — 스크롤 진행바 · dB 미터(WHY) · L R 볼륨 · (이퀄라이저·눈금은 CSS) -->
 <script>
 (function(){
   var reduce=false;
@@ -2700,6 +2609,8 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
   /* 1) 상단 진행바 — 스크롤 위치 실시간 연동 (transform: scaleX) */
   var prog=document.getElementById('scrollprogress');
   var pfill=prog?prog.querySelector('i'):null;
+  var chap=document.getElementById('chapterbar');
+  var cfill=chap?chap.querySelector('i'):null;
   var ticking=false;
   function setProgress(){
     ticking=false;
@@ -2707,6 +2618,7 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
     var y=window.pageYOffset||docEl.scrollTop||0;
     var p=Math.max(0,Math.min(1,y/max));
     if(pfill) pfill.style.transform='scaleX('+p.toFixed(4)+')';
+    if(cfill) cfill.style.transform='scaleX('+p.toFixed(4)+')';
     if(prog) prog.setAttribute('aria-valuenow', String(Math.round(p*100)));
     window.__yhMotion=window.__yhMotion||{}; window.__yhMotion.progress=p;
   }
@@ -2715,7 +2627,7 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
   window.addEventListener('resize',onScroll);
   setProgress();
 
-  /* 2) dB 미터 — 공기량·성량 막대 실시간 변동 */
+  /* 2) dB 미터 (WHY 카드 02) — 공기량·성량 막대 실시간 변동 */
   var dbRows=[].slice.call(document.querySelectorAll('.dbrow'));
   var dbState=dbRows.map(function(row){
     return { el:row, fill:row.querySelector('.dbfill'), num:row.querySelector('.dbnum'),
@@ -2725,17 +2637,84 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
   });
   window.__yhMotion=window.__yhMotion||{}; window.__yhMotion.db=dbState.length;
 
-  /* 3) L R 볼륨 — 두 채널 레벨 */
-  var vols=[].slice.call(document.querySelectorAll('.vol-fill')).map(function(el,i){
-    return { el:el, base:i===0?0.72:0.63, cur:i===0?0.72:0.63, ph:i*1.7+0.4, sp:i===0?1.0:0.86 };
+  /* 3) L R LED 볼륨 — 고정 칸(40칸) 아래부터 하나씩 점등 */
+  var vols=[].slice.call(document.querySelectorAll('.volmeter')).map(function(el,i){
+    var segs=[].slice.call(el.children);
+    return { segs:segs, n:segs.length||40, hiFrom:Math.floor((segs.length||40)*0.4),
+             base:i===0?0.72:0.63, cur:i===0?0.72:0.63, lit:-1, ph:i*1.7+0.4, sp:i===0?1.0:0.86 };
   });
+  function paintVol(v){
+    var lit=Math.max(0,Math.min(v.n,Math.round(v.cur*v.n)));
+    if(lit===v.lit) return;
+    v.lit=lit;
+    for(var s=0;s<v.n;s++){
+      var seg=v.segs[s]; if(!seg) continue;
+      var on=s<lit;
+      seg.className='seg'+(on?' on':'')+(on&&s>=v.hiFrom?' hi':'');
+    }
+    window.__yhMotion=window.__yhMotion||{}; window.__yhMotion.volLit=lit;
+  }
+  vols.forEach(function(v){ paintVol(v); });
+
+  /* 4) SPECTRUM — 레퍼런스 목업 05와 같은 72열 × 14칸 LED 이퀄라이저 */
+  var EQN=72, EQR=14;
+  var eqBox=document.getElementById('eqbars');
+  var eqBase=(function(){
+    var seed=7, rng=function(){ seed|=0; seed=(seed+0x6D2B79F5)|0; var t=Math.imul(seed^(seed>>>15),1|seed); t=(t+Math.imul(t^(t>>>7),61|t))^t; return ((t^(t>>>14))>>>0)/4294967296; };
+    var raw=[], i, d, k;
+    for(i=0;i<EQN;i++) raw.push(rng());
+    var kern=[], ksum=0;
+    for(k=-3;k<=3;k++){ var kv=Math.exp(-0.5*Math.pow(k/1.3,2)); kern.push(kv); ksum+=kv; }
+    var sm=[];
+    for(i=0;i<EQN;i++){
+      var acc=0;
+      for(d=-3;d<=3;d++){ var idx=Math.max(0,Math.min(EQN-1,i+d)); acc+=raw[idx]*kern[d+3]; }
+      sm.push(acc/ksum);
+    }
+    var mn=Math.min.apply(null,sm), mx=Math.max.apply(null,sm);
+    sm=sm.map(function(v){ return (v-mn)/(mx-mn||1); });
+    var lv=sm.map(function(v,ii){
+      var x=ii/(EQN-1);
+      var mod=0.58+0.30*Math.sin(2*Math.PI*(x*2.1+0.06))+0.16*Math.sin(2*Math.PI*(x*5.3+0.4));
+      return v*mod;
+    });
+    var l2=Math.min.apply(null,lv), h2=Math.max.apply(null,lv);
+    return lv.map(function(v){ return 0.10+0.90*Math.pow((v-l2)/(h2-l2||1),1.15); });
+  })();
+  var eqCols=[];
+  if(eqBox){
+    for(var ci=0;ci<EQN;ci++){
+      var col=document.createElement('div');
+      col.className='eqcol '+(ci<EQN*0.30?'z1':(ci<EQN*0.62?'z2':'z3'));
+      var cells=[];
+      for(var ri=0;ri<EQR;ri++){
+        var cell=document.createElement('i');
+        cell.className='eqcell';
+        cell.style.setProperty('--o', ((0.38+0.58*(ri/(EQR-1)))*0.97).toFixed(2));
+        col.appendChild(cell); cells.push(cell);
+      }
+      eqBox.appendChild(col);
+      eqCols.push({ cells:cells, base:eqBase[ci], cur:eqBase[ci], filled:-1, ph:ci*0.31, sp:0.7+0.3*((ci*37%100)/100) });
+    }
+  }
+  function paintEq(col){
+    var filled=Math.max(1,Math.min(EQR,Math.round(col.cur*EQR)));
+    if(filled===col.filled) return;
+    col.filled=filled;
+    for(var r=0;r<EQR;r++){
+      col.cells[r].className = r<filled ? 'eqcell on' : (r===filled ? 'eqcell cap' : 'eqcell');
+    }
+  }
+  eqCols.forEach(paintEq);
+  window.__yhMotion=window.__yhMotion||{}; window.__yhMotion.eq=eqCols.length;
 
   function clamp(v,a,b){ return Math.max(a,Math.min(b,v)); }
   var running=false, last=0;
   function frame(ts){
     if(!running) return;
-    if(ts-last>=90){
-      var dt=Math.min(0.2,(ts-last)/1000); last=ts; var t=ts/1000;
+    if(ts-last>=70){
+      last=ts; var t=ts/1000;
+      /* dB 미터 (WHY 카드 02) */
       for(var i=0;i<dbState.length;i++){
         var d=dbState[i];
         var n=Math.sin(t*d.sp*2.1+d.ph)*0.55 + Math.sin(t*d.sp*4.7+d.ph*1.9)*0.3 + Math.sin(t*d.sp*9.3+d.ph*0.7)*0.15;
@@ -2745,18 +2724,28 @@ html[data-theme="violet"] .trust-item.trust-patent::before{opacity:.12;filter:gr
         if(d.fill) d.fill.style.width=pct+'%';
         if(d.num) d.num.textContent=String(Math.round(d.base + n*d.amp));
       }
+      /* LED 볼륨 — 천천히 오르내리며 아래부터 칸 점등 */
       for(var k=0;k<vols.length;k++){
         var v=vols[k];
-        var nv=Math.sin(t*v.sp*1.9+v.ph)*0.5 + Math.sin(t*v.sp*5.3+v.ph*2.3)*0.3 + Math.sin(t*v.sp*11.1+v.ph)*0.2;
-        var tv=clamp(v.base + nv*0.14, 0.16, 0.94);
-        v.cur+=(tv-v.cur)*0.4;
-        v.el.style.height=(v.cur*100).toFixed(1)+'%';
+        var tv=clamp(v.base + Math.sin(t*v.sp*0.9+v.ph)*0.10 + Math.sin(t*v.sp*2.1+v.ph*1.6)*0.045, 0.22, 0.93);
+        v.cur+=(tv-v.cur)*0.12;
+        paintVol(v);
+      }
+      /* SPECTRUM — 잔잔하고 매끄러운 LED 스펙트럼 */
+      for(var e=0;e<eqCols.length;e++){
+        var col=eqCols[e];
+        var wave=0.09*Math.sin(t*col.sp*1.35+col.ph) + 0.055*Math.sin(t*col.sp*2.6+col.ph*1.7+1.1) + 0.03*Math.sin(t*0.55-e*0.16);
+        var et=clamp(col.base*0.92 + wave, 0.06, 1);
+        col.cur+=(et-col.cur)*0.10;
+        paintEq(col);
       }
     }
     window.requestAnimationFrame(frame);
   }
   if(reduce){
     dbState.forEach(function(d){ d.fill.style.width=Math.round(d.level*100)+'%'; d.num.textContent=String(d.base); });
+    vols.forEach(function(v){ v.cur=v.base; v.lit=-1; paintVol(v); });
+    eqCols.forEach(function(c){ c.cur=c.base; c.filled=-1; paintEq(c); });
   } else {
     running=true; window.requestAnimationFrame(frame);
     document.addEventListener('visibilitychange',function(){
