@@ -1708,26 +1708,30 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
 }
 
 /* 특허 카드 반응형 — 왼쪽 텍스트는 카드 배경(var(--hot-bg))으로 텍스트 끝 바로 뒤까지 100% 불투명하게 덮고, 그 직후 좁은 구간에서 빠르게 투명(0)으로 떨어뜨려 오른쪽 특허증(금박 인장·파란 리본)이 베일 없이 밝게 보이게 함.
-   .tp-photo 크기는 좁고 긴 카드에서도 인장이 텍스트 오른쪽에 오도록 '높이 %'와 '카드 내용 폭(cqw)×배수' 중 작은 값(min)으로 제한하고, 그때 아래에 남는 빈 종이는 빨간 직인·QR 아래 구간에서만 부드럽게 사라지는 세로 마스크로 메움. */
+   .tp-photo 크기는 카드 높이 기준 %(100% 초과)로 두어 특허증이 카드 아래 끝까지 항상 꽉 차게 함 — 예전 cqw min() 높이 제한과 세로 페이드 마스크는 카드 하단에 검은 공백을 만들어 제거함.
+   좁은 2열 카드(381~500px)는 높이가 카드 폭보다 커서 높이 %로는 인장이 텍스트 뒤로 밀리므로, 아래에 종이 여백을 연장한 특허증 사본(assets/patent-certificate-card.jpg)을 폭 기준(102.5cqw)으로 크기 잡아 인장을 오른쪽에 고정하고 하단까지 종이로 채움. */
 @media(max-width:1299px){
   .trust-item.trust-patent strong,.trust-item.trust-patent>span:not(.tk){padding-right:26%}
   .trust-item.trust-patent>span:not(.tk),.trust-item.trust-patent>span:not(.tk) .nb{font-size:11.5px}
-  .tp-photo{background-size:auto min(128%,135cqw);background-position:right max(-8px,-8cqw) top;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 123cqw,rgba(0,0,0,0) 135cqw);mask-image:linear-gradient(to bottom,#000 0,#000 123cqw,rgba(0,0,0,0) 135cqw)}
-  .tp-fade{-webkit-mask-image:linear-gradient(to right,#000 0%,#000 71%,rgba(0,0,0,.82) 72.1%,rgba(0,0,0,.45) 73.15%,rgba(0,0,0,.14) 74.3%,rgba(0,0,0,0) 75.55%);mask-image:linear-gradient(to right,#000 0%,#000 71%,rgba(0,0,0,.82) 72.1%,rgba(0,0,0,.45) 73.15%,rgba(0,0,0,.14) 74.3%,rgba(0,0,0,0) 75.55%)}
+  .tp-photo{background-size:auto 128%;background-position:right -16px top}
+  .tp-fade{-webkit-mask-image:linear-gradient(to right,#000 0%,#000 71%,rgba(0,0,0,.82) 71.8%,rgba(0,0,0,.45) 72.6%,rgba(0,0,0,.14) 73.3%,rgba(0,0,0,0) 74%);mask-image:linear-gradient(to right,#000 0%,#000 71%,rgba(0,0,0,.82) 71.8%,rgba(0,0,0,.45) 72.6%,rgba(0,0,0,.14) 73.3%,rgba(0,0,0,0) 74%)}
 }
 @media(max-width:980px){
-  .tp-photo{background-size:auto min(122%,135cqw)}
+  .tp-photo{background-size:auto 122%;background-position:right -8px top}
   .trust-item.trust-patent strong,.trust-item.trust-patent>span:not(.tk){padding-right:26%}
   .trust-item.trust-patent>span:not(.tk),.trust-item.trust-patent>span:not(.tk) .nb{font-size:13.5px}
   .tp-fade{-webkit-mask-image:linear-gradient(to right,#000 0%,#000 57%,rgba(0,0,0,.9) 62%,rgba(0,0,0,.62) 68%,rgba(0,0,0,.3) 74%,rgba(0,0,0,.08) 79%,rgba(0,0,0,0) 83%);mask-image:linear-gradient(to right,#000 0%,#000 57%,rgba(0,0,0,.9) 62%,rgba(0,0,0,.62) 68%,rgba(0,0,0,.3) 74%,rgba(0,0,0,.08) 79%,rgba(0,0,0,0) 83%)}
 }
 @media(max-width:700px){
-  .tp-photo{background-size:auto min(124%,145cqw);background-position:right max(-8px,-7cqw) top;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 133cqw,rgba(0,0,0,0) 145cqw);mask-image:linear-gradient(to bottom,#000 0,#000 133cqw,rgba(0,0,0,0) 145cqw)}
+  .tp-photo{background-size:auto 124%;background-position:right -8px top}
   .trust-item.trust-patent strong,.trust-item.trust-patent>span:not(.tk){padding-right:28%}
   .trust-item.trust-patent>span:not(.tk),.trust-item.trust-patent>span:not(.tk) .nb{font-size:11.5px;line-height:1.5}
   .trust-item.trust-patent>span:not(.tk) .nb{white-space:normal}
   .trust-item.trust-patent strong{font-size:clamp(17px,4.8vw,20px)}
   .tp-fade{-webkit-mask-image:linear-gradient(to right,#000 0%,#000 66%,rgba(0,0,0,.85) 68.5%,rgba(0,0,0,.5) 71.5%,rgba(0,0,0,.16) 74.5%,rgba(0,0,0,0) 78%);mask-image:linear-gradient(to right,#000 0%,#000 66%,rgba(0,0,0,.85) 68.5%,rgba(0,0,0,.5) 71.5%,rgba(0,0,0,.16) 74.5%,rgba(0,0,0,0) 78%)}
+}
+@media(min-width:381px) and (max-width:500px){
+  .tp-photo{background-image:url("assets/patent-certificate-card.jpg");background-size:102.5cqw auto;background-position:right -10px top}
 }
 @media(max-width:500px){
   .tp-fade{-webkit-mask-image:linear-gradient(to right,#000 0%,#000 70.5%,rgba(0,0,0,.82) 71.4%,rgba(0,0,0,.45) 72.3%,rgba(0,0,0,.14) 73.3%,rgba(0,0,0,0) 74.3%);mask-image:linear-gradient(to right,#000 0%,#000 70.5%,rgba(0,0,0,.82) 71.4%,rgba(0,0,0,.45) 72.3%,rgba(0,0,0,.14) 73.3%,rgba(0,0,0,0) 74.3%)}
