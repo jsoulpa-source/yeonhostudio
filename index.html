@@ -743,6 +743,8 @@ h1 em{font-style:normal;color:var(--accent-text)}
 /* 특허증 하단 여백 꼬리 — 좁은 2열 카드에서 특허증이 원본 비율 그대로 끝나는 지점부터 카드 하단까지, 특허증 하단 색감(아이보리 종이+보라 빛 결)을 카드 배경색으로 부드럽게 풀어 내리는 그라데이션. 381~500px에서만 표시 */
 .tp-tail{display:none;position:absolute;left:0;right:0;top:84%;bottom:0;z-index:1;pointer-events:none;background:linear-gradient(to right,rgba(211,204,192,1) 0%,rgba(211,204,192,1) 52%,rgba(205,195,187,1) 72%,rgba(197,184,181,1) 86%,rgba(181,165,168,1) 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.88) 12%,rgba(0,0,0,.64) 28%,rgba(0,0,0,.36) 48%,rgba(0,0,0,.13) 70%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.88) 12%,rgba(0,0,0,.64) 28%,rgba(0,0,0,.36) 48%,rgba(0,0,0,.13) 70%,rgba(0,0,0,0) 100%)}
 .trust-item.trust-patent>.tk{position:relative;z-index:3}
+/* 큰 제목 '특허' — 다른 2×2 카드(EXPERIENCE '17년 이상', REVIEWS '전국 1위 리뷰 수')의 큰 제목과 같은 굵기·자간·크기(.trust-item strong 규칙 상속)를 쓰고, 색은 바로 아래 '등록 특허 1건' 칩과 같은 민트(var(--hot-accent))로 맞춘다 */
+.trust-item.trust-patent .tp-title{position:relative;z-index:3;display:block;color:var(--hot-accent);white-space:nowrap}
 /* PATENT 항목 2건 — '등록 특허 1건'(채운 칩)과 '특허 출원 1건'(테두리 칩)을 한눈에 구분하고, 각 칩 아래에 명칭과 번호를 붙인다 */
 .trust-item.trust-patent .tp-items{position:relative;z-index:3;display:flex;flex-direction:column;gap:10px;padding-right:24%}
 .trust-item.trust-patent .tp-item{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0}
@@ -1862,6 +1864,7 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
         <div class="tp-tail" aria-hidden="true"></div>
         <div class="tp-fade" aria-hidden="true"></div>
         <span class="tk mono">PATENT</span>
+        <strong class="tp-title">특허</strong>
         <div class="tp-items" role="list" aria-label="특허 2건 — 등록 특허 1건, 특허 출원 1건">
           <div class="tp-item tp-item-reg" role="listitem">
             <span class="tp-badge">등록 특허 1건</span>
