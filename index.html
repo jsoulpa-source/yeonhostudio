@@ -736,14 +736,22 @@ h1 em{font-style:normal;color:var(--accent-text)}
 .trust-item.trust-career .tc-body{display:flex;flex-direction:column;gap:8px}
 .trust-item.trust-career .tc-since{display:block;font-size:10px;font-weight:700;letter-spacing:.18em;line-height:1.2;color:var(--muted);text-transform:uppercase}
 .trust-item.trust-free strong{font-size:clamp(19px,1.72vw,25px);letter-spacing:-.045em;line-height:1.3}
-/* 신뢰 카드 1번 '특허 등록·출원' — 실제 등록특허증(assets/patent-certificate.jpg)을 카드 오른쪽에 배치. 왼쪽 텍스트 영역은 카드 배경색(var(--hot-bg))으로 텍스트 끝보다 조금 더 오른쪽까지 100% 불투명하게 덮고, 그 직후 좁은 구간에서 빠르게 투명(0)으로 떨어뜨려 오른쪽 금박 인장이 베일 없이 밝게 보이게 함. .tp-photo의 brightness/contrast/saturate로 금박·종이 밝기·채도를 보정 */
+/* 신뢰 카드 1번 'PATENT' — 실제 등록특허증(assets/patent-certificate.jpg)을 카드 오른쪽에 배치. 왼쪽 텍스트 영역은 카드 배경색(var(--hot-bg))으로 덮되, 경계를 수직 직선으로 끊지 않고 타원형 radial-gradient + 완만한 사선 linear-gradient(긴 투명 구간) 다중 레이어 마스크로 곡선 페더: 상단 금박 인장은 선명하게 남기고 아래로 내려갈수록 오른쪽 아래 방향으로 둥글게 퍼진다(레이어는 겹칠수록 불투명해짐). .tp-photo의 brightness/contrast/saturate로 금박·종이 밝기·채도를 보정 */
 .trust-item.trust-patent{position:relative;overflow:hidden;isolation:isolate;container-type:inline-size}
 .tp-photo{position:absolute;inset:0;z-index:0;pointer-events:none;background:url("assets/patent-certificate.jpg") right -8px top/auto 128% no-repeat;filter:brightness(1.15) contrast(1.06) saturate(1.2)}
-.tp-fade{position:absolute;inset:0;z-index:2;pointer-events:none;background:var(--hot-bg);-webkit-mask-image:linear-gradient(to right,#000 0%,#000 64.5%,rgba(0,0,0,.82) 66.4%,rgba(0,0,0,.45) 68.6%,rgba(0,0,0,.14) 70.9%,rgba(0,0,0,0) 73.2%);mask-image:linear-gradient(to right,#000 0%,#000 64.5%,rgba(0,0,0,.82) 66.4%,rgba(0,0,0,.45) 68.6%,rgba(0,0,0,.14) 70.9%,rgba(0,0,0,0) 73.2%)}
+.tp-fade{position:absolute;inset:0;z-index:2;pointer-events:none;background:var(--hot-bg);--tp-mask:radial-gradient(ellipse 75% 150% at 0% 32%,#000 0%,#000 86%,rgba(0,0,0,.55) 92%,rgba(0,0,0,.2) 97%,transparent 100%),linear-gradient(225deg,transparent 0%,transparent 22%,rgba(0,0,0,.3) 36%,rgba(0,0,0,.68) 46%,#000 56%);-webkit-mask-image:var(--tp-mask);mask-image:var(--tp-mask)}
 /* 특허증 하단 여백 꼬리 — 좁은 2열 카드에서 특허증이 원본 비율 그대로 끝나는 지점부터 카드 하단까지, 특허증 하단 색감(아이보리 종이+보라 빛 결)을 카드 배경색으로 부드럽게 풀어 내리는 그라데이션. 381~500px에서만 표시 */
 .tp-tail{display:none;position:absolute;left:0;right:0;top:84%;bottom:0;z-index:1;pointer-events:none;background:linear-gradient(to right,rgba(211,204,192,1) 0%,rgba(211,204,192,1) 52%,rgba(205,195,187,1) 72%,rgba(197,184,181,1) 86%,rgba(181,165,168,1) 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.88) 12%,rgba(0,0,0,.64) 28%,rgba(0,0,0,.36) 48%,rgba(0,0,0,.13) 70%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.88) 12%,rgba(0,0,0,.64) 28%,rgba(0,0,0,.36) 48%,rgba(0,0,0,.13) 70%,rgba(0,0,0,0) 100%)}
-.trust-item.trust-patent>.tk,.trust-item.trust-patent>strong,.trust-item.trust-patent>span{position:relative;z-index:3}
-.trust-item.trust-patent>span:not(.tk) .tp-kw{display:inline;white-space:nowrap}
+.trust-item.trust-patent>.tk{position:relative;z-index:3}
+/* PATENT 항목 2건 — '등록 특허 1건'(채운 칩)과 '특허 출원 1건'(테두리 칩)을 한눈에 구분하고, 각 칩 아래에 명칭과 번호를 붙인다 */
+.trust-item.trust-patent .tp-items{position:relative;z-index:3;display:flex;flex-direction:column;gap:10px;padding-right:24%}
+.trust-item.trust-patent .tp-item{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0}
+.trust-item.trust-patent .tp-item+.tp-item{padding-top:9px;border-top:1px solid transparent;border-image:linear-gradient(90deg,rgba(255,255,255,.24),rgba(255,255,255,.24) 55%,rgba(255,255,255,0)) 1}
+.trust-item.trust-patent .tp-badge{display:inline-flex;align-items:center;align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.015em;line-height:1;padding:3px 8px 3.5px;border-radius:999px;background:var(--hot-accent);color:var(--ink);white-space:nowrap}
+.trust-item.trust-patent .tp-item-app .tp-badge{background:transparent;color:var(--hot-accent);box-shadow:inset 0 0 0 1px var(--hot-accent)}
+.trust-item.trust-patent .tp-name{display:block;font-size:13.5px;font-weight:640;line-height:1.4;letter-spacing:-.01em;color:var(--hot-ink)}
+.trust-item.trust-patent .tp-num{display:block;font-size:12.5px;font-weight:560;line-height:1.4;letter-spacing:.01em;color:var(--hot-sub);font-variant-numeric:tabular-nums}
+html[data-theme="dark-gold"] .trust-item.trust-patent .tp-item+.tp-item{border-image:linear-gradient(90deg,rgba(23,19,14,.28),rgba(23,19,14,.28) 55%,rgba(23,19,14,0)) 1}
 /* 상담 섹션: 이미지가 아닌 텍스트·버튼 패널 상단으로 스크롤 앵커 */
 #contact-panel{scroll-margin-top:12px}
 
@@ -1434,7 +1442,6 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
 .trust-item .tk{display:block;font-size:10px;font-weight:700;letter-spacing:.18em;color:var(--inst-accent);text-transform:uppercase;line-height:1.2}
 .trust-item strong{font-size:clamp(22px,2.15vw,31px);letter-spacing:-.05em;line-height:1.08}
 .trust-item span{font-size:13.5px;line-height:1.5;color:var(--muted)}
-.trust-item.trust-patent strong{font-size:clamp(21px,1.95vw,28px)}
 .trust-item.trust-free strong{font-size:clamp(16px,1.32vw,20px);letter-spacing:-.04em;line-height:1.35}
 /* 1번 특허 카드 · 3번 리뷰 카드 — 같은 다크 네이비 카드, 그림자 없음 */
 .trust-item.hot,.trust-item.trust-patent{background:var(--hot-bg);border-color:var(--hot-border);box-shadow:none}
@@ -1645,7 +1652,6 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
   .trust{margin-top:22px}
   .trust-item{padding:13px 12px 14px;border-radius:14px;min-height:112px}
   .trust-item strong{font-size:clamp(20px,6.2vw,26px)}
-  .trust-item.trust-patent strong{font-size:clamp(18px,5.4vw,22px)}
   .trust-item.trust-free strong{font-size:clamp(14px,4.1vw,17px)}
   .trust-item span{font-size:11.5px}
   .trust-item .tk{font-size:9px;letter-spacing:.12em}
@@ -1713,28 +1719,33 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
   .volmeter .seg,.eqcell{transition:none}
 }
 
-/* 특허 카드 반응형 — 왼쪽 텍스트는 카드 배경(var(--hot-bg))으로 텍스트 끝 바로 뒤까지 100% 불투명하게 덮고, 그 직후 좁은 구간에서 빠르게 투명(0)으로 떨어뜨려 오른쪽 특허증(금박 인장·파란 리본)이 베일 없이 밝게 보이게 함.
+/* 특허 카드 반응형 — 왼쪽 텍스트는 카드 배경(var(--hot-bg))의 곡선 페더 마스크(타원형 radial-gradient + 완만한 사선 linear-gradient)로 덮어, 상단 금박 인장은 선명하게 두고 아래로 갈수록 오른쪽 아래로 둥글게 퍼지게 한다.
    .tp-photo 크기는 카드 높이 기준 %(100% 초과)로 두어 특허증이 카드 아래 끝까지 항상 꽉 차게 함 — 예전 cqw min() 높이 제한과 세로 페이드 마스크는 카드 하단에 검은 공백을 만들어 제거함.
-   좁은 2열 카드(381~500px)는 높이가 카드 폭보다 커서 높이 %로는 인장이 텍스트 뒤로 밀리므로, 아래에 종이 여백을 연장한 특허증 사본(assets/patent-certificate-card.jpg)을 폭 기준(102.5cqw)으로 크기 잡아 인장을 오른쪽에 고정하고 하단까지 종이로 채움. */
+   좁은 2열 카드(381~500px)는 높이가 카드 폭보다 커서 높이 %로는 인장이 텍스트 뒤로 밀리므로, 아래에 종이 여백을 연장한 특허증 사본(assets/patent-certificate-card.jpg) 대신 원본 특허증을 높이 기준(카드 높이의 84%)으로 두고, 카드 하단 경계는 .tp-tail 그라데이션이 이어받는다. */
 @media(max-width:1299px){
-  .trust-item.trust-patent strong,.trust-item.trust-patent>span:not(.tk){padding-right:26%}
-  .trust-item.trust-patent>span:not(.tk),.trust-item.trust-patent>span:not(.tk) .nb,.trust-item.trust-patent>span:not(.tk) .tp-kw{font-size:11.5px}
+  .trust-item.trust-patent .tp-items{padding-right:26%}
+  .trust-item.trust-patent .tp-badge{font-size:10.5px;padding:3px 7.5px 3.5px}
+  .trust-item.trust-patent .tp-name{font-size:11.5px}
+  .trust-item.trust-patent .tp-num{font-size:11px}
   .tp-photo{background-size:auto 128%;background-position:right -16px top}
-  .tp-fade{-webkit-mask-image:linear-gradient(to right,#000 0%,#000 71%,rgba(0,0,0,.82) 71.8%,rgba(0,0,0,.45) 72.6%,rgba(0,0,0,.14) 73.3%,rgba(0,0,0,0) 74%);mask-image:linear-gradient(to right,#000 0%,#000 71%,rgba(0,0,0,.82) 71.8%,rgba(0,0,0,.45) 72.6%,rgba(0,0,0,.14) 73.3%,rgba(0,0,0,0) 74%)}
+  .tp-fade{--tp-mask:radial-gradient(ellipse 74% 150% at 0% 32%,#000 0%,#000 86%,rgba(0,0,0,.55) 92%,rgba(0,0,0,.2) 97%,transparent 100%),linear-gradient(225deg,transparent 0%,transparent 22%,rgba(0,0,0,.3) 36%,rgba(0,0,0,.68) 46%,#000 56%)}
 }
 @media(max-width:980px){
   .tp-photo{background-size:auto 122%;background-position:right -8px top}
-  .trust-item.trust-patent strong,.trust-item.trust-patent>span:not(.tk){padding-right:26%}
-  .trust-item.trust-patent>span:not(.tk),.trust-item.trust-patent>span:not(.tk) .nb,.trust-item.trust-patent>span:not(.tk) .tp-kw{font-size:13.5px}
-  .tp-fade{-webkit-mask-image:linear-gradient(to right,#000 0%,#000 57%,rgba(0,0,0,.9) 62%,rgba(0,0,0,.62) 68%,rgba(0,0,0,.3) 74%,rgba(0,0,0,.08) 79%,rgba(0,0,0,0) 83%);mask-image:linear-gradient(to right,#000 0%,#000 57%,rgba(0,0,0,.9) 62%,rgba(0,0,0,.62) 68%,rgba(0,0,0,.3) 74%,rgba(0,0,0,.08) 79%,rgba(0,0,0,0) 83%)}
+  .trust-item.trust-patent .tp-items{padding-right:26%}
+  .trust-item.trust-patent .tp-badge{font-size:11.5px;padding:3px 9px 3.5px}
+  .trust-item.trust-patent .tp-name{font-size:13.5px}
+  .trust-item.trust-patent .tp-num{font-size:12.5px}
+  .tp-fade{--tp-mask:radial-gradient(ellipse 78% 150% at 0% 32%,#000 0%,#000 86%,rgba(0,0,0,.55) 92%,rgba(0,0,0,.2) 97%,transparent 100%),linear-gradient(225deg,transparent 0%,transparent 22%,rgba(0,0,0,.3) 36%,rgba(0,0,0,.68) 46%,#000 56%)}
 }
 @media(max-width:700px){
   .tp-photo{background-size:auto 124%;background-position:right -8px top}
-  .trust-item.trust-patent strong,.trust-item.trust-patent>span:not(.tk){padding-right:28%}
-  .trust-item.trust-patent>span:not(.tk),.trust-item.trust-patent>span:not(.tk) .nb,.trust-item.trust-patent>span:not(.tk) .tp-kw{font-size:11.5px;line-height:1.5}
-  .trust-item.trust-patent>span:not(.tk) .nb{white-space:normal}
-  .trust-item.trust-patent strong{font-size:clamp(17px,4.8vw,20px)}
-  .tp-fade{-webkit-mask-image:linear-gradient(to right,#000 0%,#000 66%,rgba(0,0,0,.85) 68.5%,rgba(0,0,0,.5) 71.5%,rgba(0,0,0,.16) 74.5%,rgba(0,0,0,0) 78%);mask-image:linear-gradient(to right,#000 0%,#000 66%,rgba(0,0,0,.85) 68.5%,rgba(0,0,0,.5) 71.5%,rgba(0,0,0,.16) 74.5%,rgba(0,0,0,0) 78%)}
+  .trust-item.trust-patent .tp-items{padding-right:28%;gap:8px}
+  .trust-item.trust-patent .tp-item+.tp-item{padding-top:7px}
+  .trust-item.trust-patent .tp-badge{font-size:10.5px;padding:3px 8px 3.5px}
+  .trust-item.trust-patent .tp-name{font-size:11.5px}
+  .trust-item.trust-patent .tp-num{font-size:11px}
+  .tp-fade{--tp-mask:radial-gradient(ellipse 74% 150% at 0% 32%,#000 0%,#000 86%,rgba(0,0,0,.55) 92%,rgba(0,0,0,.2) 97%,transparent 100%),linear-gradient(225deg,transparent 0%,transparent 22%,rgba(0,0,0,.3) 36%,rgba(0,0,0,.68) 46%,#000 56%)}
 }
 @media(min-width:381px) and (max-width:980px){
   /* 2열 그리드에서 윗줄(PATENT·EXPERIENCE)과 아랫줄(REVIEWS·PRACTICE ROOM) 카드 높이를 같게 맞춘다 — 카드 문구가 줄어도 2×2 네 장이 나란히 균형을 이룸 */
@@ -1744,17 +1755,18 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
   /* 좁은 2열 카드: 하단 여백을 늘려 붙인 사본(patent-certificate-card.jpg) 대신 원본 특허증을 높이 기준(카드 높이의 84%)으로 배치 — 비율이 늘어나지 않고 특허증 길이 그대로 끝남. 하단 경계부터는 .tp-tail 그라데이션이 이어받아 카드 보라색으로 자연스럽게 잦아듦 */
   .tp-photo{background-image:url("assets/patent-certificate.jpg");background-size:auto 84%;background-position:right -10px top;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 95%,rgba(0,0,0,.72) 98%,rgba(0,0,0,.25) 99.4%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 95%,rgba(0,0,0,.72) 98%,rgba(0,0,0,.25) 99.4%,rgba(0,0,0,0) 100%)}
   .tp-tail{display:block}
-  /* 2차 시안(2026-12-23): 본문 글자를 10.5px/1.6으로 조금 줄이고 줄 간격을 넓춰 '(등록 전)' 삭제와 함께 카드 높이를 아랫줄(REVIEWS)과 맞춤. '특허 출원'은 한 덩어리로 줄바꿈 */
-  .trust-item.trust-patent>span:not(.tk),.trust-item.trust-patent>span:not(.tk) .nb,.trust-item.trust-patent>span:not(.tk) .tp-kw{font-size:10.5px;line-height:1.6}
-}
-@media(max-width:500px){
-  .tp-fade{-webkit-mask-image:linear-gradient(to right,#000 0%,#000 70.5%,rgba(0,0,0,.82) 71.4%,rgba(0,0,0,.45) 72.3%,rgba(0,0,0,.14) 73.3%,rgba(0,0,0,0) 74.3%);mask-image:linear-gradient(to right,#000 0%,#000 70.5%,rgba(0,0,0,.82) 71.4%,rgba(0,0,0,.45) 72.3%,rgba(0,0,0,.14) 73.3%,rgba(0,0,0,0) 74.3%)}
+  /* 3차 시안(2026-12-23): PATENT 카드를 '등록 특허 1건'/'특허 출원 1건' 칩 2건으로 구분한 뒤, 좁은 2열 카드에 맞춰 본문을 10.5px/1.5로 다듬음 */
+  .trust-item.trust-patent .tp-items{gap:6px;padding-right:28%}
+  .trust-item.trust-patent .tp-item{gap:1px}
+  .trust-item.trust-patent .tp-item+.tp-item{padding-top:6px}
+  .trust-item.trust-patent .tp-badge{font-size:10.5px;padding:2.5px 8px 3px}
+  .trust-item.trust-patent .tp-name{font-size:10.5px;line-height:1.5}
+  .trust-item.trust-patent .tp-num{font-size:10.5px;line-height:1.5}
 }
 @media(max-width:380px){
   .tp-photo{background-size:auto 126%}
-  .trust-item.trust-patent strong{font-size:clamp(18px,5.4vw,22px)}
-  .trust-item.trust-patent strong,.trust-item.trust-patent>span:not(.tk){padding-right:26%}
-  .tp-fade{-webkit-mask-image:linear-gradient(to right,#000 0%,#000 52%,rgba(0,0,0,.85) 57%,rgba(0,0,0,.5) 63%,rgba(0,0,0,.18) 70%,rgba(0,0,0,0) 78%);mask-image:linear-gradient(to right,#000 0%,#000 52%,rgba(0,0,0,.85) 57%,rgba(0,0,0,.5) 63%,rgba(0,0,0,.18) 70%,rgba(0,0,0,0) 78%)}
+  .trust-item.trust-patent .tp-items{padding-right:26%}
+  .tp-fade{--tp-mask:radial-gradient(ellipse 80% 150% at 0% 32%,#000 0%,#000 86%,rgba(0,0,0,.55) 92%,rgba(0,0,0,.2) 97%,transparent 100%),linear-gradient(225deg,transparent 0%,transparent 22%,rgba(0,0,0,.3) 36%,rgba(0,0,0,.68) 46%,#000 56%)}
 }
 </style>
 </head>
@@ -1850,8 +1862,18 @@ html[data-theme="violet"] .whybtn:hover{color:var(--ink)}
         <div class="tp-tail" aria-hidden="true"></div>
         <div class="tp-fade" aria-hidden="true"></div>
         <span class="tk mono">PATENT</span>
-        <strong>특허 <em class="nb">등록·출원</em></strong>
-        <span>발성 훈련 보조 기구 등록특허 <span class="nb">제10-2519216호</span><br>발성 음향 분석 앱 <span class="tp-kw">특허 출원</span> <span class="nb">제10-2026-0263892호</span></span>
+        <div class="tp-items" role="list" aria-label="특허 2건 — 등록 특허 1건, 특허 출원 1건">
+          <div class="tp-item tp-item-reg" role="listitem">
+            <span class="tp-badge">등록 특허 1건</span>
+            <span class="tp-name">발성 훈련 보조 기구</span>
+            <span class="tp-num">제10-2519216호</span>
+          </div>
+          <div class="tp-item tp-item-app" role="listitem">
+            <span class="tp-badge">특허 출원 1건</span>
+            <span class="tp-name">발성 음향 분석 앱</span>
+            <span class="tp-num">제10-2026-0263892호</span>
+          </div>
+        </div>
       </div>
       <div class="trust-item trust-career" role="listitem">
         <span class="tk mono">EXPERIENCE</span>
