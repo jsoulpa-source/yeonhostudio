@@ -2773,13 +2773,21 @@ html[data-theme="dark-gold"] .trust-award .ta-emblem{filter:drop-shadow(0 8px 12
   function yhMethod(href){
     if(/^tel:/i.test(href)) return 'phone';
     try{
-      var h=new URL(href,location.href).hostname.toLowerCase();
+      var u=new URL(href,location.href), h=u.hostname.toLowerCase(), p=u.pathname.toLowerCase();
       if(/(^|\.)open\.kakao\.com$/.test(h)) return 'kakao';
       if(/(^|\.)talk\.naver\.com$/.test(h)) return 'naver_talktalk';
       if(/(^|\.)booking\.naver\.com$/.test(h)) return 'naver_booking';
+      if(/(^|\.)place\.naver\.com$/.test(h)) return 'naver_place';
       if(/(^|\.)map\.naver\.com$/.test(h)||/(^|\.)naver\.me$/.test(h)) return 'naver_map';
+      if(/(^|\.)share\.google$/.test(h)) return 'google_review';
+      if(/(^|\.)daangn\.com$/.test(h)) return 'daangn';
+      if(/(^|\.)blog\.naver\.com$/.test(h)) return 'blog';
       if(/(^|\.)soomgo\.com$/.test(h)) return 'soomgo';
       if(/(^|\.)kmong\.com$/.test(h)) return 'kmong';
+      if(h.replace(/^www\./,'')===location.hostname.toLowerCase().replace(/^www\./,'')){
+        if(/(^|\/)patent\.html$/.test(p)) return 'patent';
+        if(/(^|\/)hongdae-vocal-guide\.html$/.test(p)) return 'guide';
+      }
     }catch(e){}
     return '';
   }
