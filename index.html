@@ -199,7 +199,8 @@
       "sameAs": [
         "https://naver.me/FzSE5UYm",
         "https://open.kakao.com/me/YHstudio",
-        "https://talk.naver.com/ct/w5zpvo?frm=mnmb&frm=nmb_detail#nafullscreen"
+        "https://talk.naver.com/ct/w5zpvo?frm=mnmb&frm=nmb_detail#nafullscreen",
+        "https://www.instagram.com/yeonhostudio/"
       ],
       "knowsAbout": [
         "보컬 레슨",
@@ -1117,6 +1118,11 @@ details[open]>summary{color:var(--accent-text)}
 .end .endnote{margin-top:24px;font-size:14.5px;color:var(--night-sub);line-height:1.55}
 .end .endlinks{margin-top:14px;font-size:14.5px;color:var(--night-sub)}
 .end .endlinks a{color:var(--night-accent);font-weight:640;text-decoration:underline;text-underline-offset:3px}
+.end .igline{margin-top:12px}
+.end .iglink{display:inline-flex;align-items:center;gap:9px;padding:9px 16px;border:1.5px solid var(--night-linkline);border-radius:999px;color:var(--night-ink);font-size:14px;font-weight:650;line-height:1.25;letter-spacing:-.005em;text-decoration:none}
+.end .iglink b{color:var(--night-accent);font-weight:760}
+.end .iglink svg{width:17px;height:17px;flex:none;color:var(--night-accent)}
+.end .iglink:hover{border-color:var(--night-accent);background:var(--night-line-2);color:var(--night-ink)}
 
 /* ---------- footer ---------- */
 footer{background:var(--foot);color:var(--foot-ink)}
@@ -2697,6 +2703,7 @@ html[data-theme="dark-gold"] .trust-award .ta-emblem{filter:drop-shadow(0 8px 12
         <div class="endextras">
           <p class="endnote">가장 간편한 상담 — <b>네이버 톡톡 1:1 문의</b>로 레슨 문의·무료 원포인트 교정 예약·궁금한 점을 편하게 남겨 주세요. 전화로는 레슨 문의와 무료 원포인트 교정 예약을 스튜디오 대표번호로 바로 받고, 카카오톡 오픈채팅으로도 1:1 상담을 받습니다.</p>
           <p class="endnote">보조 채널 · <a href="https://naver.me/FzSE5UYm" target="_blank" rel="noopener noreferrer">네이버 플레이스</a> (위치·리뷰·길찾기)</p>
+          <p class="endnote igline"><a class="iglink" href="https://www.instagram.com/yeonhostudio/" target="_blank" rel="noopener" aria-label="연호 스튜디오 공식 인스타그램 @yeonhostudio (새 창에서 열림)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"></rect><circle cx="12" cy="12" r="4.1"></circle><circle cx="17.4" cy="6.7" r="1.15" fill="currentColor" stroke="none"></circle></svg>Instagram <b>@yeonhostudio</b></a></p>
           <p class="endlinks">관련 안내 · <a href="patent.html">특허 안내(등록특허 제10-2519216호 · 특허 출원 제10-2026-0263892호)</a> | <a href="hongdae-vocal-guide.html">홍대·연남동 1:1 보컬 레슨 안내</a></p>
         </div>
       </div>
@@ -2722,6 +2729,7 @@ html[data-theme="dark-gold"] .trust-award .ta-emblem{filter:drop-shadow(0 8px 12
     <a href="#faq">자주 묻는 질문</a>
     <a href="patent.html">특허 안내 (등록특허·특허 출원)</a>
     <a href="hongdae-vocal-guide.html">홍대·연남동 보컬 레슨 안내</a>
+    <a href="https://www.instagram.com/yeonhostudio/" target="_blank" rel="noopener">Instagram @yeonhostudio ↗</a>
     <a href="llms.txt">사이트 안내 요약 (llms.txt)</a>
     <a href="sitemap.xml">사이트맵 (sitemap.xml)</a>
   </div>
@@ -2784,6 +2792,7 @@ html[data-theme="dark-gold"] .trust-award .ta-emblem{filter:drop-shadow(0 8px 12
       if(/(^|\.)blog\.naver\.com$/.test(h)) return 'blog';
       if(/(^|\.)soomgo\.com$/.test(h)) return 'soomgo';
       if(/(^|\.)kmong\.com$/.test(h)) return 'kmong';
+      if(/(^|\.)instagram\.com$/.test(h)) return 'instagram';
       if(h.replace(/^www\./,'')===location.hostname.toLowerCase().replace(/^www\./,'')){
         if(/(^|\/)patent\.html$/.test(p)) return 'patent';
         if(/(^|\/)hongdae-vocal-guide\.html$/.test(p)) return 'guide';

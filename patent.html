@@ -55,6 +55,12 @@
       "name": "연호 스튜디오",
       "alternateName": ["YEONHO STUDIO", "연호 스튜디오", "연호 스튜디오 보컬 레슨", "구 케이팝연구소", "케이팝연구소"],
       "url": "https://www.yeonhostudio.com/",
+      "sameAs": [
+        "https://naver.me/FzSE5UYm",
+        "https://open.kakao.com/me/YHstudio",
+        "https://talk.naver.com/ct/w5zpvo?frm=mnmb&frm=nmb_detail#nafullscreen",
+        "https://www.instagram.com/yeonhostudio/"
+      ],
       "logo": {
         "@type": "ImageObject",
         "url": "https://www.yeonhostudio.com/assets/yh-og-gold-square.png",
@@ -575,6 +581,7 @@ footer .copy{margin-top:18px;color:var(--foot-dim);font-size:12.5px}
       <div>
         <p><a href="tel:02-337-1960">대표 전화 02-337-1960</a> · <a href="tel:0507-1350-1960">네이버 플레이스 안심번호 0507-1350-1960</a></p>
         <p><a href="https://www.yeonhostudio.com/#contact">상담·예약 안내</a></p>
+        <p><a href="https://www.instagram.com/yeonhostudio/" target="_blank" rel="noopener">Instagram @yeonhostudio ↗</a></p>
         <p><a href="https://www.yeonhostudio.com/#faq">자주 묻는 질문</a></p>
         <p><a href="hongdae-vocal-guide.html">홍대·연남동 보컬 레슨 안내</a></p>
       </div>
@@ -599,6 +606,7 @@ footer .copy{margin-top:18px;color:var(--foot-dim);font-size:12.5px}
       if(/(^|\.)blog\.naver\.com$/.test(h)) return 'blog';
       if(/(^|\.)soomgo\.com$/.test(h)) return 'soomgo';
       if(/(^|\.)kmong\.com$/.test(h)) return 'kmong';
+      if(/(^|\.)instagram\.com$/.test(h)) return 'instagram';
       if(h.replace(/^www\./,'')===location.hostname.toLowerCase().replace(/^www\./,'')){
         if(/(^|\/)patent\.html$/.test(p)) return 'patent';
         if(/(^|\/)hongdae-vocal-guide\.html$/.test(p)) return 'guide';
