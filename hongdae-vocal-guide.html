@@ -128,7 +128,7 @@
       "inLanguage": "ko-KR",
       "isPartOf": { "@id": "https://www.yeonhostudio.com/#website" },
       "datePublished": "2026-12-17",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "breadcrumb": { "@id": "https://www.yeonhostudio.com/hongdae-vocal-guide.html#breadcrumb" }
     },
     {
@@ -412,6 +412,18 @@ footer .copy{margin-top:18px;color:var(--foot-dim);font-size:12.5px}
   .cta .acts .btn{width:100%}
   .cta{box-shadow:6px 8px 0 var(--cb-shadow);border-radius:22px}
 }
+
+/* 가이드 허브 카드 3편 (2026-12-30 추가) */
+.gcardgrid{margin-top:18px;display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.gcard{display:flex;flex-direction:column;gap:7px;border:1px solid var(--card-border);border-radius:18px;background:var(--surface);padding:18px;box-shadow:5px 6px 0 var(--card-shadow);color:var(--ink);text-decoration:none;transition:transform .16s ease,border-color .16s ease}
+.gcard:hover{text-decoration:none;border-color:var(--accent-text);transform:translateY(-2px);color:var(--ink)}
+.gcard .gk{font-size:11.4px;font-weight:800;letter-spacing:.14em;color:var(--accent-text);text-transform:uppercase}
+.gcard b{font-size:16px;font-weight:800;line-height:1.45;letter-spacing:-.03em;color:var(--ink)}
+.gcard span.gd{font-size:13.4px;color:var(--muted);line-height:1.7}
+.gcard .gmore{margin-top:auto;padding-top:8px;font-size:13px;font-weight:780;color:var(--accent-text);display:inline-flex;align-items:center;gap:6px}
+.gcard .gmore .ic{font-size:13px}
+@media (max-width:860px){ .gcardgrid{grid-template-columns:1fr} }
+@media (prefers-reduced-motion:reduce){ .gcard{transition:none} .gcard:hover{transform:none} }
 </style>
 </head>
 <body>
@@ -661,6 +673,37 @@ footer .copy{margin-top:18px;color:var(--foot-dim);font-size:12.5px}
       </div>
     </section>
 
+    <section class="qa" id="guides" aria-labelledby="guides-title">
+      <p class="sec-label">Guide Hub · 발성 과학 가이드</p>
+      <div class="qhead">
+        <span class="qmark" aria-hidden="true">G</span>
+        <h2 id="guides-title">질문으로 읽는 발성 과학 가이드 3편</h2>
+      </div>
+      <div class="body-copy">
+        <p>“왜 그런가요?”라는 질문을 <b>동료심사 논문과 수치</b>로 먼저 풀어 쓴 3편입니다. 부비동·연구개·하인두가 소리를 만드는 원리, 목이 막히는 이유(성도 병목·배압), 녹음한 내 목소리가 다르게 들리는 이유(골전도)를 차례로 다룹니다. 각 글 하단에는 인용한 논문의 DOI·PMC 링크를 모두 적어 두었습니다.</p>
+      </div>
+      <div class="gcardgrid">
+        <a class="gcard" href="hongdae-vocal-science-patent.html">
+          <span class="gk">Guide 01 · 과학·특허</span>
+          <b>홍대 보컬학원 고를 때, '감' 대신 과학·특허로 봐야 하는 이유는?</b>
+          <span class="gd">부비동 반공명(dip) 필터 · 연구개 개방 · 하인두 확장과 싱어스 포먼트, 그리고 등록특허 제10-2519216호·특허 출원 제10-2026-0263892호.</span>
+          <span class="gmore">읽어 보기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="gcard" href="vocal-tract-backpressure-guide.html">
+          <span class="gk">Guide 02 · 성도 병목·배압</span>
+          <b>노래할 때 힘줄수록 목이 막히는 이유 — 성도 병목·배압 논문 정리</b>
+          <span class="gd">좁아진 성도가 성대 위 배압·발성 역치 압력을 올린다는 논문과, 반폐쇄(SOVT)·하인두 확장의 원리.</span>
+          <span class="gmore">읽어 보기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="gcard" href="bone-conduction-recorded-voice.html">
+          <span class="gk">Guide 03 · 골전도</span>
+          <b>녹음한 내 목소리가 이상하게 들리는 이유 — 골전도로 풀기</b>
+          <span class="gd">골전도·연조직 전도가 저역을 강조하는 원리와, 녹음이 더 밝고 얇게 들리는 이유.</span>
+          <span class="gmore">읽어 보기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+        </a>
+      </div>
+    </section>
+
     <section class="cta" aria-labelledby="cta-title">
       <h2 id="cta-title">무료 원포인트 교정으로 먼저 확인하세요</h2>
       <p>등록 전 무료 원포인트 교정(30분 + 질의응답 · 총 40~50분)에서 현재 목소리 상태와 문제 지점을 먼저 확인합니다.
@@ -675,6 +718,7 @@ footer .copy{margin-top:18px;color:var(--foot-dim);font-size:12.5px}
 
     <div class="rel">
       <a href="https://www.yeonhostudio.com/">홈페이지로 돌아가기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+      <a href="hongdae-vocal-science-patent.html">발성 과학 가이드 3편 <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
       <a href="patent.html">특허 안내 (등록·출원) <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
       <a href="https://www.yeonhostudio.com/#faq">자주 묻는 질문 <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
       <a href="llms.txt">사이트 안내 요약 (llms.txt) <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
@@ -694,11 +738,11 @@ footer .copy{margin-top:18px;color:var(--foot-dim);font-size:12.5px}
         <p><a href="tel:02-337-1960">대표 전화 02-337-1960</a> · <a href="tel:0507-1350-1960">네이버 플레이스 안심번호 0507-1350-1960</a></p>
         <p><a href="https://www.yeonhostudio.com/#contact">상담·예약 안내</a></p>
         <p><a href="https://www.instagram.com/yeonhostudio/" target="_blank" rel="noopener">Instagram @yeonhostudio ↗</a></p>
-        <p><a href="patent.html">특허 안내</a></p>
+        <p><a href="#guides">발성 과학 가이드 3편</a> · <a href="patent.html">특허 안내</a></p>
         <p><a href="https://www.yeonhostudio.com/#faq">자주 묻는 질문</a></p>
       </div>
     </div>
-    <p class="copy">© 2026 연호 스튜디오 (YEONHO STUDIO). All rights reserved. · 최종 업데이트 2026-12-29</p>
+    <p class="copy">© 2026 연호 스튜디오 (YEONHO STUDIO). All rights reserved. · 최종 업데이트 2026-12-30</p>
   </div>
 </footer>
 <!-- GA4 상담·유입 버튼 클릭 추적 (contact_click) -->
